@@ -50,3 +50,11 @@ So the option `woocommerce_version` is in `/names/option/wo.json` and the post m
 * Never delete using `vague` names.
 * Many plugins share the same data, such as the `actionscheduler_actions` table. Keep it if any plugin that uses it is still installed.
 * The scan is automated and can be wrong or incomplete. Check the rows first.
+
+## License
+
+The dataset is free to use, also in commercial products, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please give credit with a link, for example:
+
+> Plugin data from [orphanwp](https://github.com/hamza-mairaj/orphanwp), CC BY 4.0
+
+If you changed the data, say so. The data comes as is, without warranty. Plugin names belong to their owners.
