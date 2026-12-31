@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>orphanwp | What WordPress plugins leave in your database</title>
+<meta name="description" content="Look up any WordPress plugin, option, table or meta key. See what each plugin creates in the database and what stays after uninstall. Free dataset and JSON API.">
+<link rel="canonical" href="https://hamza-mairaj.github.io/orphanwp/">
+<meta property="og:title" content="What WordPress plugins leave in your database">
+<meta property="og:description" content="Look up any plugin, option, table or meta key. Free dataset and JSON API.">
+<meta property="og:url" content="https://hamza-mairaj.github.io/orphanwp/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='2' fill='%231d1b4c'/><path d='M3 4h7M3 12h5' stroke='%238f8dc4' stroke-width='2'/><path d='M3 8h10' stroke='%23ffd02e' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&family=Spline+Sans+Mono:wght@400;500&display=swap">
+<style>
+:root { --ink: #1d1b4c; --soft: #5a588a; --field: #dfe1fb; --line: #c3c5ec; --page: #ffffff; --link: #3a2fd0; --mark: #ffd02e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.55 "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+.mono, pre { font-family: "Spline Sans Mono", ui-monospace, Menlo, monospace; font-size: .875rem; }
+
+.top { background: var(--field); }
+.bar { display: flex; justify-content: space-between; align-items: baseline; padding-top: 1.25rem; }
+.bar strong { font-size: 1.25rem; }
+.bar nav { display: flex; gap: 1.5rem; }
+h1 { font-size: clamp(2.4rem, 6.2vw, 4.4rem); line-height: 1; letter-spacing: -.035em; font-weight: 700; max-width: 15ch; margin: clamp(2.5rem, 7vw, 5rem) 0 1.25rem; text-wrap: balance; }
+.lead { font-size: 1.2rem; max-width: 36rem; margin: 0 0 2rem; }
+.search { position: relative; max-width: 44rem; padding-bottom: clamp(3rem, 7vw, 5rem); }
+.search label { display: block; font-weight: 500; margin-bottom: .4rem; }
+.search input { width: 100%; font: inherit; font-size: 1.25rem; color: inherit; padding: .85rem 1rem; border: 2px solid var(--ink); border-radius: 4px; background: var(--page); }
+.search input::placeholder { color: var(--soft); opacity: 1; }
+.hits { position: absolute; z-index: 5; left: 0; right: 0; top: 6.1rem; background: var(--page); border: 2px solid var(--ink); border-radius: 4px; max-height: 26rem; overflow: auto; }
+.hits h2 { font-size: .95rem; font-weight: 500; color: var(--soft); margin: 0; padding: .7rem 1rem .2rem; }
+.hits p { margin: 0; padding: .5rem 1rem .9rem; }
+.hit { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 1rem; color: inherit; text-decoration: none; }
+.hit:hover, .hit:focus { background: var(--field); outline-offset: -3px; }
+.hit span:last-child { color: var(--soft); white-space: nowrap; }
+.owner { padding: .5rem 1rem .8rem; border-bottom: 1px solid var(--line); } .owner:last-child { border: 0; }
+.owner .mono { overflow-wrap: anywhere; }
+
+.plugin { padding-top: 3rem; padding-bottom: 4rem; }
+.head { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: end; margin-bottom: 1.5rem; }
+.head h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 .4rem; max-width: 40ch; }
+.head p { margin: 0; color: var(--soft); }
+select { font: inherit; color: inherit; background: var(--page); border: 1px solid var(--soft); border-radius: 4px; padding: .1rem .3rem; }
+button { font: inherit; font-weight: 700; font-size: 1.1rem; color: #fff; background: var(--ink); border: 0; border-radius: 4px; padding: .75rem 1.4rem; cursor: pointer; }
+button:hover { background: var(--link); }
+.verdict { font-size: 1.2rem; margin: 0 0 1rem; min-height: 1.6em; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th { text-align: left; font-weight: 500; color: var(--soft); padding: .4rem .75rem; border-bottom: 2px solid var(--ink); }
+th:first-child, td:first-child { width: 11rem; }
+td { padding: 0 .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+td > div { overflow: hidden; padding: .42rem .3rem; max-height: 8rem; overflow-wrap: anywhere; transition: max-height .45s ease, padding .45s ease, opacity .3s ease; }
+td span { background-image: linear-gradient(var(--mark), var(--mark)); background-repeat: no-repeat; background-size: 0 100%; transition: background-size .5s ease .35s; padding: .1em .3em; margin-left: -.3em; }
+.gone tr.removed td { border-bottom-color: transparent; } .gone tr.removed td > div { max-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0; }
+.gone tr.stays span { background-size: 100% 100%; }
+details { margin-top: 2rem; } summary { cursor: pointer; font-weight: 500; } details p { max-width: 42rem; }
+
+.below { border-top: 1px solid var(--line); padding-top: 3.5rem; padding-bottom: 4rem; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem 4rem; }
+.below h2 { font-size: 1.6rem; letter-spacing: -.02em; margin: 0 0 .75rem; }
+.below p, .below li { max-width: 38rem; } .below ul { padding-left: 1.1rem; margin: 0; } .below li { margin-bottom: .6rem; }
+pre { background: var(--field); padding: 1rem; border-radius: 4px; overflow-x: auto; line-height: 1.9; margin: 1rem 0; } pre a { color: inherit; }
+footer { background: var(--ink); color: #fff; } footer .wrap { padding-top: 1.75rem; padding-bottom: 1.75rem; } footer a { color: #fff; } footer p { margin: 0; max-width: 48rem; }
+@media (max-width: 44rem) { .below { grid-template-columns: 1fr; } th:first-child, td:first-child { width: 7.5rem; } td, th { padding-left: .25rem; padding-right: .25rem; } .hit { display: block; } .hit span { display: block; } }
+@media (prefers-reduced-motion: reduce) { td > div, td span { transition: none; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar"><strong>orphanwp</strong><nav><a href="#api">API</a><a href="https://github.com/hamza-mairaj/orphanwp">GitHub</a></nav></div>
+  <h1>Plugins go. Their data often stays.</h1>
+  <p class="lead">See what a WordPress plugin puts in your database, and what is still there after you uninstall it.</p>
+  <div class="search" role="search">
+    <label for="q">Plugin, option, table or meta key</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try WooCommerce or wpseo_titles">
+    <div class="hits" id="hits" aria-live="polite" hidden></div>
+  </div>
+</div></header>
+
+<main>
+<section class="plugin wrap" id="plugin" aria-live="polite"><p>Loading plugin data.</p></section>
+<section class="below wrap" id="api">
+  <div>
+    <h2>Use the data in your own tools</h2>
+    <p>Every result here is a plain JSON file. You need no key and no account, and you can call it from a browser.</p>
+<pre><a href="plugins.json">/orphanwp/plugins.json</a>
+<a href="plugins/woocommerce.json">/orphanwp/plugins/woocommerce.json</a>
+<a href="names/option/wo.json">/orphanwp/names/option/wo.json</a>
+<a href="core.json">/orphanwp/core.json</a></pre>
+    <p>Add <span class="mono">https://hamza-mairaj.github.io</span> in front. The <a href="https://github.com/hamza-mairaj/orphanwp#free-api">API guide</a> explains every file and field.</p>
+  </div>
+  <div>
+    <h2>Before you delete anything</h2>
+    <ul>
+      <li>Make a backup of your database.</li>
+      <li>Check every plugin that uses the name. Many plugins share the same tables and options.</li>
+      <li>Do not delete by a name that starts with <span class="mono">*</span>. It matches data of many plugins.</li>
+      <li>The scan is automated and can be wrong, so look at the rows first.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Where the data comes from</h2>
+    <p>We scan every plugin on WordPress.org with at least 1,000 active installs. We read its code, then install it on a test site, use it, uninstall it and compare the database at each step.</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Free to use with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Found something wrong? <a href="https://github.com/hamza-mairaj/orphanwp/issues">Report it on GitHub</a>. Not affiliated with WordPress or the plugin authors.</p></div></footer>
+
+<script>
+const $ = id => document.getElementById(id)
+// Names come from plugin code, so text is always added as text and never as HTML
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n }
+const LABEL = { table: 'Table', option: 'Option', transient: 'Transient', post_meta: 'Post meta', user_meta: 'User meta', term_meta: 'Term meta', comment_meta: 'Comment meta', wc_meta: 'WooCommerce meta', cron: 'Cron event', scheduled_action: 'Scheduled action', post_type: 'Post type', taxonomy: 'Taxonomy', role: 'Role', capability: 'Capability' }
+const cache = {}
+const load = url => cache[url] ??= fetch(url).then(r => r.ok ? r.json() : null).catch(() => { delete cache[url]; return null })
+const count = (n, one) => `${n.toLocaleString('en')} ${one}${n === 1 ? '' : 's'}`
+const plugins = load('plugins.json').then(p => p || [])
+
+// ---- one plugin ----
+async function show(slug, version) {
+  const box = $('plugin'), base = 'plugins/' + encodeURIComponent(slug)
+  const d = await load(version ? `${base}/${encodeURIComponent(version)}.json` : base + '.json')
+  if (!d) { box.replaceChildren(el('h2', { textContent: 'We have no data for ' + slug }), el('p', { textContent: 'It may have fewer than 1,000 active installs, or it is not on WordPress.org. Check the spelling, or search for a table or option name instead.' })); return }
+  const order = Object.keys(LABEL)
+  d.items.sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type))
+  const seen = d.items.filter(i => i.seen_live && i.left_behind !== null), rest = d.items.filter(i => !seen.includes(i))
+  const stays = seen.filter(i => i.left_behind).length
+  const info = (await plugins).find(p => p.slug === slug)
+
+  const pick = el('select', { ariaLabel: 'Version', onchange: () => open(slug, pick.value) }, ...d.versions.map(v => el('option', { value: v, textContent: v, selected: v === d.version })))
+  const about = el('p', {}, 'Version ', d.versions.length > 1 ? pick : d.version, info ? `, ${info.active_installs.toLocaleString('en')}+ active installs` : '')
+  const verdict = el('p', { className: 'verdict', role: 'status' })
+  const table = rows(seen)
+  const button = el('button', { type: 'button', onclick: () => set(!table.classList.contains('gone')) })
+  function set(gone) {
+    table.classList.toggle('gone', gone)
+    button.textContent = gone ? 'Install it again' : 'Uninstall it'
+    verdict.textContent = !gone ? `We saw this plugin add ${count(seen.length, 'item')} to the database.`
+      : stays ? `${stays.toLocaleString('en')} of ${count(seen.length, 'item')} stayed in the database.` : 'It cleaned up everything we saw it add.'
+  }
+  set(false)
+  const parts = [el('div', { className: 'head' }, el('div', {}, el('h2', { textContent: d.title || slug }), about), ...(seen.length ? [button] : []))]
+  if (seen.length) parts.push(verdict, table)
+  else parts.push(el('p', { className: 'verdict', textContent: !d.items.length ? 'We found nothing this plugin adds to the database.' : d.live_tested ? 'We could not see what stays after uninstall. The items below come from its code.' : 'This plugin did not run on our test site. The items below come from its code.' }))
+  if (rest.length) parts.push(el('details', { open: !seen.length }, el('summary', { textContent: `${count(rest.length, 'more item')} found in the code` }),
+    el('p', { textContent: 'The plugin can create these, for example when you use a certain feature. We do not know if they stay after uninstall. A * is a part that changes.' }), rows(rest)))
+  box.replaceChildren(...parts)
+}
+
+function rows(items) {
+  const cell = (text, mono) => el('td', { className: mono ? 'mono' : '' }, el('div', {}, mono ? el('span', { textContent: text }) : text))
+  return el('table', {}, el('thead', {}, el('tr', {}, el('th', { textContent: 'Type', scope: 'col' }), el('th', { textContent: 'Name', scope: 'col' }))),
+    el('tbody', {}, ...items.map(i => el('tr', { className: i.left_behind === null ? '' : i.left_behind ? 'stays' : 'removed' }, cell(LABEL[i.type] || i.type), cell(i.name, true)))))
+}
+
+function open(slug, version) {
+  history.pushState(null, '', '?plugin=' + encodeURIComponent(slug) + (version ? '&version=' + encodeURIComponent(version) : ''))
+  $('hits').hidden = true
+  return show(slug, version).then(() => $('plugin').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }))
+}
+const fromUrl = () => { const u = new URLSearchParams(location.search); show(u.get('plugin') || 'contact-form-7', u.get('version')) }
+addEventListener('popstate', fromUrl)
+
+// ---- search ----
+const key = n => n.toLowerCase().slice(0, 2).replace(/[^a-z0-9]/g, '_').padEnd(2, '_')
+const matches = (pattern, name) => pattern === name || (pattern.includes('*') && new RegExp('^' + pattern.split('*').map(p => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('.*') + '$').test(name))
+
+async function owners(text) {
+  const name = text.replace(/^_(site_)?transient_(timeout_)?/, '')
+  const jobs = ['option', 'transient', 'table', 'post_meta', 'user_meta', 'term_meta', 'cron'].map(async type => {
+    const n = type === 'table' ? name.replace(/^wp_/, '') : name
+    const list = await load(`names/${type}/${key(n)}.json`) || []
+    return list.filter(x => x.match !== 'vague' && matches(x.name, n)).map(x => ({ type, ...x }))
+  })
+  return (await Promise.all(jobs)).flat().sort((a, b) => (a.match > b.match) - (a.match < b.match)).slice(0, 8)
+}
+
+let turn = 0, timer
+async function search() {
+  const text = $('q').value.trim(), now = ++turn, box = $('hits')
+  if (text.length < 2) { box.hidden = true; return }
+  const low = text.toLowerCase(), all = await plugins
+  const score = p => p.slug === low || p.title.toLowerCase() === low ? 0 : p.slug.startsWith(low) || p.title.toLowerCase().startsWith(low) ? 1 : 2
+  const found = all.filter(p => p.slug.includes(low) || p.title.toLowerCase().includes(low)).sort((a, b) => score(a) - score(b)).slice(0, 7)
+  const names = text.length > 3 && !/\s/.test(text) ? await owners(text) : []
+  if (now !== turn) return
+  const link = slug => el('a', { href: '?plugin=' + encodeURIComponent(slug), textContent: slug, onclick: e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); open(slug) } })
+  // The plugin list is sorted by installs, so the position is the rank
+  const place = new Map(all.map((p, i) => [p.slug, i])), rank = slug => place.get(slug) ?? Infinity
+  const out = [], byName = [], byPlugin = []
+  if (names.length) byName.push(el('h2', { textContent: 'Who creates this name' }), ...names.map(x => {
+    const who = x.plugins.filter(p => p !== 'wordpress').sort((a, b) => rank(a) - rank(b)).slice(0, 6).flatMap((p, i) => [i ? ', ' : '', link(p)])
+    if (x.plugins.includes('wordpress')) who.unshift('WordPress itself' + (who.length ? ', ' : ''))
+    if (x.plugins.length > 7) who.push(` and ${x.plugins.length - 6} more`)
+    return el('div', { className: 'owner' }, el('div', {}, LABEL[x.type] + ' ', el('span', { className: 'mono', textContent: x.name })), el('div', {}, ...who))
+  }))
+  if (found.length) byPlugin.push(el('h2', { textContent: 'Plugins' }), ...found.map(p => {
+    const a = link(p.slug); a.className = 'hit'
+    a.replaceChildren(el('span', { textContent: p.title }), el('span', { textContent: p.live_tested ? (p.left_behind ? `${p.left_behind.toLocaleString('en')} left behind` : 'none seen left') : 'not live tested' }))
+    return a
+  }))
+  out.push(...(found.length && score(found[0]) < 2 ? [...byPlugin, ...byName] : [...byName, ...byPlugin]))
+  if (!out.length) out.push(el('p', { textContent: 'No plugin or exact name matches. Check the spelling, or type the full option, table or meta key.' }))
+  box.replaceChildren(...out)
+  box.hidden = false
+}
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150) })
+$('q').addEventListener('focus', search)
+addEventListener('keydown', e => { if (e.key === 'Escape') $('hits').hidden = true })
+addEventListener('click', e => { if (!e.target.closest('.search')) $('hits').hidden = true })
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') $('hits').querySelector('a')?.click() })
+
+fromUrl()
+</script>
+</body>
+</html>
