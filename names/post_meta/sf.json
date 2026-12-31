@@ -1,1 +1,1 @@
-[{"name":"sfwd-courses_wcf_course_template","match":"exact","plugins":["cartflows"]}]
+[{"name":"sfly_guest_author_description","match":"exact","plugins":["guest-author-name"]},{"name":"sfly_guest_author_email","match":"exact","plugins":["guest-author-name"]},{"name":"sfly_guest_author_names","match":"exact","plugins":["guest-author-name"]},{"name":"sfly_guest_link","match":"exact","plugins":["guest-author-name"]},{"name":"sfwd-courses_wcf_course_template","match":"exact","plugins":["cartflows"]}]

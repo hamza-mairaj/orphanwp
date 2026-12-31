@@ -1,1 +1,1 @@
-[{"name":"vulolabs_logging_cleanup_notifima","match":"exact","plugins":["woocommerce-product-stock-alert"]}]
+[{"name":"vulolabs_logging_cleanup_catalogx","match":"exact","plugins":["woocommerce-catalog-enquiry"]},{"name":"vulolabs_logging_cleanup_multivendorx","match":"exact","plugins":["dc-woocommerce-multi-vendor"]},{"name":"vulolabs_logging_cleanup_notifima","match":"exact","plugins":["woocommerce-product-stock-alert"]}]

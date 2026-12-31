@@ -1,0 +1,1 @@
+[{"name":"kubio_ai_page_context","match":"exact","plugins":["kubio"]},{"name":"kubio_recommendation_popup","match":"exact","plugins":["kubio"]},{"name":"kubio_template_autosave_type","match":"exact","plugins":["kubio"]}]

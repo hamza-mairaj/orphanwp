@@ -1,1 +1,1 @@
-[{"name":"ddp_ddp_totaltime","match":"exact","plugins":["delete-duplicate-posts"]},{"name":"ddp_return_duplicates","match":"exact","plugins":["delete-duplicate-posts"]}]
+[{"name":"dd_el_rate_*","match":"specific","plugins":["drag-and-drop-file-upload-for-elementor-forms"]},{"name":"ddp_ddp_totaltime","match":"exact","plugins":["delete-duplicate-posts"]},{"name":"ddp_return_duplicates","match":"exact","plugins":["delete-duplicate-posts"]}]

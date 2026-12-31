@@ -1,0 +1,1 @@
+[{"name":"hfd_rand_number","match":"exact","plugins":["hfd-epost-integration"]},{"name":"hfd_ship_number","match":"exact","plugins":["hfd-epost-integration"]},{"name":"hfd_sync_flag","match":"exact","plugins":["hfd-epost-integration"]}]

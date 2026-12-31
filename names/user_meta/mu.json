@@ -1,1 +1,1 @@
-[{"name":"multi_manager_wp_login_token","match":"exact","plugins":["multimanager-wp"]}]
+[{"name":"multi_manager_wp_login_token","match":"exact","plugins":["multimanager-wp"]},{"name":"multivendorx_active_store","match":"exact","plugins":["dc-woocommerce-multi-vendor"]},{"name":"multivendorx_dashboard_tasks","match":"exact","plugins":["dc-woocommerce-multi-vendor"]},{"name":"multivendorx_following_stores","match":"exact","plugins":["dc-woocommerce-multi-vendor"]}]

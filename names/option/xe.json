@@ -1,1 +1,1 @@
-[{"name":"xendit_notification_jwks_last_good","match":"exact","plugins":["woo-xendit-virtual-accounts"]}]
+[{"name":"xendit_notification_jwks_last_good","match":"exact","plugins":["woo-xendit-virtual-accounts"]},{"name":"xero_api_day_*","match":"specific","plugins":["myworks-sync-for-xero"]},{"name":"xero_daily_api_usage","match":"exact","plugins":["myworks-sync-for-xero"]},{"name":"xero_inv_status_for_unp_ord","match":"exact","plugins":["myworks-sync-for-xero"]},{"name":"xero_payment_reference_val_s","match":"exact","plugins":["myworks-sync-for-xero"]}]

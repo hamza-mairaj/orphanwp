@@ -1,1 +1,1 @@
-[{"name":"svi_bf_dismissed","match":"exact","plugins":["smart-variations-images"]},{"name":"svi_wizard_promo_dismissed_bf50-2026","match":"exact","plugins":["smart-variations-images"]}]
+[{"name":"svi_bf_dismissed","match":"exact","plugins":["smart-variations-images"]},{"name":"svi_wizard_promo_dismissed_bf50-2026","match":"exact","plugins":["smart-variations-images"]},{"name":"{prefix}svgator_api","match":"exact","plugins":["svgator"]}]

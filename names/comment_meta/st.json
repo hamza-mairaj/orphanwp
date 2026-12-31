@@ -1,1 +1,1 @@
-[{"name":"stars","match":"exact","plugins":["wp-travel-engine"]},{"name":"start","match":"exact","plugins":["sensei-lms"]},{"name":"status","match":"exact","plugins":["wp-file-upload"]}]
+[{"name":"stars","match":"exact","plugins":["wp-travel-engine"]},{"name":"start","match":"exact","plugins":["sensei-lms"]},{"name":"status","match":"exact","plugins":["wp-file-upload"]},{"name":"store_rating","match":"exact","plugins":["dc-woocommerce-multi-vendor"]},{"name":"store_rating_id","match":"exact","plugins":["dc-woocommerce-multi-vendor"]}]

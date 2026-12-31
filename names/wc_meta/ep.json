@@ -1,1 +1,1 @@
-[{"name":"epayment","match":"exact","plugins":["woo-vipps"]}]
+[{"name":"epayment","match":"exact","plugins":["woo-vipps"]},{"name":"epost_pickup_info","match":"exact","plugins":["hfd-epost-integration"]}]

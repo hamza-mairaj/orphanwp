@@ -1,1 +1,1 @@
-[{"name":"hfe_widgets_usage_cron","match":"exact","plugins":["header-footer-elementor"]}]
+[{"name":"hfd_schedule_auto_sync","match":"exact","plugins":["hfd-epost-integration"]},{"name":"hfe_widgets_usage_cron","match":"exact","plugins":["header-footer-elementor"]}]

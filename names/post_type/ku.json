@@ -1,0 +1,1 @@
+[{"name":"kubio-globals","match":"exact","plugins":["kubio"]},{"name":"kubio_changeset","match":"exact","plugins":["kubio"]},{"name":"kubio_favorites","match":"exact","plugins":["kubio"]},{"name":"kubio_recommend_page","match":"exact","plugins":["kubio"]},{"name":"kubio_section","match":"exact","plugins":["kubio"]}]

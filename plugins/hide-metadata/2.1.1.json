@@ -1,0 +1,1 @@
+{"slug":"hide-metadata","title":"Hide/Remove Metadata","version":"2.1.1","versions":["2.1.1","2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-31T04:50:28+00:00","items":[{"type":"option","name":"hide_metadata_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"hide-metadata.php:160"}]}

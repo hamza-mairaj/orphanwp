@@ -1,0 +1,1 @@
+{"slug":"noindex-pages","title":"Noindex Pages","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-31T04:55:01+00:00","items":[{"type":"post_meta","name":"noindex","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"noindex-pages.php:71"}]}
