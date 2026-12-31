@@ -1,0 +1,1 @@
+[{"name":"archive_per_page","match":"exact","plugins":["woocommerce-exporter"]},{"name":"arm_secondary_status","match":"exact","plugins":["uncanny-automator"]},{"name":"arraysubs_cron_health_notice_dismissed","match":"exact","plugins":["arraysubs"]},{"name":"artws_php_security_notice_dismissed","match":"exact","plugins":["woocommerce-for-japan"]}]

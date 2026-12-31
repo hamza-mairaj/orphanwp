@@ -1,0 +1,1 @@
+{"slug":"whatshelp-chat-button","title":"Chat Button & Custom ChatGPT-Powered Bot by GetButton.io","version":"1.9.2","versions":["1.9.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:40:06+00:00","items":[{"type":"option","name":"whatshelp-code","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"whatshelp.php:14"}]}

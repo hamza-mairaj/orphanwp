@@ -1,0 +1,1 @@
+[{"name":"mbt_author","match":"exact","plugins":["mybooktable"]},{"name":"mbt_genre","match":"exact","plugins":["mybooktable"]},{"name":"mbt_series","match":"exact","plugins":["mybooktable"]},{"name":"mbt_tag","match":"exact","plugins":["mybooktable"]}]

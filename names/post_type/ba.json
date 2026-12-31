@@ -1,0 +1,1 @@
+[{"name":"background","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"bafg","match":"exact","plugins":["beaf-before-and-after-gallery"]},{"name":"banner_templates","match":"exact","plugins":["wpsection"]},{"name":"basepress_feedback","match":"exact","plugins":["basepress"]}]

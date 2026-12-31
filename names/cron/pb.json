@@ -1,0 +1,1 @@
+[{"name":"pbb_analytics_expiry_clean","match":"exact","plugins":["popup-builder-block"]},{"name":"pbsw_ai_core_catalogue_refresh","match":"exact","plugins":["page-builder-sandwich-by-zinn-digital"]},{"name":"pbur_ts_tracker_send_event","match":"exact","plugins":["price-by-user-role-for-woocommerce"]}]

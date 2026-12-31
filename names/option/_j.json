@@ -1,0 +1,1 @@
+[{"name":"*javascript","match":"vague","plugins":["opening-hours"]},{"name":"_jetpack_pde_feedback_*","match":"specific","plugins":["jetpack"]},{"name":"_jltadminbar_settings","match":"exact","plugins":["admin-bar"]},{"name":"_jltadminbar_settings_is_synced","match":"exact","plugins":["admin-bar"]}]

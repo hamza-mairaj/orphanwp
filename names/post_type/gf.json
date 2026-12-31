@@ -1,0 +1,1 @@
+[{"name":"gfw_event","match":"exact","plugins":["gtmetrix-for-wordpress"]},{"name":"gfw_report","match":"exact","plugins":["gtmetrix-for-wordpress"]}]

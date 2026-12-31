@@ -1,0 +1,1 @@
+[{"name":"feedzy_cron","match":"exact","plugins":["feedzy-rss-feeds"]},{"name":"fetch_gsc_data_cronjob","match":"exact","plugins":["seo-repair-kit"]},{"name":"fetch_placeholders","match":"exact","plugins":["ezoic-integration"]}]

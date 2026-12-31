@@ -1,0 +1,1 @@
+{"slug":"woo-minicart","title":"Minicart for WooCommerce","version":"2.0.7","versions":["2.0.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:38:40+00:00","items":[{"type":"option","name":"wmc_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"on","location":"woo-minicart.php:38"}]}

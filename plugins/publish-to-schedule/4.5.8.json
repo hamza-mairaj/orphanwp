@@ -1,0 +1,1 @@
+{"slug":"publish-to-schedule","title":"Publish to Schedule","version":"4.5.8","versions":["4.5.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:52:12+00:00","items":[{"type":"option","name":"publish-to-schedule","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"publish-to-schedule-admin.php:45"}]}

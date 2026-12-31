@@ -1,0 +1,1 @@
+[{"name":"CREATED","match":"exact","plugins":["woo-vipps"]},{"name":"createaccount","match":"exact","plugins":["sezzle-woocommerce-payment","woocommerce"]},{"name":"created_via_order_id","match":"exact","plugins":["payment-gateway-for-authorize-net-for-woocommerce"]}]

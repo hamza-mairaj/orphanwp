@@ -1,0 +1,1 @@
+{"slug":"hide-admin-notices","title":"Hide Admin Notices","version":"2.1","versions":["2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:27:33+00:00","items":[{"type":"option","name":"hide-admin-notices-options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/Context.php:12"}]}

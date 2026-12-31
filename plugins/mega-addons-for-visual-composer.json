@@ -1,0 +1,1 @@
+{"slug":"mega-addons-for-visual-composer","title":"Mega Addons For WPBakery Page Builder","version":"4.4.0","versions":["4.4.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:22:09+00:00","items":[{"type":"option","name":"vc_save_data","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"main.php:240"}]}

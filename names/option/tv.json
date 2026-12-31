@@ -1,0 +1,1 @@
+[{"name":"tv_show_*_children","match":"vague","plugins":["masvideos"]},{"name":"tv_show_genre_children","match":"exact","plugins":["masvideos"]},{"name":"tve-tracking-allowed","match":"exact","plugins":["thrive-automator"]}]

@@ -1,0 +1,1 @@
+[{"name":"hb_booking","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_coupon","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_extra_room","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_room","match":"exact","plugins":["wp-hotel-booking"]}]

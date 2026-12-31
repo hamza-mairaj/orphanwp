@@ -1,0 +1,1 @@
+[{"name":"ws_opt_in","match":"exact","plugins":["woocommerce-sendinblue-newsletter-subscription"]},{"name":"wsc_advance_order_id","match":"exact","plugins":["mstore-api"]}]

@@ -1,0 +1,1 @@
+[{"name":"qahm_*","match":"vague","plugins":["qa-heatmap-analytics"]},{"name":"qahm_advanced_notice_dismissed","match":"exact","plugins":["qa-heatmap-analytics"]}]

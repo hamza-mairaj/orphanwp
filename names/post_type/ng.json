@@ -1,0 +1,1 @@
+[{"name":"ngg_album","match":"exact","plugins":["nextgen-gallery"]},{"name":"ngg_gallery","match":"exact","plugins":["nextgen-gallery"]},{"name":"ngg_pictures","match":"exact","plugins":["nextgen-gallery"]}]

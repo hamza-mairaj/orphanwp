@@ -1,0 +1,1 @@
+[{"name":"ms_support_ticket","match":"exact","plugins":["majestic-support"]},{"name":"ms_support_ticket_tickets","match":"exact","plugins":["majestic-support"]}]

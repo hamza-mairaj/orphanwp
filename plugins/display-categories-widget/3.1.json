@@ -1,0 +1,1 @@
+{"slug":"display-categories-widget","title":"Display Categories Widget","version":"3.1","versions":["3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:13:40+00:00","items":[{"type":"option","name":"widget_displaycategorieswidget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"display_categories_widget.php:19"}]}

@@ -1,0 +1,1 @@
+[{"name":"rpress_allergen","match":"exact","plugins":["restropress"]},{"name":"rpress_log_type","match":"exact","plugins":["restropress"]}]

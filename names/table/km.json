@@ -1,0 +1,1 @@
+[{"name":"kmcf7_messages","match":"exact","plugins":["cf7-message-filter"]},{"name":"kmcf7_migrations","match":"exact","plugins":["cf7-message-filter"]},{"name":"kmcf7_my_filters","match":"exact","plugins":["cf7-message-filter"]},{"name":"kmcf7_statistics","match":"exact","plugins":["cf7-message-filter"]}]

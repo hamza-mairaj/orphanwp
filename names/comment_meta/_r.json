@@ -1,0 +1,1 @@
+[{"name":"_rating","match":"exact","plugins":["ba-book-everything","learning-management-system"]},{"name":"_rating_*","match":"vague","plugins":["ba-book-everything"]},{"name":"_rtcl_google_review_id","match":"exact","plugins":["classified-listing"]}]

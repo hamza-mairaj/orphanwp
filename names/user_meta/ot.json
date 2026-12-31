@@ -1,0 +1,1 @@
+[{"name":"ot_fl_vm_promo_closed_at","match":"exact","plugins":["ot-flatsome-vertical-menu"]},{"name":"otgs_installer_hide_plan_plugins","match":"exact","plugins":["woocommerce-multilingual"]},{"name":"other","match":"exact","plugins":["erp"]},{"name":"ots_notice_dashboard_notice_state","match":"exact","plugins":["wc-shippo-shipping"]}]

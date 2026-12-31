@@ -1,0 +1,1 @@
+[{"name":"cfp_pro_migrate_product_batch","match":"exact","plugins":["woocommerce-call-for-price"]},{"name":"cfp_pro_migrate_single_product","match":"exact","plugins":["woocommerce-call-for-price"]}]

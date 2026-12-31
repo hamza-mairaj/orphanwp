@@ -1,0 +1,1 @@
+[{"name":"rzp_webhook_requests","match":"exact","plugins":["woo-razorpay"]}]

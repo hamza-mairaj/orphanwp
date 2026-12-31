@@ -1,0 +1,1 @@
+[{"name":"xt_statistic","match":"exact","plugins":["xt-visitor-counter"]},{"name":"xtfw_event_days","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]},{"name":"xtfw_events","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]}]

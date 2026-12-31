@@ -1,0 +1,1 @@
+{"slug":"disable-gutenberg-autosave","title":"Disable Gutenberg Autosave","version":"1.0.19","versions":["1.0.19"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:13:14+00:00","items":[{"type":"option","name":"dga-autosave-interval","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"disable-gutenberg-autosave.php:83"}]}

@@ -1,0 +1,1 @@
+[{"name":"tk_google_fonts_options","match":"exact","plugins":["tk-google-fonts"]},{"name":"tkf_script_async","match":"exact","plugins":["tockify-events-calendar"]},{"name":"tkf_script_defer","match":"exact","plugins":["tockify-events-calendar"]},{"name":"tkgf_fonts_format","match":"exact","plugins":["tk-google-fonts"]}]

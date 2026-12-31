@@ -1,0 +1,1 @@
+{"slug":"wps-child-theme-generator","title":"WPS Child Theme Generator","version":"1.5.5.3","versions":["1.5.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:08:51+00:00","items":[{"type":"transient","name":"wps_plugins_adds","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"classes/pub.php:46"}]}

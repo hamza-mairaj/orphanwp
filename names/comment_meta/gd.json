@@ -1,0 +1,1 @@
+[{"name":"gd_comment_author_notified","match":"exact","plugins":["geodirectory"]},{"name":"gd_listing_author_notified","match":"exact","plugins":["geodirectory"]},{"name":"gdpr-compliance-cookie-consent","match":"exact","plugins":["gdpr-compliance-cookie-consent"]},{"name":"gdpr_agree","match":"exact","plugins":["woo-photo-reviews"]}]

@@ -1,0 +1,1 @@
+[{"name":"lrm_overview_hidden","match":"exact","plugins":["ajax-login-and-registration-modal-popup"]},{"name":"{prefix}lrgalite-user_options","match":"exact","plugins":["lara-google-analytics"]}]

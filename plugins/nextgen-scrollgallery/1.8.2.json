@@ -1,0 +1,1 @@
+{"slug":"nextgen-scrollgallery","title":"NextGEN Scroll Gallery","version":"1.8.2","versions":["1.8.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:32:48+00:00","items":[{"type":"option","name":"SG_Options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"nggScrollGallery.php:749"}]}

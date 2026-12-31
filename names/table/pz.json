@@ -1,0 +1,1 @@
+[{"name":"pz_linkcard","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_linkcard_click","match":"exact","plugins":["pz-linkcard"]}]

@@ -1,0 +1,1 @@
+[{"name":"ckwc_opt_in","match":"exact","plugins":["convertkit-for-woocommerce"]},{"name":"ckwc_opted_in","match":"exact","plugins":["convertkit-for-woocommerce"]},{"name":"ckwc_purchase_data_id","match":"exact","plugins":["checkview","convertkit-for-woocommerce"]},{"name":"ckwc_purchase_data_sent","match":"exact","plugins":["checkview","convertkit-for-woocommerce"]}]

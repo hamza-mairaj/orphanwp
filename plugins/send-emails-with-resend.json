@@ -1,0 +1,1 @@
+{"slug":"send-emails-with-resend","title":"Send Emails with Resend","version":"1.3.1","versions":["1.3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:47:44+00:00","items":[{"type":"option","name":"resend_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"classes/class-resend-settings.php:23"}]}

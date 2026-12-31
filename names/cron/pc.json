@@ -1,0 +1,1 @@
+[{"name":"pcc_cron_fetch_remote","match":"exact","plugins":["plugin-compatibility-checker"]}]

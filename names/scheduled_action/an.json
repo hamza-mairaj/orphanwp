@@ -1,0 +1,1 @@
+[{"name":"andreani_classify_batch","match":"exact","plugins":["andreani-shipping"]},{"name":"andreani_send_customer_email","match":"exact","plugins":["andreani-shipping"]},{"name":"andreani_tracking_sync","match":"exact","plugins":["andreani-shipping"]}]

@@ -1,0 +1,1 @@
+{"slug":"color-mobile-browser-address-bar","title":"Color Mobile Browser Address Bar","version":"1.0.10","versions":["1.0.10"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:42:07+00:00","items":[{"type":"option","name":"cmbab_color_value","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:10"}]}

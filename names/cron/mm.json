@@ -1,0 +1,1 @@
+[{"name":"mmr_minify","match":"exact","plugins":["merge-minify-refresh"]},{"name":"mmr_minify_check","match":"exact","plugins":["merge-minify-refresh"]}]

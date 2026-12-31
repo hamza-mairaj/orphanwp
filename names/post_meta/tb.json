@@ -1,0 +1,1 @@
+[{"name":"tbk_link","match":"exact","plugins":["keydatas"]},{"name":"tbms_post_data_*","match":"specific","plugins":["team-builder-member-showcase"]},{"name":"tbp_custom_css","match":"exact","plugins":["themify-builder"]},{"name":"tbp_custom_js","match":"exact","plugins":["themify-builder"]}]

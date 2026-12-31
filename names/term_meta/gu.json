@@ -1,0 +1,1 @@
+[{"name":"guest_review","match":"exact","plugins":["directorist"]},{"name":"guid","match":"exact","plugins":["podlove-podcasting-plugin-for-wordpress"]},{"name":"gutentor_meta","match":"exact","plugins":["gutentor"]},{"name":"gutslider_color","match":"exact","plugins":["slider-blocks"]}]

@@ -1,0 +1,1 @@
+[{"name":"person_*","match":"vague","plugins":["masvideos"]},{"name":"person_cat","match":"exact","plugins":["masvideos"]},{"name":"person_tag","match":"exact","plugins":["masvideos"]},{"name":"person_visibility","match":"exact","plugins":["masvideos"]}]

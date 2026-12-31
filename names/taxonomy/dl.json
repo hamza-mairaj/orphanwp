@@ -1,0 +1,1 @@
+[{"name":"dlm_download_category","match":"exact","plugins":["download-monitor"]},{"name":"dlm_download_tag","match":"exact","plugins":["download-monitor"]}]

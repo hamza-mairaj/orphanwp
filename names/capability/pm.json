@@ -1,0 +1,1 @@
+[{"name":"pm_admin","match":"exact","plugins":["wedevs-project-manager"]},{"name":"pm_manager","match":"exact","plugins":["wedevs-project-manager"]},{"name":"pms_subscription_plan_*","match":"specific","plugins":["paid-member-subscriptions"]}]

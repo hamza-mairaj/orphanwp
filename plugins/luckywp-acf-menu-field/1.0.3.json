@@ -1,0 +1,1 @@
+{"slug":"luckywp-acf-menu-field","title":"LuckyWP ACF Menu Field","version":"1.0.3","versions":["1.0.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:26:21+00:00","items":[{"type":"option","name":"lwpamf_rate_time","match":"exact","in_code":false,"seen_live":true,"left_behind":true,"autoload":"auto","location":null}]}

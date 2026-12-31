@@ -1,0 +1,1 @@
+{"slug":"kintone-form","title":"Form data to kintone","version":"2.29.2","versions":["2.29.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:17:04+00:00","items":[{"type":"transient","name":"my-custom-admin-errors","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/class-kintone-form-admin.php:1183"}]}

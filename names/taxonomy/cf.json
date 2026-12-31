@@ -1,0 +1,1 @@
+[{"name":"cf-geoplugin-city","match":"exact","plugins":["cf-geoplugin"]},{"name":"cf-geoplugin-country","match":"exact","plugins":["cf-geoplugin"]},{"name":"cf-geoplugin-postcode","match":"exact","plugins":["cf-geoplugin"]},{"name":"cf-geoplugin-region","match":"exact","plugins":["cf-geoplugin"]},{"name":"cfb_flipbook_category","match":"exact","plugins":["flip-boxes"]}]

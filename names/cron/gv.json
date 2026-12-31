@@ -1,0 +1,1 @@
+[{"name":"gvectors_abandoned_checkout_check","match":"exact","plugins":["wpdiscuz","wpforo"]},{"name":"gvectors_blocked_updates_notify","match":"exact","plugins":["wpdiscuz","wpforo"]},{"name":"gvectors_daily_news_sync","match":"exact","plugins":["wpdiscuz","wpforo"]},{"name":"gvectors_revalidate","match":"exact","plugins":["wpdiscuz","wpforo"]}]

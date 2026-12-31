@@ -1,0 +1,1 @@
+[{"name":"w3tc_imageservice","match":"exact","plugins":["w3-total-cache"]},{"name":"w3tc_imageservice_file","match":"exact","plugins":["w3-total-cache"]}]

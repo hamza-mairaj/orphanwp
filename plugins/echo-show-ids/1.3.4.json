@@ -1,0 +1,1 @@
+{"slug":"echo-show-ids","title":"Show IDs by Echo","version":"1.3.4","versions":["1.3.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:56:08+00:00","items":[{"type":"option","name":"epsi_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"no","location":"echo-show-ids.php:169"}]}

@@ -1,0 +1,1 @@
+[{"name":"es_color","match":"exact","plugins":["estatik"]},{"name":"es_default_term","match":"exact","plugins":["estatik"]},{"name":"es_icon","match":"exact","plugins":["estatik"]},{"name":"es_is_deactivated_term","match":"exact","plugins":["estatik"]}]

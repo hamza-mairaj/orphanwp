@@ -1,0 +1,1 @@
+[{"name":"vp_woo_pont_mpl_shipments","match":"exact","plugins":["hungarian-pickup-points-for-woocommerce"]},{"name":"vphrm_log","match":"exact","plugins":["http-requests-manager"]},{"name":"vphrm_log_page","match":"exact","plugins":["http-requests-manager"]}]

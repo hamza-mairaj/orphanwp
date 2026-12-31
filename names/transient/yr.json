@@ -1,0 +1,1 @@
+[{"name":"yrc_*","match":"vague","plugins":["yourchannel"]},{"name":"yrc_*_perm","match":"vague","plugins":["yourchannel"]},{"name":"yrw_refresh_reviews_*","match":"specific","plugins":["widget-yelp-reviews"]}]

@@ -1,0 +1,1 @@
+{"slug":"auto-hide-admin-bar","title":"Auto Hide Admin Bar","version":"1.8.0","versions":["1.8.0"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T20:13:15+00:00","items":[{"type":"option","name":"ahab_plugin_options","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"app/class-options.php:231"}]}

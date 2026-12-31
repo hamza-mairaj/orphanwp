@@ -1,0 +1,1 @@
+[{"name":"ao_post_optimize","match":"exact","plugins":["autoptimize"]},{"name":"aol_ad_author","match":"exact","plugins":["apply-online"]},{"name":"aol_ad_id","match":"exact","plugins":["apply-online"]}]

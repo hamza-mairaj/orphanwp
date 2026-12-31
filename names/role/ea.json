@@ -1,0 +1,1 @@
+[{"name":"eac_accountant","match":"exact","plugins":["wp-ever-accounting"]},{"name":"eac_auditor","match":"exact","plugins":["wp-ever-accounting"]},{"name":"eac_manager","match":"exact","plugins":["wp-ever-accounting"]}]

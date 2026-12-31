@@ -1,0 +1,1 @@
+[{"name":"genesis_custom_block","match":"exact","plugins":["genesis-custom-blocks"]},{"name":"getgenie_chat","match":"exact","plugins":["getgenie"]},{"name":"getgenie_history","match":"exact","plugins":["getgenie"]},{"name":"getwid_template_part","match":"exact","plugins":["getwid"]}]

@@ -1,0 +1,1 @@
+[{"name":"pj-news-ticker-options","match":"exact","plugins":["pj-news-ticker"]},{"name":"pj_wpdb_sessions_version","match":"exact","plugins":["custom-registration-form-builder-with-submission-manager"]}]

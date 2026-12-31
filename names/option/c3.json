@@ -1,0 +1,1 @@
+[{"name":"c3_debug_settings","match":"exact","plugins":["c3-cloudfront-clear-cache"]},{"name":"c3_settings","match":"exact","plugins":["c3-cloudfront-clear-cache"]}]

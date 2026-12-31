@@ -1,0 +1,1 @@
+[{"name":"gkit_mc_rl_*","match":"specific","plugins":["gutenkit-blocks-addon"]},{"name":"gkt_deactivated_notice_id","match":"exact","plugins":["ghostkit"]}]

@@ -1,0 +1,1 @@
+[{"name":"qtr_admin_users_snapshots","match":"exact","plugins":["quttera-web-malware-scanner"]},{"name":"qtr_alarms","match":"exact","plugins":["quttera-web-malware-scanner"]}]

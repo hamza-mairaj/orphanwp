@@ -1,0 +1,1 @@
+[{"name":"mlsimport_background_process_per_item","match":"exact","plugins":["mlsimport"]},{"name":"mlsimport_home_comparison_send","match":"exact","plugins":["mlsimport"]},{"name":"mlsimport_saved_search_send","match":"exact","plugins":["mlsimport"]}]

@@ -1,0 +1,1 @@
+[{"name":"ht_contactform_remove_old_entries","match":"exact","plugins":["ht-contactform"]},{"name":"ht_form_drafts_cleanup","match":"exact","plugins":["ht-contactform"]},{"name":"ht_form_temp_files_cleanup","match":"exact","plugins":["ht-contactform"]},{"name":"htmega_cleanup_backups","match":"exact","plugins":["ht-mega-for-elementor"]}]

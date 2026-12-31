@@ -1,0 +1,1 @@
+[{"name":"mptbm_booking_id","match":"exact","plugins":["ecab-taxi-booking-manager"]},{"name":"mptbm_review_added_by_admin","match":"exact","plugins":["ecab-taxi-booking-manager"]},{"name":"mptbm_review_driver_id","match":"exact","plugins":["ecab-taxi-booking-manager"]}]

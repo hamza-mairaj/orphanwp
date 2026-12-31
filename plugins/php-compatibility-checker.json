@@ -1,0 +1,1 @@
+{"slug":"php-compatibility-checker","title":"PHP Compatibility Checker","version":"1.6.3","versions":["1.6.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:05:52+00:00","items":[{"type":"option","name":"wpephpcompat_is_wptide","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"wpengine-phpcompat.php:137"}]}

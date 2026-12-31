@@ -1,0 +1,1 @@
+[{"name":"ckwc_opt_in","match":"exact","plugins":["convertkit-for-woocommerce"]},{"name":"ckwc_subscription","match":"exact","plugins":["convertkit-for-woocommerce"]}]

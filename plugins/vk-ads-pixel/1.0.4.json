@@ -1,0 +1,1 @@
+{"slug":"vk-ads-pixel","title":"VK Ads Pixel plugin","version":"1.0.4","versions":["1.0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:58:01+00:00","items":[{"type":"option","name":"vkpixel_text","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"vkpixel.php:30"}]}

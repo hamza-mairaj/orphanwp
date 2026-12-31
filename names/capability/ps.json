@@ -1,0 +1,1 @@
+[{"name":"psc_post_grid_settings","match":"exact","plugins":["post-slider-carousel"]},{"name":"psc_post_slider_settings","match":"exact","plugins":["post-slider-carousel"]},{"name":"psc_preview_post_grid","match":"exact","plugins":["post-slider-carousel"]},{"name":"psc_preview_post_slider","match":"exact","plugins":["post-slider-carousel"]}]

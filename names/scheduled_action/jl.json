@@ -1,0 +1,1 @@
+[{"name":"jltma_optimize_image_background","match":"exact","plugins":["master-addons"]},{"name":"jltma_template_kits_cache_update","match":"exact","plugins":["master-addons"]},{"name":"jltma_templates_cache_update","match":"exact","plugins":["master-addons"]}]

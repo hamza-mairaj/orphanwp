@@ -1,0 +1,1 @@
+{"slug":"awp-companion","title":"A WP Life Companion","version":"1.6.6","versions":["1.6.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:09:47+00:00","items":[{"type":"option","name":"fresh_website_activate","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/awp-companion-activator.php:48"}]}

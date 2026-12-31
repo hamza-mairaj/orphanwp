@@ -1,0 +1,1 @@
+[{"name":"og-admin-notice-activation-pro","match":"exact","plugins":["responsive-menu"]},{"name":"og_*_3.4.0","match":"vague","plugins":["og"]},{"name":"og_1_3.4.0_en_US","match":"exact","plugins":["og"]},{"name":"ogf_external_font_css_*","match":"specific","plugins":["olympus-google-fonts"]}]

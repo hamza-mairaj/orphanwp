@@ -1,0 +1,1 @@
+[{"name":"cveo_dismiss_notice","match":"exact","plugins":["classic-visual-editor-options"]},{"name":"cvwp_ignore_notice_nag","match":"exact","plugins":["videographywp"]},{"name":"{prefix}cvm_bulk_import_mode","match":"exact","plugins":["codeflavors-vimeo-video-post-lite"]}]

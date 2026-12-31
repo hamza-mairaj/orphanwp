@@ -1,0 +1,1 @@
+{"slug":"meks-easy-social-share","title":"Meks Easy Social Share","version":"1.3","versions":["1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:35:25+00:00","items":[{"type":"option","name":"meks_ess_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/class-share.php:302"}]}

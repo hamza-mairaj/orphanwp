@@ -1,0 +1,1 @@
+[{"name":"bbp_blocked","match":"exact","plugins":["bbpress"]},{"name":"bbp_keymaster","match":"exact","plugins":["bbp-style-pack","bbpress"]},{"name":"bbp_moderator","match":"exact","plugins":["bbpress"]},{"name":"bbp_participant","match":"exact","plugins":["bbpress"]},{"name":"bbp_spectator","match":"exact","plugins":["bbpress"]}]

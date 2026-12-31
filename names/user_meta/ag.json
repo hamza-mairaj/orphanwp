@@ -1,0 +1,1 @@
+[{"name":"aga_saved_addresses","match":"exact","plugins":["autocomplete-google-address"]},{"name":"agency_id","match":"exact","plugins":["ulisting"]},{"name":"agent_update","match":"exact","plugins":["wpcasa"]},{"name":"ags-theme-demo-import-state","match":"exact","plugins":["wp-layouts"]}]

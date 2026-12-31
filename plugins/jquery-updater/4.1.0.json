@@ -1,0 +1,1 @@
+{"slug":"jquery-updater","title":"jQuery Updater","version":"4.1.0","versions":["4.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:40:46+00:00","items":[{"type":"transient","name":"jqu_admin_notice","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":null,"location":"jquery-updater.php:78"}]}

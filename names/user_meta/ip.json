@@ -1,0 +1,1 @@
+[{"name":"ip_location_block_admin_ui","match":"exact","plugins":["ip-location-block"]},{"name":"ip_logs","match":"exact","plugins":["injection-guard"]},{"name":"ipanorama_happyvr_promo_dismissed","match":"exact","plugins":["ipanorama-360-virtual-tour-builder-lite"]}]

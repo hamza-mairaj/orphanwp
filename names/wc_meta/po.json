@@ -1,0 +1,1 @@
+[{"name":"Points","match":"exact","plugins":["points-and-rewards-for-woocommerce"]},{"name":"post_title","match":"exact","plugins":["wp-ultimate-csv-importer"]},{"name":"postalCode","match":"exact","plugins":["woo-vipps"]},{"name":"posted_attributes","match":"exact","plugins":["woocommerce"]}]

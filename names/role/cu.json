@@ -1,0 +1,1 @@
+[{"name":"custom_permalinks_manager","match":"exact","plugins":["custom-permalinks"]},{"name":"customer","match":"exact","plugins":["ba-book-everything","better-payment","ecommerce-product-catalog","tier-pricing-table","wcfm-marketplace-rest-api","woocommerce","woocommerce-payments"]}]

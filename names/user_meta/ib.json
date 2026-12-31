@@ -1,0 +1,1 @@
+[{"name":"iban","match":"exact","plugins":["facturare-persoana-fizica-sau-juridica"]}]

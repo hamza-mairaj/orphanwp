@@ -1,0 +1,1 @@
+[{"name":"jitsi_meet_wp_affiliate_notice_interval","match":"exact","plugins":["webinar-and-video-conference-with-jitsi-meet"]},{"name":"jitsi_meet_wp_review_notice_interval","match":"exact","plugins":["webinar-and-video-conference-with-jitsi-meet"]},{"name":"jitsi_saved_jwt_*","match":"specific","plugins":["webinar-and-video-conference-with-jitsi-meet"]}]

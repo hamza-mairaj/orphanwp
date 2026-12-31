@@ -1,0 +1,1 @@
+{"slug":"sidebar-login","title":"Sidebar Login","version":"3.1.0","versions":["3.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:08:54+00:00","items":[{"type":"option","name":"widget_wp_sidebarlogin","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"src/Widget.php:29"}]}

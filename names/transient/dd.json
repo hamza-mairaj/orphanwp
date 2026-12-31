@@ -1,0 +1,1 @@
+[{"name":"ddp_ddp_totaltime","match":"exact","plugins":["delete-duplicate-posts"]},{"name":"ddp_return_duplicates","match":"exact","plugins":["delete-duplicate-posts"]}]

@@ -1,0 +1,1 @@
+{"slug":"tag-dropdown-widget","title":"Taxonomy Dropdown Widget","version":"2.3.4","versions":["2.3.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:45:16+00:00","items":[{"type":"option","name":"widget_taxonomy_dropdown_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"tag-dropdown-widget.php:232"}]}

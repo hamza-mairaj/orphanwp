@@ -1,0 +1,1 @@
+[{"name":"ghostkit_custom_css","match":"exact","plugins":["ghostkit"]},{"name":"ghostkit_custom_js_foot","match":"exact","plugins":["ghostkit"]},{"name":"ghostkit_custom_js_head","match":"exact","plugins":["ghostkit"]},{"name":"ghostkit_customizer_options","match":"exact","plugins":["ghostkit"]},{"name":"ghostkit_typography","match":"exact","plugins":["ghostkit"]}]

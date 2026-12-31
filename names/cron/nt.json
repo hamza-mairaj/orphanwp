@@ -1,0 +1,1 @@
+[{"name":"ntfm_cleanup_failed_subscriptions","match":"exact","plugins":["notification-master"]},{"name":"ntfm_delete_logs","match":"exact","plugins":["notification-master"]},{"name":"ntfm_notifications_delete_logs","match":"exact","plugins":["notification-master"]}]

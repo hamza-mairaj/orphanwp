@@ -1,0 +1,1 @@
+{"slug":"automatic-responsive-tables","title":"Automatic Responsive Tables","version":"1.3","versions":["1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:38:16+00:00","items":[{"type":"option","name":"responsive_tables_opt","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"automatic-responsive-tables.php:124"}]}

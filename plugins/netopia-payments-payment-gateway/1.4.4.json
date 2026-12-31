@@ -1,0 +1,1 @@
+{"slug":"netopia-payments-payment-gateway","title":"NETOPIA Payments Payment Gateway","version":"1.4.4","versions":["1.4.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:49:32+00:00","items":[{"type":"option","name":"*_content","match":"vague","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wc-netopiapayments-gateway.php:1049"}]}

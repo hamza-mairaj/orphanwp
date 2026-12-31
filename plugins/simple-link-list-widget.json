@@ -1,0 +1,1 @@
+{"slug":"simple-link-list-widget","title":"Simple Link List Widget","version":"0.3.2","versions":["0.3.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:40:41+00:00","items":[{"type":"option","name":"widget_list","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"simple-link-list-widget.php:14"}]}

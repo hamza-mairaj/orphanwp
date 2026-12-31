@@ -1,0 +1,1 @@
+[{"name":"etn_event_ids","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_status_update_key","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_ticket_variations","match":"exact","plugins":["wp-event-solution"]}]

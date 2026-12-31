@@ -1,0 +1,1 @@
+[{"name":"pending_confirmation_msg","match":"exact","plugins":["directorist"]},{"name":"per_category_admin_commission","match":"exact","plugins":["dokan-lite"]},{"name":"permalink","match":"exact","plugins":["directorist"]},{"name":"pet_bazaar_product_cat_icon","match":"exact","plugins":["ecommerce-companion"]}]

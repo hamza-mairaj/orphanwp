@@ -1,0 +1,1 @@
+{"slug":"auto-image-alt","title":"Auto Image Alt Attribute","version":"1.2","versions":["1.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:20:46+00:00","items":[{"type":"option","name":"auto_image_alt","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"auto-image-alt.php:27"}]}

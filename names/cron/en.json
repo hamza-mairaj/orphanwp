@@ -1,0 +1,1 @@
+[{"name":"envira_admin_notifications_update","match":"exact","plugins":["envira-gallery-lite"]},{"name":"envira_usage_tracking_cron","match":"exact","plugins":["envira-gallery-lite"]}]

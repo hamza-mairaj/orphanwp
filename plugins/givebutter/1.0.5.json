@@ -1,0 +1,1 @@
+{"slug":"givebutter","title":"Givebutter Widget","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:33:31+00:00","items":[{"type":"option","name":"givebutter-widget-account","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"givebutter-widget.php:83"}]}

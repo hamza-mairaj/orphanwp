@@ -1,0 +1,1 @@
+[{"name":"pdfp_stats_prune","match":"exact","plugins":["pdf-poster"]},{"name":"pdtr_auto_hook","match":"exact","plugins":["updater"]}]

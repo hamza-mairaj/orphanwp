@@ -1,0 +1,1 @@
+{"slug":"simple-site-map-page","title":"Simple Site Map Page","version":"1.2.2","versions":["1.2.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:45:40+00:00","items":[{"type":"option","name":"ssmp_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin/ssmp-admin.php:28"}]}

@@ -1,0 +1,1 @@
+{"slug":"kboard-widget","title":"KBoard 위젯 – 워드프레스 게시판","version":"1.1","versions":["1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:47:09+00:00","items":[{"type":"option","name":"widget_kboard_widget","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"class/KBoardWidget.class.php:10"}]}

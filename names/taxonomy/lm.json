@@ -1,0 +1,1 @@
+[{"name":"lmat_language","match":"exact","plugins":["translate-words"]},{"name":"lmat_post_translations","match":"exact","plugins":["translate-words"]},{"name":"lmat_term_language","match":"exact","plugins":["translate-words"]},{"name":"lmat_term_translations","match":"exact","plugins":["translate-words"]}]

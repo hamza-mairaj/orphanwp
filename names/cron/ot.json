@@ -1,0 +1,1 @@
+[{"name":"otgs_installer_site_key_remove_retry","match":"exact","plugins":["woocommerce-multilingual"]},{"name":"otgs_send_components_data","match":"exact","plugins":["woocommerce-multilingual"]},{"name":"otter_form_automatic_confirmation","match":"exact","plugins":["otter-blocks"]},{"name":"otter_montly_scheduled_events","match":"exact","plugins":["otter-blocks"]}]

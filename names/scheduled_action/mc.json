@@ -1,0 +1,1 @@
+[{"name":"mc4wp_integration_subscribe","match":"exact","plugins":["mailchimp-for-wp"]},{"name":"mc_event_access_migration","match":"exact","plugins":["my-calendar"]},{"name":"mc_import_tribe","match":"exact","plugins":["my-calendar"]},{"name":"mc_location_access_migration","match":"exact","plugins":["my-calendar"]}]

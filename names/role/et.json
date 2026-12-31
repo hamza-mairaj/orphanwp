@@ -1,0 +1,1 @@
+[{"name":"etn-*","match":"vague","plugins":["wp-event-solution"]},{"name":"etn-customer","match":"exact","plugins":["wp-event-solution"]},{"name":"etn-organizer","match":"exact","plugins":["wp-event-solution"]},{"name":"etn-speaker","match":"exact","plugins":["wp-event-solution"]}]

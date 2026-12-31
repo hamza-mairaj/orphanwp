@@ -1,0 +1,1 @@
+{"slug":"simple-map","title":"Simple Map","version":"4.9.0","versions":["4.9.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:43:03+00:00","items":[{"type":"option","name":"simple_map_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:5"}]}

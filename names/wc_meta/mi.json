@@ -1,0 +1,1 @@
+[{"name":"min_age","match":"exact","plugins":["woocommerce-germanized"]},{"name":"min_quantity","match":"exact","plugins":["minmax-quantity-for-woocommerce"]},{"name":"mini_desc","match":"exact","plugins":["woocommerce-germanized"]}]

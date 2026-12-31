@@ -1,0 +1,1 @@
+{"slug":"emoji-settings","title":"Emoji Settings","version":"2.0.0","versions":["2.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:07:20+00:00","items":[{"type":"option","name":"enable_emoji","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"emojisettings.php:122"}]}

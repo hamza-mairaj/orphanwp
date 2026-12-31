@@ -1,0 +1,1 @@
+[{"name":"pz_linkcard_cards_per_page","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_lkc_cacheman_columns","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_lkc_cacheman_per_page","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_lkc_result_columns_initialized","match":"exact","plugins":["pz-linkcard"]}]

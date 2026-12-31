@@ -1,0 +1,1 @@
+[{"name":"input_group","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"inspire_invoice","match":"exact","plugins":["flexible-invoices"]},{"name":"invoice","match":"exact","plugins":["essential-real-estate"]}]

@@ -1,0 +1,1 @@
+{"slug":"wooswipe","title":"WooSwipe WooCommerce Gallery","version":"3.0.14","versions":["3.0.14"],"requires":["woocommerce"],"live_tested":true,"scanned_at":"2026-12-30T20:18:43+00:00","items":[{"type":"option","name":"wooswipe_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/class-wooswipe-activator.php:33"}]}

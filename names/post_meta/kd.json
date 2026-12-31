@@ -1,0 +1,1 @@
+[{"name":"kdmfi_","match":"exact","plugins":["multiple-featured-images"]},{"name":"kdmfi_*","match":"vague","plugins":["multiple-featured-images"]},{"name":"kdmfi_featured-image-2","match":"exact","plugins":["multiple-featured-images"]}]

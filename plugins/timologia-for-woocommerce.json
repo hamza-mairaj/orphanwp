@@ -1,0 +1,1 @@
+{"slug":"timologia-for-woocommerce","title":"Timologia for WooCommerce","version":"2.6.2","versions":["2.6.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:12:01+00:00","items":[{"type":"option","name":"pand-*","match":"vague","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"persist-admin-notices-dismissal.php:135"}]}

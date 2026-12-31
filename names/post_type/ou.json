@@ -1,0 +1,1 @@
+[{"name":"oum-location","match":"exact","plugins":["open-user-map"]},{"name":"oum-location-report","match":"exact","plugins":["open-user-map"]}]

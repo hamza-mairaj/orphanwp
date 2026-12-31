@@ -1,0 +1,1 @@
+[{"name":"zahls_auth_transaction_id","match":"exact","plugins":["zahls-ch-payment-gateway"]},{"name":"zahls_gateway_id","match":"exact","plugins":["zahls-ch-payment-gateway"]},{"name":"zahls_payment_method","match":"exact","plugins":["zahls-ch-payment-gateway"]},{"name":"zakeke_placed_order","match":"exact","plugins":["zakeke-interactive-product-designer"]}]

@@ -1,0 +1,1 @@
+[{"name":"qo_backup","match":"exact","plugins":["qode-optimizer"]},{"name":"qo_modifications","match":"exact","plugins":["qode-optimizer"]}]

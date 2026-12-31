@@ -1,0 +1,1 @@
+{"slug":"multiple-post-thumbnails","title":"Multiple Post Thumbnails","version":"1.7","versions":["1.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:44:10+00:00","items":[{"type":"post_meta","name":"*_*_thumbnail_id","match":"vague","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"multi-post-thumbnails.php:477"}]}

@@ -1,0 +1,1 @@
+[{"name":"lkn_currency_rates_cache","match":"exact","plugins":["woo-rede"]},{"name":"lkn_rede_pix_pro_unknown_tid_*","match":"specific","plugins":["woo-rede"]},{"name":"lkn_rede_pro_update_error","match":"exact","plugins":["woo-rede"]},{"name":"lkn_rede_pro_update_success","match":"exact","plugins":["woo-rede"]}]

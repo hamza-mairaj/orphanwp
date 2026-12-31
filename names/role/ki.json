@@ -1,0 +1,1 @@
+[{"name":"kiviCare_clinic_admin","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"kiviCare_doctor","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"kiviCare_patient","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"kiviCare_receptionist","match":"exact","plugins":["kivicare-clinic-management-system"]}]

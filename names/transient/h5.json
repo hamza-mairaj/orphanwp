@@ -1,0 +1,1 @@
+[{"name":"h5vp_vimeo_thumb_","match":"exact","plugins":["html5-video-player"]},{"name":"h5vp_vimeo_thumb_*","match":"specific","plugins":["html5-video-player"]}]

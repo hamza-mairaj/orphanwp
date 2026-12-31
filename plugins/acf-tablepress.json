@@ -1,0 +1,1 @@
+{"slug":"acf-tablepress","title":"ACF: TablePress","version":"1.3.2","versions":["1.3.2"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T23:35:54+00:00","items":[{"type":"user_meta","name":"tgmpa_dismissed_notice_tgmpa","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"class-tgm-plugin-activation.php:1208"}]}

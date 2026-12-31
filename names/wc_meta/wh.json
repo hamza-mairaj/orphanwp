@@ -1,0 +1,1 @@
+[{"name":"wholesale_customer_have_wholesale_price","match":"exact","plugins":["woocommerce-wholesale-prices"]},{"name":"wholesale_customer_wholesale_price","match":"exact","plugins":["woocommerce-wholesale-prices"]}]

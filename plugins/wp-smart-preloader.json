@@ -1,0 +1,1 @@
+{"slug":"wp-smart-preloader","title":"WP Smart Preloader","version":"1.15.3","versions":["1.15.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:30:32+00:00","items":[{"type":"option","name":"wsp-loader-opt","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/wsp-option_page.php:135"}]}

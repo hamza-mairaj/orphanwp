@@ -1,0 +1,1 @@
+{"slug":"wordpress","version":"1.0.2","scanned_at":"2026-12-30T14:31:25+00:00","items":[{"type":"option","name":"permalink_structure","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wp-admin/options-permalink.php:41"}]}

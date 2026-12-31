@@ -1,0 +1,1 @@
+[{"name":"*import_lock","match":"vague","plugins":["site-reviews"]},{"name":"_ic_welcome_screen_activation_redirect","match":"exact","plugins":["ecommerce-product-catalog","post-type-x"]},{"name":"_image_optimizer_finalize_detected_*","match":"specific","plugins":["image-optimization"]}]

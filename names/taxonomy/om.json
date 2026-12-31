@@ -1,0 +1,1 @@
+[{"name":"omf_folders","match":"exact","plugins":["organize-media-folder"]},{"name":"omit-links","match":"exact","plugins":["broken-link-notifier"]},{"name":"omit-pages","match":"exact","plugins":["broken-link-notifier"]}]

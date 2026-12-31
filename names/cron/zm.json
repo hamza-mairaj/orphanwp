@@ -1,0 +1,1 @@
+[{"name":"zmhub_refresh_forms_event","match":"exact","plugins":["zoho-marketinghub"]},{"name":"zmhub_track_order_event_hook","match":"exact","plugins":["zoho-marketinghub"]}]

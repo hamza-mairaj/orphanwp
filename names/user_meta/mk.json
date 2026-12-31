@@ -1,0 +1,1 @@
+[{"name":"mkl_pc_hide_addon__","match":"exact","plugins":["product-configurator-for-woocommerce"]},{"name":"mkl_pc_hide_addon__*","match":"specific","plugins":["product-configurator-for-woocommerce"]}]

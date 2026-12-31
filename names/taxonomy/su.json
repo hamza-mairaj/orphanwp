@@ -1,0 +1,1 @@
+[{"name":"sunshine-order-status","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"sunshine-product-category","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"sunshine-product-option","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"sunshine-product-price-level","match":"exact","plugins":["sunshine-photo-cart"]}]

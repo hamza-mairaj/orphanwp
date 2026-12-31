@@ -1,0 +1,1 @@
+[{"name":"wd_button","match":"exact","plugins":["button"]},{"name":"wdk-listing","match":"exact","plugins":["wpdirectorykit"]},{"name":"wds-slider","match":"exact","plugins":["slider-wd"]}]

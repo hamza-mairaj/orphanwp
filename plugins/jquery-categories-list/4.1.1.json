@@ -1,0 +1,1 @@
+{"slug":"jquery-categories-list","title":"JS Categories List Widget","version":"4.1.1","versions":["4.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:13:14+00:00","items":[{"type":"option","name":"widget_jcl_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"classes/legacy/class-jcl-legacy-widget.php:68"}]}

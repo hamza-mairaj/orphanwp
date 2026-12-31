@@ -1,0 +1,1 @@
+[{"name":"c4wp_admin_options_errors","match":"exact","plugins":["advanced-nocaptcha-recaptcha"]},{"name":"c4wp_auth_*","match":"specific","plugins":["advanced-nocaptcha-recaptcha"]}]

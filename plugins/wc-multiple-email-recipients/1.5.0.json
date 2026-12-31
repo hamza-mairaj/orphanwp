@@ -1,0 +1,1 @@
+{"slug":"wc-multiple-email-recipients","title":"WC Multiple Email Recipients","version":"1.5.0","versions":["1.5.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:42:31+00:00","items":[{"type":"option","name":"wcme_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/admin-page.php:162"}]}

@@ -1,0 +1,1 @@
+[{"name":"gift_card","match":"exact","plugins":["yith-woocommerce-gift-cards"]},{"name":"giftcard","match":"exact","plugins":["woo-gift-cards-lite"]},{"name":"give_forms","match":"exact","plugins":["give"]},{"name":"give_payment","match":"exact","plugins":["give"]}]

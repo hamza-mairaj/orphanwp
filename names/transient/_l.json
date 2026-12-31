@@ -1,0 +1,1 @@
+[{"name":"_likebtn_activation_redirect","match":"exact","plugins":["likebtn-like-button"]},{"name":"_lit_admin_notice_*","match":"specific","plugins":["litextension-data-migration-to-woocommerce"]}]

@@ -1,0 +1,1 @@
+{"slug":"pixelines-email-protector","title":"Pixeline’s Email Protector","version":"1.5.1","versions":["1.5.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:26:11+00:00","items":[{"type":"option","name":"p_email_protector_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"pixeline-email-protector.php:383"}]}

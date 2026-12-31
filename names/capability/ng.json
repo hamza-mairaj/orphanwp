@@ -1,0 +1,1 @@
+[{"name":"Nginx Helper | Config","match":"exact","plugins":["nginx-helper"]},{"name":"Nginx Helper | Purge cache","match":"exact","plugins":["nginx-helper"]}]

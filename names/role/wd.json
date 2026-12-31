@@ -1,0 +1,1 @@
+[{"name":"wdk_agent","match":"exact","plugins":["wpdirectorykit"]},{"name":"wdk_listing_admin","match":"exact","plugins":["wpdirectorykit"]}]

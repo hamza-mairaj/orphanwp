@@ -1,0 +1,1 @@
+[{"name":"tf_base_rate","match":"exact","plugins":["tourfic"]},{"name":"tf_comment_meta","match":"exact","plugins":["tourfic"]}]

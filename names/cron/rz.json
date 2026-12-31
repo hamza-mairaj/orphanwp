@@ -1,0 +1,1 @@
+[{"name":"rzp_webhook_exec_cron","match":"exact","plugins":["woo-razorpay"]}]

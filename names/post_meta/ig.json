@@ -1,0 +1,1 @@
+[{"name":"ig_es_is_post_notified","match":"exact","plugins":["email-subscribers"]},{"name":"ignore_sticky_posts","match":"exact","plugins":["the-post-grid"]}]

@@ -1,0 +1,1 @@
+[{"name":"grade","match":"exact","plugins":["sensei-lms"]},{"name":"gravatar_invite_*","match":"specific","plugins":["gravatar-enhanced"]}]

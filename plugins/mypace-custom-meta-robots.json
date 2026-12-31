@@ -1,0 +1,1 @@
+{"slug":"mypace-custom-meta-robots","title":"mypace Custom Meta Robots","version":"1.1.1","versions":["1.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:39:23+00:00","items":[{"type":"post_meta","name":"mypace_robots_meta","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"mypace-custom-meta-robots.php:125"}]}

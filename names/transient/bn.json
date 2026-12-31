@@ -1,0 +1,1 @@
+[{"name":"bnfw-async-notifications","match":"exact","plugins":["bnfw"]},{"name":"bnfw-row-action-error-notice","match":"exact","plugins":["bnfw"]},{"name":"bnfw-row-action-success-notice","match":"exact","plugins":["bnfw"]}]

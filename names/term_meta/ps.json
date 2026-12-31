@@ -1,0 +1,1 @@
+[{"name":"psad_include_shop_page","match":"exact","plugins":["woocommerce-product-sort-and-display"]},{"name":"psad_shop_product_per_page","match":"exact","plugins":["woocommerce-product-sort-and-display"]},{"name":"psad_shop_product_show_type","match":"exact","plugins":["woocommerce-product-sort-and-display"]}]

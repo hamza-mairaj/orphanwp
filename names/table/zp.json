@@ -1,0 +1,1 @@
+[{"name":"zp_job_queue","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]},{"name":"zp_locations","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]},{"name":"zptermmeta","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"qcld_wpbot_chat_live_push","match":"exact","plugins":["chatbot"]},{"name":"qcld_wpbot_live_dispatch","match":"exact","plugins":["chatbot"]}]

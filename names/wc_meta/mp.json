@@ -1,0 +1,1 @@
+[{"name":"mp_installments","match":"exact","plugins":["woocommerce-mercadopago"]},{"name":"mp_total_paid_amount","match":"exact","plugins":["woocommerce-mercadopago"]},{"name":"mp_transaction_amount","match":"exact","plugins":["woocommerce-mercadopago"]}]

@@ -1,0 +1,1 @@
+[{"name":"listing_admin","match":"exact","plugins":["wpcasa"]},{"name":"listing_agent","match":"exact","plugins":["wpcasa"]},{"name":"listing_manager","match":"exact","plugins":["motors-car-dealership-classified-listings"]},{"name":"listing_subscriber","match":"exact","plugins":["wpcasa"]}]

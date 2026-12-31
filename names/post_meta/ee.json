@@ -1,0 +1,1 @@
+[{"name":"eec_event_link","match":"exact","plugins":["import-eventbrite-events","wp-event-aggregator"]}]

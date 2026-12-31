@@ -1,0 +1,1 @@
+[{"name":"wwp_customer_import","match":"exact","plugins":["woocommerce-wholesale-prices"]},{"name":"wwp_requests","match":"exact","plugins":["woo-wholesale-pricing"]}]

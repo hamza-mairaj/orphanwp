@@ -1,0 +1,1 @@
+[{"name":"CJTStatisticsMetaboxModel.latestscripts","match":"exact","plugins":["css-javascript-toolbox"]},{"name":"cjt-settings.*","match":"specific","plugins":["css-javascript-toolbox"]},{"name":"cjtoolbox_db_version","match":"exact","plugins":["css-javascript-toolbox"]}]

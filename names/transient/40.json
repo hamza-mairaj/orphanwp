@@ -1,0 +1,1 @@
+[{"name":"404_to_301_dashboard_rows","match":"exact","plugins":["404-to-301"]},{"name":"404_to_301_open_log_count","match":"exact","plugins":["404-to-301"]}]

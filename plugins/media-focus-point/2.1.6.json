@@ -1,0 +1,1 @@
+{"slug":"media-focus-point","title":"Media Focus Point","version":"2.1.6","versions":["2.1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:38:02+00:00","items":[{"type":"post_meta","name":"bg_pos_desktop","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"media-focus-point.php:151"}]}

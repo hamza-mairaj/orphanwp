@@ -1,0 +1,1 @@
+[{"name":"vlp_template_*","match":"specific","plugins":["visual-link-preview"]},{"name":"vlp_template_*-2","match":"specific","plugins":["visual-link-preview"]},{"name":"vlp_templates","match":"exact","plugins":["visual-link-preview"]}]

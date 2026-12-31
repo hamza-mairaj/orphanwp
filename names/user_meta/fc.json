@@ -1,0 +1,1 @@
+[{"name":"{prefix}fcom_mcp_last_seen","match":"exact","plugins":["fluent-community"]}]

@@ -1,0 +1,1 @@
+[{"name":"zhours_cache_clear_close","match":"exact","plugins":["order-hours-scheduler-for-woocommerce"]},{"name":"zhours_cache_clear_open","match":"exact","plugins":["order-hours-scheduler-for-woocommerce"]}]

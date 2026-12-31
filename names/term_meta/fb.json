@@ -1,0 +1,1 @@
+[{"name":"fbv_author","match":"exact","plugins":["filebird"]},{"name":"fbv_tax_order","match":"exact","plugins":["filebird"]}]

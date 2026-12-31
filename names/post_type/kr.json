@@ -1,0 +1,1 @@
+[{"name":"kr_access_token","match":"exact","plugins":["keyring"]},{"name":"kr_request_token","match":"exact","plugins":["keyring"]}]

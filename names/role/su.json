@@ -1,0 +1,1 @@
+[{"name":"subscriber","match":"exact","plugins":["wordpress"]},{"name":"sunshine_customer","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"sunshine_manager","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"suredash_user","match":"exact","plugins":["suredash"]},{"name":"suredonation_donor","match":"exact","plugins":["suredonation"]}]

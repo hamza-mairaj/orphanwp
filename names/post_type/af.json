@@ -1,0 +1,1 @@
+[{"name":"af_entry","match":"exact","plugins":["advanced-forms"]},{"name":"af_form","match":"exact","plugins":["advanced-forms"]},{"name":"affcoups_coupon","match":"exact","plugins":["affiliate-coupons"]},{"name":"affcoups_vendor","match":"exact","plugins":["affiliate-coupons"]},{"name":"affiliate-links","match":"exact","plugins":["affiliate-links"]}]

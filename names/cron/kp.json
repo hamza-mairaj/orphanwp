@@ -1,0 +1,1 @@
+[{"name":"kp_backfill_credential_capabilities","match":"exact","plugins":["klarna-payments-for-woocommerce"]},{"name":"kp_refresh_credential_capabilities","match":"exact","plugins":["klarna-payments-for-woocommerce"]}]

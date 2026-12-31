@@ -1,0 +1,1 @@
+[{"name":"yrw_yelp_business","match":"exact","plugins":["widget-yelp-reviews"]},{"name":"yrw_yelp_review","match":"exact","plugins":["widget-yelp-reviews"]}]

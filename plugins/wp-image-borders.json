@@ -1,0 +1,1 @@
+{"slug":"wp-image-borders","title":"WP Image Borders","version":"2.02","versions":["2.02"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:33:21+00:00","items":[{"type":"option","name":"wp_image_borders_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/options.php:11"}]}

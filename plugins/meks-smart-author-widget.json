@@ -1,0 +1,1 @@
+{"slug":"meks-smart-author-widget","title":"Meks Smart Author Widget","version":"1.1.5","versions":["1.1.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:16:27+00:00","items":[{"type":"option","name":"widget_mks_author_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/class-author-widget.php:20"}]}

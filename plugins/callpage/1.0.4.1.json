@@ -1,0 +1,1 @@
+{"slug":"callpage","title":"CallPage – Callback Widget","version":"1.0.4.1","versions":["1.0.4.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:26:12+00:00","items":[{"type":"option","name":"callpage-widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/class-callpage-widget-admin.php:156"}]}

@@ -1,0 +1,1 @@
+[{"name":"sa_record_type","match":"exact","plugins":["sprout-invoices"]},{"name":"sale_by","match":"exact","plugins":["propertyhive"]}]

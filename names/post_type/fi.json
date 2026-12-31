@@ -1,0 +1,1 @@
+[{"name":"fi_template","match":"exact","plugins":["flexible-invoices"]},{"name":"fieldset","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"filter-search","match":"exact","plugins":["vk-filter-search"]},{"name":"filter-set","match":"exact","plugins":["filter-everything"]},{"name":"firebox","match":"exact","plugins":["firebox"]}]

@@ -1,0 +1,1 @@
+[{"name":"fc-settings","match":"exact","plugins":["fluid-checkout"]},{"name":"fca_qc_quiz","match":"exact","plugins":["quiz-cat"]},{"name":"fcom-dummy","match":"exact","plugins":["fluent-community"]},{"name":"fcom-lockscreen","match":"exact","plugins":["fluent-community"]},{"name":"fcrm-dummy","match":"exact","plugins":["fluent-crm"]}]

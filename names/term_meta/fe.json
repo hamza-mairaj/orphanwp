@@ -1,0 +1,1 @@
+[{"name":"featured_image","match":"exact","plugins":["motopress-appointment-lite"]},{"name":"feed_google_category","match":"exact","plugins":["product-catalog-feed"]},{"name":"feed_google_category_id","match":"exact","plugins":["product-catalog-feed"]},{"name":"fees","match":"exact","plugins":["sunshine-photo-cart"]}]

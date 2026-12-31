@@ -1,0 +1,1 @@
+[{"name":"timetics-customer","match":"exact","plugins":["timetics"]},{"name":"timetics-staff","match":"exact","plugins":["timetics"]}]

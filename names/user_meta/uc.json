@@ -1,0 +1,1 @@
+[{"name":"uc_cron_sites_processed","match":"exact","plugins":["updraftcentral"]},{"name":"uc_dismissed_promo_widget","match":"exact","plugins":["ultimate-cursor"]},{"name":"ucmm_mcp_notice_dismissed","match":"exact","plugins":["under-construction-maintenance-mode"]}]

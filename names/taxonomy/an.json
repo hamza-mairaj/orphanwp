@@ -1,0 +1,1 @@
+[{"name":"analytify_log_type","match":"exact","plugins":["wp-analytify"]},{"name":"ancr_tag","match":"exact","plugins":["announcer"]},{"name":"angie_snippet_type","match":"exact","plugins":["angie"]}]

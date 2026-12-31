@@ -1,0 +1,1 @@
+[{"name":"es_wc_activecampaign_opt_in","match":"exact","plugins":["es-woocommerce-activecampaign"]},{"name":"esimated_delivery_date","match":"exact","plugins":["shipment-tracker-for-woocommerce"]},{"name":"estimated_delivery_at","match":"exact","plugins":["shiptastic-for-woocommerce"]}]

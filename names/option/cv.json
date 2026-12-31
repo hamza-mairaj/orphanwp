@@ -1,0 +1,1 @@
+[{"name":"cv_suppression_kill_switch","match":"exact","plugins":["checkview"]},{"name":"cvwp_plugin_options","match":"exact","plugins":["videographywp"]},{"name":"cvwp_plugin_review_callout","match":"exact","plugins":["videographywp"]}]

@@ -1,0 +1,1 @@
+{"slug":"simple-universal-google-analytics","title":"Simple Universal Google Analytics","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:11:56+00:00","items":[{"type":"option","name":"simple_uga_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"main.php:61"}]}

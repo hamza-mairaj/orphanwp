@@ -1,0 +1,1 @@
+[{"name":"js_support_ticket_admin_agent","match":"exact","plugins":["js-support-ticket"]},{"name":"js_support_ticket_light_agent","match":"exact","plugins":["js-support-ticket"]}]

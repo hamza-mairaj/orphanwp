@@ -1,0 +1,1 @@
+[{"name":"wt_credit_coupons","match":"exact","plugins":["wt-gift-cards-woocommerce"]},{"name":"wt_pklist_order_language","match":"exact","plugins":["print-invoices-packing-slip-labels-for-woocommerce"]},{"name":"wt_store_credit_used","match":"exact","plugins":["wt-gift-cards-woocommerce"]},{"name":"wtypc_unique_coupon","match":"exact","plugins":["woo-thank-you-page-customizer"]}]

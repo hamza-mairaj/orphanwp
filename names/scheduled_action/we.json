@@ -1,0 +1,1 @@
+[{"name":"wedocs_upgrader_runner","match":"exact","plugins":["wedocs"]},{"name":"wepos_daily_midnight_cron","match":"exact","plugins":["wepos"]}]

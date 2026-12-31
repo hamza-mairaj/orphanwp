@@ -1,0 +1,1 @@
+{"slug":"easy-notification-bar","title":"Easy Notification Bar","version":"1.7","versions":["1.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:13:47+00:00","items":[{"type":"option","name":"easy_nb_refresh_timestamp","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"easy-notification-bar.php:1236"}]}

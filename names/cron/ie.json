@@ -1,0 +1,1 @@
+[{"name":"iee_delete_past_events_cron","match":"exact","plugins":["import-eventbrite-events"]},{"name":"iee_run_scheduled_import","match":"exact","plugins":["import-eventbrite-events"]}]

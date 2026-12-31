@@ -1,0 +1,1 @@
+[{"name":"lrgalite-*","match":"specific","plugins":["lara-google-analytics"]},{"name":"lrm_updating","match":"exact","plugins":["ajax-login-and-registration-modal-popup"]}]

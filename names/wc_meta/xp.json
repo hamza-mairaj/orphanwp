@@ -1,0 +1,1 @@
+[{"name":"xpay_divisa","match":"exact","plugins":["cartasi-x-pay"]},{"name":"xpay_transaction_id","match":"exact","plugins":["cartasi-x-pay"]}]

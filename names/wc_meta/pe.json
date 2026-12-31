@@ -1,0 +1,1 @@
+[{"name":"peach_ipn_handled","match":"exact","plugins":["wc-peach-payments-gateway"]},{"name":"peach_webhook_handled","match":"exact","plugins":["wc-peach-payments-gateway"]},{"name":"peprodev_uploadreceipt_action_run_once","match":"exact","plugins":["pepro-bacs-receipt-upload-for-woocommerce"]}]

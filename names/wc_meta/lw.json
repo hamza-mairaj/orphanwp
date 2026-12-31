@@ -1,0 +1,1 @@
+[{"name":"lws_woorewards_pointdiscount_costs","match":"exact","plugins":["woorewards"]},{"name":"lws_woorewards_sponsor_at_checkout","match":"exact","plugins":["woorewards"]}]

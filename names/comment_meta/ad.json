@@ -1,0 +1,1 @@
+[{"name":"admin_color","match":"exact","plugins":["wordpress"]},{"name":"admin_feed_dismiss","match":"exact","plugins":["wordpress"]},{"name":"{prefix}admin_feed_dismiss","match":"exact","plugins":["wordpress"]}]

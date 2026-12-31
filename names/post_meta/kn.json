@@ -1,0 +1,1 @@
+[{"name":"knit_pay_amount","match":"exact","plugins":["knit-pay"]},{"name":"knit_pay_nonce","match":"exact","plugins":["knit-pay"]},{"name":"knit_pay_payment_id","match":"exact","plugins":["knit-pay"]},{"name":"knit_pay_status","match":"exact","plugins":["knit-pay"]},{"name":"knit_pay_transaction_id","match":"exact","plugins":["knit-pay"]}]

@@ -1,0 +1,1 @@
+[{"name":"njt-fastdup-event","match":"exact","plugins":["fastdup"]},{"name":"njt_nofi_prune_events","match":"exact","plugins":["notibar"]},{"name":"njt_nofi_prune_v2_backup","match":"exact","plugins":["notibar"]},{"name":"njtape_post_expiry_add_custom_cron","match":"exact","plugins":["ninja-auto-post-expire"]}]

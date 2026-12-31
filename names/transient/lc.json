@@ -1,0 +1,1 @@
+[{"name":"lc_cache","match":"exact","plugins":["live-composer-page-builder"]},{"name":"lcg_req_*","match":"vague","plugins":["local-google-fonts"]},{"name":"lcpro_changelogs","match":"exact","plugins":["logo-carousel-free"]},{"name":"lcpro_shapedplugin_plugins","match":"exact","plugins":["logo-carousel-free"]}]

@@ -1,0 +1,1 @@
+[{"name":"helpie_faq_category","match":"exact","plugins":["helpie-faq"]},{"name":"helpie_faq_group","match":"exact","plugins":["helpie-faq"]},{"name":"helpie_faq_tag","match":"exact","plugins":["helpie-faq"]}]

@@ -1,0 +1,1 @@
+{"slug":"collapsed-archives","title":"Collapsed Archives","version":"1.6","versions":["1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:01:06+00:00","items":[{"type":"option","name":"widget_collapsed_archives_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"collapsed-archives.php:176"}]}

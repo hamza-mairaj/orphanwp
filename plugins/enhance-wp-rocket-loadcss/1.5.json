@@ -1,0 +1,1 @@
+{"slug":"enhance-wp-rocket-loadcss","title":"WP Rocket | Simple LoadCSS Preloader","version":"1.5","versions":["1.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:01:39+00:00","items":[{"type":"option","name":"wprlc_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"settings.php:57"}]}

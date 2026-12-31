@@ -1,0 +1,1 @@
+[{"name":"dc_bkash_refund_charge","match":"exact","plugins":["woo-payment-bkash"]},{"name":"dc_bkash_refund_id","match":"exact","plugins":["woo-payment-bkash"]},{"name":"dc_bkash_refunded","match":"exact","plugins":["woo-payment-bkash"]},{"name":"dc_bkash_refunded_amount","match":"exact","plugins":["woo-payment-bkash"]}]

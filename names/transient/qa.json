@@ -1,0 +1,1 @@
+[{"name":"qa_live_view_lv_*","match":"specific","plugins":["qa-heatmap-analytics"]},{"name":"qahm_google_oauth_pending_*","match":"specific","plugins":["qa-heatmap-analytics"]}]

@@ -1,0 +1,1 @@
+[{"name":"kgvid_*","match":"vague","plugins":["video-embed-thumbnail-generator"]},{"name":"kgvid_new_attachment_transient","match":"exact","plugins":["video-embed-thumbnail-generator"]}]

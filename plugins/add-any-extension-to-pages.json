@@ -1,0 +1,1 @@
+{"slug":"add-any-extension-to-pages","title":"Add Any Extension to Pages","version":"1.5","versions":["1.5"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T21:29:51+00:00","items":[{"type":"option","name":"aaetp_plugin_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"add-any-extension-to-pages.php:147"}]}

@@ -1,0 +1,1 @@
+[{"name":"ilab_mc_logging","match":"exact","plugins":["ilab-media-tools"]},{"name":"ilj_linkindex","match":"exact","plugins":["internal-links"]},{"name":"ilj_linkindex_individual_temp","match":"exact","plugins":["internal-links"]},{"name":"ilj_linkindex_temp","match":"exact","plugins":["internal-links"]}]

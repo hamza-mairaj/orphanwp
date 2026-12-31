@@ -1,0 +1,1 @@
+[{"name":"_scheduled_event","match":"exact","plugins":["simple-slug-translate"]},{"name":"_sync","match":"exact","plugins":["easy-form-builder"]}]

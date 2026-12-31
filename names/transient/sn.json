@@ -1,0 +1,1 @@
+[{"name":"sn_secret_url_reset_success","match":"exact","plugins":["security-ninja"]},{"name":"snapchat_*","match":"specific","plugins":["snapchat-for-woocommerce"]},{"name":"snow_monkey_forms_cleanup_throttle","match":"exact","plugins":["snow-monkey-forms"]}]

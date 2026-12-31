@@ -1,0 +1,1 @@
+[{"name":"notification_master_connections_process","match":"exact","plugins":["notification-master"]},{"name":"notification_master_email_process","match":"exact","plugins":["notification-master"]},{"name":"notification_master_webpush_process","match":"exact","plugins":["notification-master"]}]

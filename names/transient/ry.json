@@ -1,0 +1,1 @@
+[{"name":"RY_WT_*","match":"vague","plugins":["ry-woocommerce-tools"]},{"name":"ry-notice","match":"exact","plugins":["ry-woocommerce-tools"]},{"name":"ryviu_meta_chk_*","match":"specific","plugins":["ryviu"]}]

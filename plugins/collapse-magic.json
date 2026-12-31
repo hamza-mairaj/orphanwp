@@ -1,0 +1,1 @@
+{"slug":"collapse-magic","title":"Collapse Magic","version":"1.6.2","versions":["1.6.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:55:10+00:00","items":[{"type":"option","name":"claps_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"class.collapse-magic.php:305"}]}

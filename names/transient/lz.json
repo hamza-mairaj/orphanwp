@@ -1,0 +1,1 @@
+[{"name":"lz_*","match":"vague","plugins":["loginizer"]},{"name":"lzb_blocks_cache_*","match":"specific","plugins":["lazy-blocks"]}]

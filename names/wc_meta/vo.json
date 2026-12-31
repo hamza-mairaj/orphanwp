@@ -1,0 +1,1 @@
+[{"name":"voucher","match":"exact","plugins":["mollie-payments-for-woocommerce"]},{"name":"voucher_includes_shipping_costs","match":"exact","plugins":["woocommerce-germanized"]}]

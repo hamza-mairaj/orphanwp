@@ -1,0 +1,1 @@
+[{"name":"rs-genres","match":"exact","plugins":["radio-station"]},{"name":"rs-languages","match":"exact","plugins":["radio-station"]},{"name":"rstb_template_type","match":"exact","plugins":["rs-template-builder"]}]

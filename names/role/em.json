@@ -1,0 +1,1 @@
+[{"name":"employee","match":"exact","plugins":["erp"]},{"name":"employer","match":"exact","plugins":["wp-job-manager"]}]

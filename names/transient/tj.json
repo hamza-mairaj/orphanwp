@@ -1,0 +1,1 @@
+[{"name":"tj_nexus","match":"exact","plugins":["taxjar-simplified-taxes-for-woocommerce"]},{"name":"tj_tax_*","match":"vague","plugins":["taxjar-simplified-taxes-for-woocommerce","woocommerce-services"]},{"name":"tj_tax_*_*","match":"vague","plugins":["woocommerce-services"]}]

@@ -1,0 +1,1 @@
+{"slug":"wp-post-real-time-statistics","title":"Real-Time Post Statistics for WordPress","version":"3.2","versions":["3.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:13:27+00:00","items":[{"type":"table","name":"poststats_visits","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"PostStatsHelper.php:91"}]}

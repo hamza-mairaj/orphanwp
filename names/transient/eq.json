@@ -1,0 +1,1 @@
+[{"name":"eqw_pdf_register_nonce","match":"exact","plugins":["equalweb"]},{"name":"eqw_pdf_rem_rate_*","match":"specific","plugins":["equalweb"]},{"name":"eqw_widget_langs","match":"exact","plugins":["equalweb"]},{"name":"eqw_widget_update","match":"exact","plugins":["equalweb"]}]

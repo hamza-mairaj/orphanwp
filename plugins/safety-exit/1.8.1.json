@@ -1,0 +1,1 @@
+{"slug":"safety-exit","title":"Safety Exit","version":"1.8.1","versions":["1.8.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:15:49+00:00","items":[{"type":"option","name":"sftExt_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"lib/Admin.php:44"}]}

@@ -1,0 +1,1 @@
+[{"name":"ppma_guest_author","match":"exact","plugins":["publishpress-authors"]},{"name":"ppress_plan_*","match":"specific","plugins":["wp-user-avatar"]}]

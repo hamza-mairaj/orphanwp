@@ -1,0 +1,1 @@
+[{"name":"hls","match":"exact","plugins":["all-in-one-video-gallery"]},{"name":"hlsDecryptionKey","match":"exact","plugins":["wpstream"]},{"name":"hlsDecryptionKeyIndex","match":"exact","plugins":["wpstream"]},{"name":"hls_key_retrieval_url","match":"exact","plugins":["wpstream"]},{"name":"hls_playback_url","match":"exact","plugins":["wpstream"]}]

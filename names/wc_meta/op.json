@@ -1,0 +1,1 @@
+[{"name":"openpay_payment_date","match":"exact","plugins":["openpay-stores"]},{"name":"option","match":"exact","plugins":["tourfic"]}]

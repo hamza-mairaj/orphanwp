@@ -1,0 +1,1 @@
+{"slug":"wp-hash-filename","title":"WP Faster","version":"1.2","versions":["1.2"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T22:08:29+00:00","items":[{"type":"option","name":"wp_faster_option_name","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wp-faster.php:59"}]}

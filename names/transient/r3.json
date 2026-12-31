@@ -1,0 +1,1 @@
+[{"name":"r34ics_colors_match_theme_json_css","match":"exact","plugins":["ics-calendar"]},{"name":"r34ics_rate_limited","match":"exact","plugins":["ics-calendar"]},{"name":"r34ics_system_report","match":"exact","plugins":["ics-calendar"]},{"name":"r3d_protect_notice_*","match":"specific","plugins":["real3d-flipbook-lite"]}]

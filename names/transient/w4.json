@@ -1,0 +1,1 @@
+[{"name":"w4pl_plugin_news","match":"exact","plugins":["w4-post-list"]},{"name":"w4pl_save_warnings_*","match":"specific","plugins":["w4-post-list"]}]

@@ -1,0 +1,1 @@
+[{"name":"ns_cloner_logs","match":"exact","plugins":["ns-cloner-site-copier"]},{"name":"ns_shield_login_hits","match":"exact","plugins":["netsensai-shield"]},{"name":"nss_2fa_log","match":"exact","plugins":["netsensai-shield"]},{"name":"nss_2fa_tokens","match":"exact","plugins":["netsensai-shield"]},{"name":"nss_2fa_users","match":"exact","plugins":["netsensai-shield"]}]

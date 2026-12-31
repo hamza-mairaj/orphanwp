@@ -1,0 +1,1 @@
+[{"name":"xendit_refund_idempotency_ids","match":"exact","plugins":["woo-xendit-virtual-accounts"]},{"name":"xendit_refund_ids","match":"exact","plugins":["woo-xendit-virtual-accounts"]}]

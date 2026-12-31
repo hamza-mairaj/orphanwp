@@ -1,0 +1,1 @@
+[{"name":"_backup","match":"exact","plugins":["top-10"]},{"name":"_bk","match":"exact","plugins":["learnpress","wp-events-manager"]},{"name":"_blocker_thumbnails","match":"exact","plugins":["real-cookie-banner"]},{"name":"_bot_visits","match":"exact","plugins":["opti-behavior"]},{"name":"_broken_links","match":"exact","plugins":["opti-behavior"]}]

@@ -1,0 +1,1 @@
+[{"name":"tpt_visibility_mode","match":"exact","plugins":["tier-pricing-table"]},{"name":"tpt_visibility_roles","match":"exact","plugins":["tier-pricing-table"]}]

@@ -1,0 +1,1 @@
+{"slug":"checkfront-wp-booking","title":"Checkfront Online Booking System","version":"3.7","versions":["3.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:45:49+00:00","items":[{"type":"option","name":"checkfront_host","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"setup.php:9"}]}

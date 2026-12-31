@@ -1,0 +1,1 @@
+[{"name":"hw_cmt_csv_im_ex_auto_export_products","match":"exact","plugins":["comments-import-export-woocommerce"]},{"name":"hw_cmt_csv_im_ex_auto_import_products","match":"exact","plugins":["comments-import-export-woocommerce"]}]

@@ -1,0 +1,1 @@
+{"slug":"schedule-posts-calendar","title":"Schedule Posts Calendar","version":"5.3","versions":["5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:37:25+00:00","items":[{"type":"option","name":"schedule_posts_calendar","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"schedule-posts-calendar.php:170"}]}

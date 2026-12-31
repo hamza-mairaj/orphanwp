@@ -1,0 +1,1 @@
+[{"name":"signup_sheet_manager","match":"exact","plugins":["pta-volunteer-sign-up-sheets","sign-up-sheets"]},{"name":"signup_sheet_viewer","match":"exact","plugins":["sign-up-sheets"]}]

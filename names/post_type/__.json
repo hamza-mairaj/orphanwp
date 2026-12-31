@@ -1,0 +1,1 @@
+[{"name":"*-flow","match":"vague","plugins":["timetics","wp-cafe","wp-event-solution"]},{"name":"*_faq","match":"vague","plugins":["iks-menu"]}]

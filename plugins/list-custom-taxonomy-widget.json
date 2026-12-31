@@ -1,0 +1,1 @@
+{"slug":"list-custom-taxonomy-widget","title":"List Custom Taxonomy Widget","version":"4.2","versions":["4.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:19:24+00:00","items":[{"type":"option","name":"widget_lc_taxonomy","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"list-custom-taxonomy-widget.php:39"}]}

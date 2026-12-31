@@ -1,0 +1,1 @@
+[{"name":"mrknp_ua_shipping_nova_poshta_statuses","match":"exact","plugins":["morkva-ua-shipping"]},{"name":"mrkv_ua_shipping_np_refresh_city_branches","match":"exact","plugins":["morkva-ua-shipping"]}]

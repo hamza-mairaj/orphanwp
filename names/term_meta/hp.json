@@ -1,0 +1,1 @@
+[{"name":"hp_code","match":"exact","plugins":["hivepress-geolocation"]},{"name":"hp_order","match":"exact","plugins":["hivepress"]},{"name":"hp_sort_order","match":"exact","plugins":["hivepress"]}]

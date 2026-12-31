@@ -1,0 +1,1 @@
+[{"name":"sa_client","match":"exact","plugins":["sprout-invoices"]},{"name":"sales_manager","match":"exact","plugins":["groundhogg"]},{"name":"sales_rep","match":"exact","plugins":["groundhogg"]}]

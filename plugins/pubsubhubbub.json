@@ -1,0 +1,1 @@
+{"slug":"pubsubhubbub","title":"WebSub (FKA. PubSubHubbub)","version":"4.1.1","versions":["4.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:13:55+00:00","items":[{"type":"option","name":"pubsubhubbub_endpoints","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/wp-admin/class-admin.php:121"}]}

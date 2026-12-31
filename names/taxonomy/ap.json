@@ -1,0 +1,1 @@
+[{"name":"ap_object_type","match":"exact","plugins":["activitypub"]},{"name":"ap_tag","match":"exact","plugins":["activitypub"]},{"name":"apartment_feature","match":"exact","plugins":["tourfic"]},{"name":"apartment_location","match":"exact","plugins":["tourfic"]},{"name":"apartment_type","match":"exact","plugins":["tourfic"]}]

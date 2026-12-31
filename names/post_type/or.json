@@ -1,0 +1,1 @@
+[{"name":"order","match":"exact","plugins":["ba-book-everything"]},{"name":"order_status","match":"exact","plugins":["bp-custom-order-status-for-woocommerce"]},{"name":"orderable_layouts","match":"exact","plugins":["orderable"]},{"name":"orderable_receipt","match":"exact","plugins":["orderable"]}]

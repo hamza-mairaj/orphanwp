@@ -1,0 +1,1 @@
+[{"name":"role_","match":"exact","plugins":["latepoint"]},{"name":"role_*","match":"vague","plugins":["latepoint"]},{"name":"rox_appointment_booking_agent","match":"exact","plugins":["rox-appointment-booking"]},{"name":"rox_appointment_booking_customer","match":"exact","plugins":["rox-appointment-booking"]}]

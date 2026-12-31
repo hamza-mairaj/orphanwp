@@ -1,0 +1,1 @@
+[{"name":"eum_notification_updates_monthly","match":"exact","plugins":["stops-core-theme-and-plugin-updates"]},{"name":"eum_notification_updates_weekly","match":"exact","plugins":["stops-core-theme-and-plugin-updates"]}]

@@ -1,0 +1,1 @@
+[{"name":"mjtc_auto_update_addons","match":"exact","plugins":["majestic-support"]},{"name":"mjtc_process_transation_key_status","match":"exact","plugins":["majestic-support"]},{"name":"mjtc_zywrap_runtime_model_sync","match":"exact","plugins":["majestic-support"]}]

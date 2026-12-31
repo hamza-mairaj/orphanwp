@@ -1,0 +1,1 @@
+[{"name":"eos_scfm_desktop_post_id","match":"exact","plugins":["specific-content-for-mobile"]},{"name":"eos_scfm_mobile_post_id","match":"exact","plugins":["specific-content-for-mobile"]}]

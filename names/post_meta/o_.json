@@ -1,0 +1,1 @@
+[{"name":"o-discount","match":"exact","plugins":["woo-advanced-discounts"]},{"name":"o-list","match":"exact","plugins":["woo-advanced-discounts"]}]

@@ -1,0 +1,1 @@
+[{"name":"ubigeo_departamento","match":"exact","plugins":["ubigeo-peru"]},{"name":"ubigeo_distrito","match":"exact","plugins":["ubigeo-peru"]},{"name":"ubigeo_provincia","match":"exact","plugins":["ubigeo-peru"]},{"name":"ubs_seo_fix_history","match":"exact","plugins":["ubersuggest-seo-tools"]}]

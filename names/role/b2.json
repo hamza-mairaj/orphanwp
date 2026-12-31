@@ -1,0 +1,1 @@
+[{"name":"b2bking_role_*","match":"specific","plugins":["b2bking-wholesale-for-woocommerce"]},{"name":"b2bking_role_b2cuser","match":"exact","plugins":["b2bking-wholesale-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"job","match":"exact","plugins":["news-magazine-x-core"]},{"name":"job_title","match":"exact","plugins":["wpsso"]},{"name":"jobs_role","match":"exact","plugins":["wp-job-portal"]},{"name":"joinchat_dashboard_ad","match":"exact","plugins":["creame-whatsapp-me"]},{"name":"jotform_embed_connect_notice_dismissed","match":"exact","plugins":["embed-form"]}]

@@ -1,0 +1,1 @@
+{"slug":"image-widget","title":"Image Widget","version":"4.4.12","versions":["4.4.12"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:15:17+00:00","items":[{"type":"option","name":"widget_widget_sp_image","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"image-widget.php:41"}]}

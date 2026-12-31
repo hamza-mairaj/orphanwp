@@ -1,0 +1,1 @@
+{"slug":"proteusthemes-mailchimp-widget","title":"ProteusThemes Mailchimp Widget","version":"1.0.7","versions":["1.0.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:15:21+00:00","items":[{"type":"option","name":"widget_pt_mailchimp_subscribe","match":"exact","in_code":false,"seen_live":true,"left_behind":true,"autoload":"auto","location":null}]}

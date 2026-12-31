@@ -1,0 +1,1 @@
+{"slug":"real-time-find-and-replace","title":"Real-Time Find and Replace","version":"4.3","versions":["4.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:33:31+00:00","items":[{"type":"option","name":"far_plugin_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"real-time-find-and-replace.php:87"}]}

@@ -1,0 +1,1 @@
+[{"name":"iubenda_schedule_reload_radar_config","match":"exact","plugins":["iubenda-cookie-law-solution"]},{"name":"iubenda_verify_cookie_policy_existence","match":"exact","plugins":["iubenda-cookie-law-solution"]}]

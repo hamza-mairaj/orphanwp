@@ -1,0 +1,1 @@
+[{"name":"anet_pre_order_token","match":"exact","plugins":["authorize-net-payments-for-woocommerce"]},{"name":"anet_subscription_token","match":"exact","plugins":["authorize-net-payments-for-woocommerce"]}]

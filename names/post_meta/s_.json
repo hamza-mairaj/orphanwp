@@ -1,0 +1,1 @@
+[{"name":"s_end","match":"exact","plugins":["the-post-grid"]},{"name":"s_in_stock","match":"exact","plugins":["woo-custom-stock-status"]},{"name":"s_start","match":"exact","plugins":["the-post-grid"]}]

@@ -1,0 +1,1 @@
+[{"name":"latepoint_agent","match":"exact","plugins":["latepoint"]},{"name":"latepoint_customer","match":"exact","plugins":["latepoint"]}]

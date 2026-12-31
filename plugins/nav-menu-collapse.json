@@ -1,0 +1,1 @@
+{"slug":"nav-menu-collapse","title":"Nav Menu Collapse","version":"2.1.6","versions":["2.1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:07:40+00:00","items":[{"type":"user_meta","name":"nav_menu_collapse_collapsed","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/core/class-ajax.php:115"}]}

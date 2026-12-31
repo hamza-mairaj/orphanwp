@@ -1,0 +1,1 @@
+[{"name":"eum_logs","match":"exact","plugins":["stops-core-theme-and-plugin-updates"]},{"name":"eurobank_transactions","match":"exact","plugins":["woo-payment-gateway-for-eurobank"]}]

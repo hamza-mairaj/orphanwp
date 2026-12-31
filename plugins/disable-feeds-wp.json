@@ -1,0 +1,1 @@
+{"slug":"disable-feeds-wp","title":"Disable Feeds WP","version":"1.8","versions":["1.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:17:01+00:00","items":[{"type":"option","name":"dfwp_redirect","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"disable-feeds-wp.php:315"}]}

@@ -1,0 +1,1 @@
+[{"name":"hdq_author_id","match":"exact","plugins":["hd-quiz"]},{"name":"hdq_quiz_type","match":"exact","plugins":["hd-quiz"]}]

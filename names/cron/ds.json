@@ -1,0 +1,1 @@
+[{"name":"ds_database_collation_fix","match":"exact","plugins":["database-collation-fix"]},{"name":"dst_update_","match":"exact","plugins":["ad-inserter"]},{"name":"dst_update_*","match":"specific","plugins":["ad-inserter"]},{"name":"dst_update_ad-inserter","match":"exact","plugins":["ad-inserter"]}]

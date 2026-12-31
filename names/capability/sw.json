@@ -1,0 +1,1 @@
+[{"name":"switch_themes","match":"exact","plugins":["wordpress"]},{"name":"switch_users","match":"exact","plugins":["wpfront-user-role-editor"]}]

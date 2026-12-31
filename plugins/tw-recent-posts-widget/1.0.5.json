@@ -1,0 +1,1 @@
+{"slug":"tw-recent-posts-widget","title":"TW Recent Posts Widget","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:18:28+00:00","items":[{"type":"option","name":"widget_tw-recent-posts","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"tw-recent-posts-widget.php:49"}]}

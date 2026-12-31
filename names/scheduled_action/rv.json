@@ -1,0 +1,1 @@
+[{"name":"rvpw_email_scan","match":"exact","plugins":["recently-viewed-products-for-woocommerce"]},{"name":"rvy_past_revision_retention_batch","match":"exact","plugins":["revisionary"]},{"name":"rvy_past_revision_retention_daily","match":"exact","plugins":["revisionary"]}]

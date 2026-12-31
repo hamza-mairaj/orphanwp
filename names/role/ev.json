@@ -1,0 +1,1 @@
+[{"name":"event-manager","match":"exact","plugins":["quick-event-manager"]},{"name":"event_attendee","match":"exact","plugins":["wp-event-solution"]},{"name":"everest_forms_ai","match":"exact","plugins":["everest-forms"]}]

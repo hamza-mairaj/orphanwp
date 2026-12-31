@@ -1,0 +1,1 @@
+[{"name":"swish_m_payment_reference","match":"exact","plugins":["woo-swish-e-commerce"]},{"name":"swish_paymentmethod_switched","match":"exact","plugins":["woo-swish-e-commerce"]}]

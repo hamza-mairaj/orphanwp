@@ -1,0 +1,1 @@
+[{"name":"pubjet_backlinks","match":"exact","plugins":["pubjet"]},{"name":"pum_subscribers","match":"exact","plugins":["popup-maker"]},{"name":"pushengage_wc_abandoned_carts","match":"exact","plugins":["pushengage"]}]

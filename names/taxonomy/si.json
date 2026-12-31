@@ -1,0 +1,1 @@
+[{"name":"sight-categories","match":"exact","plugins":["sight"]},{"name":"simple-restrict-permission","match":"exact","plugins":["simple-restrict"]},{"name":"site-review-category","match":"exact","plugins":["site-reviews"]}]

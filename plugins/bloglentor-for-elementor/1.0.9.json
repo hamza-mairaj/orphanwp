@@ -1,0 +1,1 @@
+{"slug":"bloglentor-for-elementor","title":"BlogLentor – Blog Designer Pack for Elementor","version":"1.0.9","versions":["1.0.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:43:29+00:00","items":[{"type":"post_meta","name":"_blfe_post_views","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"plugin.php:262"}]}

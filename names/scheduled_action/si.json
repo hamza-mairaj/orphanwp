@@ -1,0 +1,1 @@
+[{"name":"simpay_send_email_summary-report_weekly","match":"exact","plugins":["stripe"]}]

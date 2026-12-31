@@ -1,0 +1,1 @@
+[{"name":"qwc_allow_tracking","match":"exact","plugins":["quotes-for-woocommerce"]},{"name":"qwc_menu_notice","match":"exact","plugins":["quotes-for-woocommerce"]},{"name":"qwc_tracker_last_send","match":"exact","plugins":["quotes-for-woocommerce"]}]

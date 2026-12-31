@@ -1,0 +1,1 @@
+[{"name":"braintree_plan","match":"exact","plugins":["woo-payment-gateway"]},{"name":"brand","match":"exact","plugins":["masterstudy-lms-learning-management-system"]},{"name":"brand_card","match":"exact","plugins":["subscriptions-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"etn_category","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_speaker_category","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_tags","match":"exact","plugins":["wp-event-solution"]}]

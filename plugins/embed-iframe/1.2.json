@@ -1,0 +1,1 @@
+{"slug":"embed-iframe","title":"Embed Iframe","version":"1.2","versions":["1.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:09:07+00:00","items":[{"type":"option","name":"plugin_urbangiraffe_rss","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"plugin.php:394"}]}

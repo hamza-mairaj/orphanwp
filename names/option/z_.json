@@ -1,0 +1,1 @@
+[{"name":"z__bmi_xhria","match":"exact","plugins":["backup-backup"]},{"name":"z_taxonomy_image*","match":"specific","plugins":["categories-images"]},{"name":"z_taxonomy_image_id*","match":"specific","plugins":["categories-images"]}]

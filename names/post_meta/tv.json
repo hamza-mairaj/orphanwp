@@ -1,0 +1,1 @@
+[{"name":"tve_updated_post","match":"exact","plugins":["semantic-linkboss"]},{"name":"tve_updated_post_*","match":"specific","plugins":["semantic-linkboss"]}]

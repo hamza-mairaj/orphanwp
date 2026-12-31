@@ -1,0 +1,1 @@
+[{"name":"dpd_barcodes","match":"exact","plugins":["woo-shipping-dpd-baltic"]},{"name":"dpd_manifests","match":"exact","plugins":["woo-shipping-dpd-baltic"]},{"name":"dpd_terminals","match":"exact","plugins":["woo-shipping-dpd-baltic"]}]

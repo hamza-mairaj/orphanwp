@@ -1,0 +1,1 @@
+[{"name":"akismet_compatible_plugin_list_*","match":"specific","plugins":["akismet"]},{"name":"akismet_connector_key_status","match":"exact","plugins":["akismet"]}]

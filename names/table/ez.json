@@ -1,0 +1,1 @@
+[{"name":"ezcache_webp_images","match":"exact","plugins":["ezcache"]},{"name":"ezoic_endpoints","match":"exact","plugins":["ezoic-integration"]}]

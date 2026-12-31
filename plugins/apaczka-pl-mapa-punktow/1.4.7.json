@@ -1,0 +1,1 @@
+{"slug":"apaczka-pl-mapa-punktow","title":"Apaczka.pl Mapa Punktów","version":"1.4.7","versions":["1.4.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:24:05+00:00","items":[{"type":"wc_meta","name":"apaczka_delivery_point","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"apaczka-points-map.php:246"}]}

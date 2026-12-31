@@ -1,0 +1,1 @@
+[{"name":"*_burst_statistics","match":"vague","plugins":["burst-statistics"]},{"name":"*_lp_courses","match":"vague","plugins":["learnpress"]},{"name":"*_lp_lessons","match":"vague","plugins":["learnpress"]},{"name":"*_lp_orders","match":"vague","plugins":["learnpress"]}]

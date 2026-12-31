@@ -1,0 +1,1 @@
+{"slug":"aweos-google-maps-iframe-load-per-click","title":"AWEOS Google Maps iframe load per click","version":"1.9.4","versions":["1.9.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:26:44+00:00","items":[{"type":"option","name":"awmp-font-size","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin-menu.php:20"}]}

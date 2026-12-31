@@ -1,0 +1,1 @@
+[{"name":"qty","match":"exact","plugins":["woocommerce-multilingual"]},{"name":"qty_discount","match":"exact","plugins":["sunshine-photo-cart"]}]

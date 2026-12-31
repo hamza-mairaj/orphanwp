@@ -1,0 +1,1 @@
+[{"name":"cimo_metadata_queue","match":"exact","plugins":["cimo-image-optimizer"]},{"name":"cimo_rating_snooze","match":"exact","plugins":["cimo-image-optimizer"]},{"name":"cimo_show_activation_notice","match":"exact","plugins":["cimo-image-optimizer"]}]

@@ -1,0 +1,1 @@
+[{"name":"primary_blog","match":"exact","plugins":["wordpress"]},{"name":"property_rating","match":"exact","plugins":["essential-real-estate"]},{"name":"pros_review","match":"exact","plugins":["content-egg"]},{"name":"{prefix}primary_blog","match":"exact","plugins":["wordpress"]}]

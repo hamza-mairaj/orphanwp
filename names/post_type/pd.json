@@ -1,0 +1,1 @@
+[{"name":"pdf_embed","match":"exact","plugins":["pdf-embed-block"]},{"name":"pdfposter","match":"exact","plugins":["pdf-poster"]}]

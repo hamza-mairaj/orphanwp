@@ -1,0 +1,1 @@
+[{"name":"wiki_cats","match":"exact","plugins":["yada-wiki"]},{"name":"wiki_tags","match":"exact","plugins":["yada-wiki"]}]

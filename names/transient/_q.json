@@ -1,0 +1,1 @@
+[{"name":"_qcformbuilder_forms","match":"exact","plugins":["conversational-forms"]},{"name":"_quadmenu_first_rating","match":"exact","plugins":["quadmenu"]},{"name":"_quadmenu_redirect","match":"exact","plugins":["quadmenu"]},{"name":"_quadmenu_saved_reload","match":"exact","plugins":["quadmenu"]}]

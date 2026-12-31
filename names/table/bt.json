@@ -1,0 +1,1 @@
+[{"name":"bt_ipay_cards","match":"exact","plugins":["bt-ipay-payments"]},{"name":"bt_ipay_payments","match":"exact","plugins":["bt-ipay-payments"]},{"name":"btcbi_connections","match":"exact","plugins":["bit-integrations"]},{"name":"btcbi_flow","match":"exact","plugins":["bit-integrations"]},{"name":"btcbi_log","match":"exact","plugins":["bit-integrations"]}]

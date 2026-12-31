@@ -1,0 +1,1 @@
+{"slug":"duplicate-widget","title":"Duplicate Widget","version":"1.0.2","versions":["1.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:12:30+00:00","items":[{"type":"option","name":"widget_duplicate_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"duplicate-widget.php:425"}]}

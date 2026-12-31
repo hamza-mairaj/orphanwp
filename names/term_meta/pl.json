@@ -1,0 +1,1 @@
+[{"name":"placeholder","match":"exact","plugins":["tainacan"]},{"name":"pll_category_name","match":"exact","plugins":["wp-travel-engine"]},{"name":"plural_name","match":"exact","plugins":["directorist"]}]

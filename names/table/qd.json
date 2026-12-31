@@ -1,0 +1,1 @@
+[{"name":"qdb_download_counts","match":"exact","plugins":["quick-download-button"]},{"name":"qdb_download_log","match":"exact","plugins":["quick-download-button"]},{"name":"qdb_leads","match":"exact","plugins":["quick-download-button"]},{"name":"qdb_link_tokens","match":"exact","plugins":["quick-download-button"]}]

@@ -1,0 +1,1 @@
+[{"name":"wcj_product_attribute_color","match":"exact","plugins":["woocommerce-jetpack"]},{"name":"wcj_product_attribute_image","match":"exact","plugins":["woocommerce-jetpack"]},{"name":"wcml_cat_meta_sync","match":"exact","plugins":["woocommerce-multilingual"]},{"name":"wcp_custom_order","match":"exact","plugins":["folders"]}]

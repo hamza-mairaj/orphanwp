@@ -1,0 +1,1 @@
+[{"name":"wallet_transaction_id","match":"exact","plugins":["woo-wallet"]}]

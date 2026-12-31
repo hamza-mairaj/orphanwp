@@ -1,0 +1,1 @@
+[{"name":"d404_email_reports_tick","match":"exact","plugins":["404-to-301"]},{"name":"d404_logs_cleaner_tick","match":"exact","plugins":["404-to-301"]},{"name":"d404_telegram_alerts","match":"exact","plugins":["404-to-301"]}]

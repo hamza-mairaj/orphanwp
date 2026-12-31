@@ -1,0 +1,1 @@
+[{"name":"ssa_manage_appointments","match":"exact","plugins":["simply-schedule-appointments"]},{"name":"ssa_manage_staff_blackout_dates","match":"exact","plugins":["simply-schedule-appointments"]}]

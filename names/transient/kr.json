@@ -1,0 +1,1 @@
+[{"name":"kraken_io_account_status_*","match":"specific","plugins":["kraken-image-optimizer"]},{"name":"kraken_io_site_savings","match":"exact","plugins":["kraken-image-optimizer"]}]

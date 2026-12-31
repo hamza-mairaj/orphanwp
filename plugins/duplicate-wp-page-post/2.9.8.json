@@ -1,0 +1,1 @@
+{"slug":"duplicate-wp-page-post","title":"Duplicate Page and Post","version":"2.9.8","versions":["2.9.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:32:32+00:00","items":[{"type":"option","name":"dpp_wpp_page_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"duplicate-wp-page-post.php:55"}]}

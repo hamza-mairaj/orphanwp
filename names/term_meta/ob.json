@@ -1,0 +1,1 @@
+[{"name":"object_id","match":"exact","plugins":["tainacan"]},{"name":"object_type","match":"exact","plugins":["tainacan"]}]

@@ -1,0 +1,1 @@
+{"slug":"clixtell-tracking-dynamic-phones","title":"Clixtell","version":"2.4","versions":["2.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:31:50+00:00","items":[{"type":"option","name":"clixtell_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"clixtell-wp.php:40"}]}

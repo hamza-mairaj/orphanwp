@@ -1,0 +1,1 @@
+[{"name":"ddp_log","match":"exact","plugins":["delete-duplicate-posts"]},{"name":"ddp_redirects","match":"exact","plugins":["delete-duplicate-posts"]}]

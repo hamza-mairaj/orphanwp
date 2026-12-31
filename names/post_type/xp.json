@@ -1,0 +1,1 @@
+[{"name":"xpro-themer","match":"exact","plugins":["xpro-theme-builder"]},{"name":"xpro_content","match":"exact","plugins":["xpro-elementor-addons"]}]

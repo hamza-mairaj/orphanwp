@@ -1,0 +1,1 @@
+{"slug":"hide-page-and-post-title","title":"Hide Page And Post Title","version":"1.6.3","versions":["1.6.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:54:56+00:00","items":[{"type":"post_meta","name":"hpt_headertitle","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"hide-page-and-post-title.php:254"}]}

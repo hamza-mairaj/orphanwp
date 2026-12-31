@@ -1,0 +1,1 @@
+[{"name":"file_type","match":"exact","plugins":["document-library-lite"]},{"name":"filter_group","match":"exact","plugins":["plugin-organizer"]},{"name":"finish","match":"exact","plugins":["media-library-assistant"]}]

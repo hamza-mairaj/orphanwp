@@ -1,0 +1,1 @@
+[{"name":"zbsclearseclogs","match":"exact","plugins":["zero-bs-crm"]},{"name":"zbsext","match":"exact","plugins":["zero-bs-crm"]},{"name":"zbsnotifyevents","match":"exact","plugins":["zero-bs-crm"]},{"name":"zbstele","match":"exact","plugins":["zero-bs-crm"]}]

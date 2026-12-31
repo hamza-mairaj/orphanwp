@@ -1,0 +1,1 @@
+[{"name":"fv_player_original_splash_url","match":"exact","plugins":["fv-player","fv-wordpress-flowplayer"]},{"name":"fv_player_sharing_video_id","match":"exact","plugins":["fv-player"]},{"name":"fv_player_video_id","match":"exact","plugins":["fv-player","fv-wordpress-flowplayer"]}]

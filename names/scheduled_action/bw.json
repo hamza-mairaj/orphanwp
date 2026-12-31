@@ -1,0 +1,1 @@
+[{"name":"bwf_reindex_contact_orders","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]},{"name":"bwf_reindex_contact_orders_end","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]}]

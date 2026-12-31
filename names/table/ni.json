@@ -1,0 +1,1 @@
+[{"name":"ninja_charts","match":"exact","plugins":["ninja-charts"]},{"name":"ninja_table_items","match":"exact","plugins":["ninja-tables"]},{"name":"ninja_tables_dt_*","match":"specific","plugins":["ninja-tables"]}]

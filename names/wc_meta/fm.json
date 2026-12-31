@@ -1,0 +1,1 @@
+[{"name":"fmp_location_id","match":"exact","plugins":["tlp-food-menu"]},{"name":"fmp_location_name","match":"exact","plugins":["tlp-food-menu"]}]

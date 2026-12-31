@@ -1,0 +1,1 @@
+[{"name":"smart-cf-repeat-multiple-data","match":"exact","plugins":["smart-custom-fields"]},{"name":"smart_cf_*","match":"vague","plugins":["wp-multilang"]}]

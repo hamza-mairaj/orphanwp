@@ -1,0 +1,1 @@
+[{"name":"lh_archived_post_status_initial","match":"exact","plugins":["lh-archived-post-status"]},{"name":"lh_archived_post_status_run","match":"exact","plugins":["lh-archived-post-status"]},{"name":"lhr_cleanup_cron","match":"exact","plugins":["log-http-requests"]}]

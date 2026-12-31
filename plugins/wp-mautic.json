@@ -1,0 +1,1 @@
+{"slug":"wp-mautic","title":"WP Mautic","version":"2.5.1","versions":["2.5.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:18:31+00:00","items":[{"type":"option","name":"wpmautic_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/classes/Backend/Admin.php:78"}]}

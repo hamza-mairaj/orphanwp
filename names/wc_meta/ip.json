@@ -1,0 +1,1 @@
+[{"name":"ipn_nonce","match":"exact","plugins":["paydibs-gateway"]}]

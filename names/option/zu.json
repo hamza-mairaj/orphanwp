@@ -1,0 +1,1 @@
+[{"name":"zuhr-delay","match":"exact","plugins":["daily-prayer-time-for-mosques"]},{"name":"zuhrAdhanBefore","match":"exact","plugins":["daily-prayer-time-for-mosques"]}]

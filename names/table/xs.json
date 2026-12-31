@@ -1,0 +1,1 @@
+[{"name":"xspeed_scores","match":"exact","plugins":["xspeed"]},{"name":"xswphp_posts_visibility","match":"exact","plugins":["wp-post-hide"]}]

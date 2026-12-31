@@ -1,0 +1,1 @@
+[{"name":"dk_count_*","match":"vague","plugins":["duplicate-killer"]},{"name":"dkpdf_font_download_progress","match":"exact","plugins":["dk-pdf"]}]

@@ -1,0 +1,1 @@
+[{"name":"gallery_image_ids","match":"exact","plugins":["masvideos"]},{"name":"gateway_id","match":"exact","plugins":["authorize-net-payments-for-woocommerce","visa-acceptance-solutions"]}]

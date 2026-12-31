@@ -1,0 +1,1 @@
+[{"name":"vhp_dismissed_cacheability_notice","match":"exact","plugins":["varnish-http-purge"]},{"name":"vhp_dismissed_woo_cache_notice","match":"exact","plugins":["varnish-http-purge"]}]

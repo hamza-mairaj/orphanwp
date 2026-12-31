@@ -1,0 +1,1 @@
+{"slug":"anac-xml-viewer","title":"ANAC XML Viewer","version":"1.8.4","versions":["1.8.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:11:31+00:00","items":[{"type":"post_type","name":"anac-xml-view","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"anac-xml-viewer.php:62"}]}

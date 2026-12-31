@@ -1,0 +1,1 @@
+[{"name":"rtb_location","match":"exact","plugins":["restaurant-reservations"]},{"name":"rtcl_category","match":"exact","plugins":["classified-listing"]},{"name":"rtcl_location","match":"exact","plugins":["classified-listing"]},{"name":"rtcl_tag","match":"exact","plugins":["classified-listing"]}]

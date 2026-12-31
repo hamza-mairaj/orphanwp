@@ -1,0 +1,1 @@
+[{"name":"njt_fastdup_entities","match":"exact","plugins":["fastdup"]},{"name":"njt_fastdup_packages","match":"exact","plugins":["fastdup"]}]

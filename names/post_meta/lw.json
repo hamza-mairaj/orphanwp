@@ -1,0 +1,1 @@
+[{"name":"lwp_cfdb_contact_form_unique_id","match":"exact","plugins":["contact-form-db-divi"]},{"name":"lwp_cfdb_page_id","match":"exact","plugins":["contact-form-db-divi"]},{"name":"lwp_cfdb_read_date","match":"exact","plugins":["contact-form-db-divi"]},{"name":"lwp_cfdb_read_status","match":"exact","plugins":["contact-form-db-divi"]}]

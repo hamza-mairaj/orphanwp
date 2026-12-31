@@ -1,0 +1,1 @@
+[{"name":"vsfw_activation_redirect","match":"exact","plugins":["vidshop-for-woocommerce"]},{"name":"vsfw_cloud_gen_options","match":"exact","plugins":["vidshop-for-woocommerce"]},{"name":"vsfw_cloud_usage","match":"exact","plugins":["vidshop-for-woocommerce"]},{"name":"vsfw_review_success_check","match":"exact","plugins":["vidshop-for-woocommerce"]}]

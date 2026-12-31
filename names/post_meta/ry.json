@@ -1,0 +1,1 @@
+[{"name":"ryviu_","match":"exact","plugins":["ryviu"]},{"name":"ryviu_*","match":"vague","plugins":["ryviu"]},{"name":"ryviu_product_reviews_info","match":"exact","plugins":["ryviu"]}]

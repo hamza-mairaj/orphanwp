@@ -1,0 +1,1 @@
+[{"name":"upb_global_part","match":"exact","plugins":["uncanny-automator"]},{"name":"upcp_catalog","match":"exact","plugins":["ultimate-product-catalogue"]},{"name":"upcp_product","match":"exact","plugins":["ultimate-product-catalogue"]},{"name":"upl_post_list","match":"exact","plugins":["ultimate-post-list"]},{"name":"upload","match":"exact","plugins":["woocommerce-quick-buy"]}]

@@ -1,0 +1,1 @@
+{"slug":"lj-multi-column-archive","title":"LJ Multi Column Archive","version":"1.4","versions":["1.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:12:46+00:00","items":[{"type":"option","name":"LJMultiColumnArchive","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"lj-multi-column-archive.php:162"}]}

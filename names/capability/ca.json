@@ -1,0 +1,1 @@
+[{"name":"campaign_form_submit","match":"exact","plugins":["wp-crowdfunding"]},{"name":"cancel_broadcasts","match":"exact","plugins":["groundhogg"]},{"name":"cancel_events","match":"exact","plugins":["groundhogg"]},{"name":"cartflows_manage_flows_steps","match":"exact","plugins":["cartflows"]},{"name":"cartflows_manage_settings","match":"exact","plugins":["cartflows"]}]

@@ -1,0 +1,1 @@
+{"slug":"conditional-menus","title":"Conditional Menus","version":"1.2.9","versions":["1.2.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:41:05+00:00","items":[{"type":"option","name":"themify_conditional_menus_activation_redirect","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"init.php:1129"}]}

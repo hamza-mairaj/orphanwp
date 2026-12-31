@@ -1,0 +1,1 @@
+[{"name":"tfhb_appointment","match":"exact","plugins":["hydra-booking"]},{"name":"tfhb_order_meta","match":"exact","plugins":["hydra-booking"]}]

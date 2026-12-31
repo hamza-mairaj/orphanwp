@@ -1,0 +1,1 @@
+{"slug":"simple-admin-language-change","title":"Simple Admin Language Change","version":"2.1.1","versions":["2.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:56:47+00:00","items":[{"type":"option","name":"SALC_VERSION","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/upgrade.php:23"}]}

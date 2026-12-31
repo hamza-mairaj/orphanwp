@@ -1,0 +1,1 @@
+[{"name":"gwolle_gb_book_id","match":"exact","plugins":["gwolle-gb"]},{"name":"gwolle_gb_read","match":"exact","plugins":["gwolle-gb"]},{"name":"gwts_gwl_switcher","match":"exact","plugins":["gallery-with-thumbnail-slider"]}]

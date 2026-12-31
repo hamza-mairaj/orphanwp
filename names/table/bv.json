@@ -1,0 +1,1 @@
+[{"name":"bv_activities_store","match":"exact","plugins":["blogvault-real-time-backup","cloudways-site-manager","malcare-security","wpremote"]},{"name":"bv_dynamic_sync","match":"exact","plugins":["blogvault-real-time-backup","malcare-security","wpremote"]}]

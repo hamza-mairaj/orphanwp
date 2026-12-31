@@ -1,0 +1,1 @@
+[{"name":"xyz_smap_tw_auto_reauth","match":"exact","plugins":["social-media-auto-publish"]},{"name":"xyz_twap_tw_auto_reauth","match":"exact","plugins":["twitter-auto-publish"]}]

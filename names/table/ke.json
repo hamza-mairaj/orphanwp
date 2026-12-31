@@ -1,0 +1,1 @@
+[{"name":"key_value_store","match":"exact","plugins":["disk-usage-insights"]}]

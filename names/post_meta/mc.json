@@ -1,0 +1,1 @@
+[{"name":"mc_campaign_id","match":"exact","plugins":["newspack-newsletters"]},{"name":"mc_folder_id","match":"exact","plugins":["newspack-newsletters"]}]

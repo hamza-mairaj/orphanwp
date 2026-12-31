@@ -1,0 +1,1 @@
+[{"name":"use_ai","match":"exact","plugins":["groundhogg"]},{"name":"use_angie","match":"exact","plugins":["angie"]},{"name":"use_teachpress","match":"exact","plugins":["teachpress"]},{"name":"use_teachpress_courses","match":"exact","plugins":["teachpress"]}]

@@ -1,0 +1,1 @@
+[{"name":"general_config","match":"exact","plugins":["directorist"]},{"name":"genre-image-id","match":"exact","plugins":["toocheke-companion"]}]

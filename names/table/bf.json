@@ -1,0 +1,1 @@
+[{"name":"bfp_blocked","match":"exact","plugins":["security-malware-firewall"]},{"name":"bfw","match":"exact","plugins":["billplz-for-woocommerce"]}]

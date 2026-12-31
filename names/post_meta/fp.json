@@ -1,0 +1,1 @@
+[{"name":"fpframework_meta_settings","match":"exact","plugins":["firebox"]},{"name":"fpsml_author_email","match":"exact","plugins":["frontend-post-submission-manager-lite"]},{"name":"fpsml_author_name","match":"exact","plugins":["frontend-post-submission-manager-lite"]}]

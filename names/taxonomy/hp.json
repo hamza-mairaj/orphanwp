@@ -1,0 +1,1 @@
+[{"name":"hp_*","match":"vague","plugins":["hivepress"]},{"name":"hp_*_*","match":"vague","plugins":["hivepress"]},{"name":"hp_*_category","match":"vague","plugins":["hivepress"]},{"name":"hp_listing_category","match":"exact","plugins":["hivepress"]},{"name":"hp_vendor_category","match":"exact","plugins":["hivepress"]}]

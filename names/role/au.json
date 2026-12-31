@@ -1,0 +1,1 @@
+[{"name":"author","match":"exact","plugins":["wordpress"]},{"name":"authorsy-guest","match":"exact","plugins":["authorsy"]},{"name":"auto_listings_seller","match":"exact","plugins":["auto-listings"]}]

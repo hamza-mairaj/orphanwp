@@ -1,0 +1,1 @@
+[{"name":"lp_course","match":"exact","plugins":["learnpress"]},{"name":"lp_lesson","match":"exact","plugins":["learnpress"]},{"name":"lp_order","match":"exact","plugins":["learnpress"]},{"name":"lp_question","match":"exact","plugins":["learnpress"]},{"name":"lp_quiz","match":"exact","plugins":["learnpress"]}]

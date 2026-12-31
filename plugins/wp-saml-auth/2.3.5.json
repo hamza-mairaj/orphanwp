@@ -1,0 +1,1 @@
+{"slug":"wp-saml-auth","title":"WP SAML Auth","version":"2.3.5","versions":["2.3.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:38:51+00:00","items":[{"type":"option","name":"wp_saml_auth_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/class-wp-saml-auth-settings.php:80"}]}

@@ -1,0 +1,1 @@
+[{"name":"glossaries","match":"exact","plugins":["betterdocs"]},{"name":"glossary-cat","match":"exact","plugins":["glossary-by-codeat"]}]

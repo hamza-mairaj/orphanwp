@@ -1,0 +1,1 @@
+[{"name":"tnc-bg_exporter_cron_check","match":"exact","plugins":["tainacan"]},{"name":"tnc-bg_generic_process_cron_check","match":"exact","plugins":["tainacan"]},{"name":"tnc-bg_import_cron_check","match":"exact","plugins":["tainacan"]}]

@@ -1,0 +1,1 @@
+[{"name":"leadconn_funnels","match":"exact","plugins":["leadconnector"]},{"name":"lean_player","match":"exact","plugins":["az-video-and-audio-player-addon-for-elementor"]},{"name":"lean_playlist","match":"exact","plugins":["az-video-and-audio-player-addon-for-elementor"]},{"name":"lesson","match":"exact","plugins":["lifterlms","sensei-lms"]}]

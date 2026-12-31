@@ -1,0 +1,1 @@
+[{"name":"premium_subscriber","match":"exact","plugins":["powerpress"]},{"name":"preview_student","match":"exact","plugins":["sensei-lms"]},{"name":"probe-whols_role_cat","match":"exact","plugins":["whols"]},{"name":"producer","match":"exact","plugins":["radio-station"]},{"name":"property_hive_contact","match":"exact","plugins":["propertyhive"]}]

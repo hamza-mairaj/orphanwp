@@ -1,0 +1,1 @@
+[{"name":"audio_player_block","match":"exact","plugins":["audio-player-block"]},{"name":"auto-listing","match":"exact","plugins":["auto-listings"]},{"name":"auto-listings-search","match":"exact","plugins":["auto-listings"]}]

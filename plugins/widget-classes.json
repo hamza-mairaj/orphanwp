@@ -1,0 +1,1 @@
+{"slug":"widget-classes","title":"Widget Classes","version":"0.1","versions":["0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:29:00+00:00","items":[{"type":"option","name":"widget_classes","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"widget-classes.php:123"}]}

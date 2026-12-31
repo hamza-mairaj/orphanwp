@@ -1,0 +1,1 @@
+[{"name":"outlet_id","match":"exact","plugins":["vitepos-lite"]},{"name":"{prefix}oum_black_friday_2026_dismissed","match":"exact","plugins":["open-user-map"]}]

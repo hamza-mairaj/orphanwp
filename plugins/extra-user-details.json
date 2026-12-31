@@ -1,0 +1,1 @@
+{"slug":"extra-user-details","title":"Extra User Details","version":"0.5.3","versions":["0.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:03:04+00:00","items":[{"type":"option","name":"eud_fields","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"extra_user_details.php:27"}]}

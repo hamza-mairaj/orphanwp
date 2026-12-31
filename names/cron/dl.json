@@ -1,0 +1,1 @@
+[{"name":"dlct_daily_email_check","match":"exact","plugins":["debug-log-config-tool"]},{"name":"dlm_merge_stray_log","match":"exact","plugins":["debug-log-manager"]},{"name":"dlm_monthly_event","match":"exact","plugins":["download-monitor"]},{"name":"dlm_trim_debug_log","match":"exact","plugins":["debug-log-manager"]}]

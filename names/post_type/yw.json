@@ -1,0 +1,1 @@
+[{"name":"ywsbs_subscription","match":"exact","plugins":["yith-woocommerce-subscription"]},{"name":"ywtm_tab","match":"exact","plugins":["yith-woocommerce-tab-manager"]}]

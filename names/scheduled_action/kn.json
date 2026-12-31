@@ -1,0 +1,1 @@
+[{"name":"knit_pay_pro_payment_success","match":"exact","plugins":["knit-pay"]},{"name":"knit_pay_razorpay_invoice_upload","match":"exact","plugins":["knit-pay"]}]

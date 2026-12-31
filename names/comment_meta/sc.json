@@ -1,0 +1,1 @@
+[{"name":"sce_mailchimp_id","match":"exact","plugins":["simple-comment-editing"]},{"name":"screen_layout_","match":"exact","plugins":["wordpress"]},{"name":"screen_layout_*","match":"specific","plugins":["wordpress"]},{"name":"{prefix}screen_layout_","match":"exact","plugins":["wordpress"]},{"name":"{prefix}screen_layout_*","match":"specific","plugins":["wordpress"]}]

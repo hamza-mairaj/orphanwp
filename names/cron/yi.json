@@ -1,0 +1,1 @@
+[{"name":"yith_paypal_ec_payment_renew_orders","match":"exact","plugins":["yith-paypal-express-checkout-for-woocommerce"]},{"name":"yith_wcan_delete_expired_transients","match":"exact","plugins":["yith-woocommerce-ajax-navigation"]},{"name":"yith_wcwl_delete_expired_wishlists","match":"exact","plugins":["yith-woocommerce-wishlist"]}]

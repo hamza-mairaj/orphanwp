@@ -1,0 +1,1 @@
+[{"name":"show_admin_bar_admin","match":"exact","plugins":["wordpress"]},{"name":"show_admin_bar_front","match":"exact","plugins":["wordpress"]},{"name":"show_welcome_panel","match":"exact","plugins":["wordpress"]}]

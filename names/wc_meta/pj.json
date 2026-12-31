@@ -1,0 +1,1 @@
+[{"name":"pjn_key","match":"exact","plugins":["payjustnow-for-woocommerce"]},{"name":"pjn_token","match":"exact","plugins":["payjustnow-for-woocommerce"]}]

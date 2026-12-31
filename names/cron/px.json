@@ -1,0 +1,1 @@
+[{"name":"pxlbsadminify_mcp_cleanup","match":"exact","plugins":["adminify"]},{"name":"pxlbsadminify_measure_storage","match":"exact","plugins":["adminify"]},{"name":"pxlbsadminify_sheet_promo_data_remote_sync","match":"exact","plugins":["adminify"]}]

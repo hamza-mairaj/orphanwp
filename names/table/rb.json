@@ -1,0 +1,1 @@
+[{"name":"rb_duplicate_post_log","match":"exact","plugins":["duplicate-post-rb"]},{"name":"rb_submission","match":"exact","plugins":["easy-post-submission"]},{"name":"rbrurls_redirect","match":"exact","plugins":["role-based-redirect"]}]

@@ -1,0 +1,1 @@
+{"slug":"best-editor","title":"Advanced Classic Editor","version":"3.1.5","versions":["3.1.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:10:32+00:00","items":[{"type":"option","name":"best-editor","match":"exact","in_code":false,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/BestEditor/class-best-editor.php:459"}]}

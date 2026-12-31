@@ -1,0 +1,1 @@
+[{"name":"topic-tag","match":"exact","plugins":["bbpress"]},{"name":"tour_activities","match":"exact","plugins":["tourfic"]},{"name":"tour_attraction","match":"exact","plugins":["tourfic"]},{"name":"tour_destination","match":"exact","plugins":["tourfic"]},{"name":"tour_features","match":"exact","plugins":["tourfic"]},{"name":"tour_type","match":"exact","plugins":["tourfic"]}]

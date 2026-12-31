@@ -1,0 +1,1 @@
+[{"name":"vtpos-cashier","match":"exact","plugins":["vitepos-lite"]},{"name":"vtpos-outlet-manager","match":"exact","plugins":["vitepos-lite"]}]

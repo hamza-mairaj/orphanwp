@@ -1,0 +1,1 @@
+[{"name":"hp_email_verify_address","match":"exact","plugins":["hivepress"]},{"name":"hp_email_verify_key","match":"exact","plugins":["hivepress"]},{"name":"hp_email_verify_redirect","match":"exact","plugins":["hivepress"]}]

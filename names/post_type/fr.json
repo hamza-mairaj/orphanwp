@@ -1,0 +1,1 @@
+[{"name":"frm_form_actions","match":"exact","plugins":["formidable"]},{"name":"frm_styles","match":"exact","plugins":["formidable"]}]

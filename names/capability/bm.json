@@ -1,0 +1,1 @@
+[{"name":"bm_can_administrate","match":"exact","plugins":["bp-better-messages"]},{"name":"bm_can_bulk_message","match":"exact","plugins":["bp-better-messages"]}]

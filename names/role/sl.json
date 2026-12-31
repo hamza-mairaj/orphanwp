@@ -1,0 +1,1 @@
+[{"name":"slicewp_affiliate","match":"exact","plugins":["slicewp"]},{"name":"slideshow","match":"exact","plugins":["slideshow-gallery"]},{"name":"sln_customer","match":"exact","plugins":["salon-booking-system"]},{"name":"sln_staff","match":"exact","plugins":["salon-booking-system"]}]

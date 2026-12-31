@@ -1,0 +1,1 @@
+[{"name":"gal_display_source","match":"exact","plugins":["nextgen-gallery"]},{"name":"gallery","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"gallery_box","match":"exact","plugins":["gallery-box"]}]

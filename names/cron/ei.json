@@ -1,0 +1,1 @@
+[{"name":"eim_daily_cleanup_event","match":"exact","plugins":["calliope-media-import-export"]},{"name":"einsatzverwaltung_migrate_units","match":"exact","plugins":["einsatzverwaltung"]}]

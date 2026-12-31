@@ -1,0 +1,1 @@
+[{"name":"em_event_organizer","match":"exact","plugins":["eventprime-event-calendar-management"]},{"name":"em_event_type","match":"exact","plugins":["eventprime-event-calendar-management"]},{"name":"em_venue","match":"exact","plugins":["eventprime-event-calendar-management"]},{"name":"emediagallery","match":"exact","plugins":["easy-media-gallery"]}]

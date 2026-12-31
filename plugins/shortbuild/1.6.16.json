@@ -1,0 +1,1 @@
+{"slug":"shortbuild","title":"ShortBuild","version":"1.6.16","versions":["1.6.16"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:27:46+00:00","items":[{"type":"option","name":"item_details_page","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"shortbuild.php:55"}]}

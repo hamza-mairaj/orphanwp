@@ -1,0 +1,1 @@
+[{"name":"ga4wp_cleanup_stale_events","match":"exact","plugins":["ga-for-wp"]},{"name":"ga4wp_run_property_setup","match":"exact","plugins":["ga-for-wp"]},{"name":"gaoo_cronjob","match":"exact","plugins":["opt-out-for-google-analytics"]},{"name":"gaoo_run_check_now","match":"exact","plugins":["opt-out-for-google-analytics"]}]

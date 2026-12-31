@@ -1,0 +1,1 @@
+[{"name":"ast_insert_shipping_provider","match":"exact","plugins":["woo-advanced-shipment-tracking"]},{"name":"async_*","match":"vague","plugins":["hcaptcha-for-forms-and-more"]}]

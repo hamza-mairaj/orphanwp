@@ -1,0 +1,1 @@
+{"slug":"callrail-phone-call-tracking","title":"CallRail Phone Call Tracking","version":"0.5.3","versions":["0.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:52:41+00:00","items":[{"type":"option","name":"masked_id_and_access_key","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"callrail.php:110"}]}

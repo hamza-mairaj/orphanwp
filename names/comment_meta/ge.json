@@ -1,0 +1,1 @@
+[{"name":"geo_address","match":"exact","plugins":["geo-mashup"]},{"name":"geo_date","match":"exact","plugins":["geo-mashup"]},{"name":"geo_latitude","match":"exact","plugins":["geo-mashup"]},{"name":"geo_longitude","match":"exact","plugins":["geo-mashup"]},{"name":"geocoding_error","match":"exact","plugins":["geo-mashup"]}]

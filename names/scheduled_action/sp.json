@@ -1,0 +1,1 @@
+[{"name":"spc/prune_metric_files","match":"exact","plugins":["wp-cloudflare-page-cache"]},{"name":"spc_preloader_completed","match":"exact","plugins":["wp-cloudflare-page-cache"]},{"name":"spc_preloader_job","match":"exact","plugins":["wp-cloudflare-page-cache"]}]

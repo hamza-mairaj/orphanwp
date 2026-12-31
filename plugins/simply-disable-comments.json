@@ -1,0 +1,1 @@
+{"slug":"simply-disable-comments","title":"Simply Disable Comments","version":"0.3.3","versions":["0.3.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:14:39+00:00","items":[{"type":"option","name":"simply_disable_comments_enable_comments","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"plugin.php:260"}]}

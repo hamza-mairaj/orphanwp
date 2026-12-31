@@ -1,0 +1,1 @@
+{"slug":"i-order-terms","title":"I Order Terms","version":"1.5.3","versions":["1.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:53:37+00:00","items":[{"type":"option","name":"iorderterms_general","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"code/class-i-order-terms.php:83"}]}

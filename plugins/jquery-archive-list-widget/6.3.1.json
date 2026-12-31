@@ -1,0 +1,1 @@
+{"slug":"jquery-archive-list-widget","title":"JS Archive List","version":"6.3.1","versions":["6.3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:38:13+00:00","items":[{"type":"option","name":"widget_jal_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"classes/class-jq-archive-list-widget.php:38"}]}

@@ -1,0 +1,1 @@
+[{"name":"zcf_oauth_state_*","match":"specific","plugins":["zoho-crm-forms"]},{"name":"zcf_oauth_state_1","match":"exact","plugins":["zoho-crm-forms"]},{"name":"zcwc_oauth_pending_*","match":"specific","plugins":["zoho-campaigns"]},{"name":"zcwc_oauth_state_*","match":"specific","plugins":["zoho-campaigns"]}]

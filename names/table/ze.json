@@ -1,0 +1,1 @@
+[{"name":"zettle_queue","match":"exact","plugins":["zettle-pos-integration"]},{"name":"zettle_woocommerce_id_map","match":"exact","plugins":["zettle-pos-integration"]}]

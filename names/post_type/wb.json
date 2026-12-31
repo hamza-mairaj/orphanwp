@@ -1,0 +1,1 @@
+[{"name":"wb-custom-tabs","match":"exact","plugins":["wb-custom-product-tabs-for-woocommerce"]},{"name":"wbcr-snippets","match":"exact","plugins":["insert-php"]}]

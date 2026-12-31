@@ -1,0 +1,1 @@
+[{"name":"questions_asked","match":"exact","plugins":["sensei-lms"]},{"name":"quiz_answers","match":"exact","plugins":["sensei-lms"]},{"name":"quiz_answers_feedback","match":"exact","plugins":["sensei-lms"]},{"name":"quiz_attempt_info","match":"exact","plugins":["tutor"]},{"name":"quiz_grades","match":"exact","plugins":["sensei-lms"]}]

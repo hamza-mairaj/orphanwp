@@ -1,0 +1,1 @@
+{"slug":"change-wp-empty-trash-time","title":"Change Empty Trash Time","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:47:34+00:00","items":[{"type":"option","name":"cmr_cwett_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"uninstall.php:13"}]}

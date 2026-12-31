@@ -1,0 +1,1 @@
+[{"name":"greeninvoice_data","match":"exact","plugins":["wc-gateway-greeninvoice"]},{"name":"greeninvoice_installments","match":"exact","plugins":["wc-gateway-greeninvoice"]},{"name":"greeninvoice_refund_data","match":"exact","plugins":["wc-gateway-greeninvoice"]},{"name":"greeninvoice_subscription_token_id","match":"exact","plugins":["wc-gateway-greeninvoice"]}]

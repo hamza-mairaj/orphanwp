@@ -1,0 +1,1 @@
+[{"name":"type","match":"exact","plugins":["godaddy-payments","shiptastic-for-woocommerce","woocommerce-gateway-paypal-powered-by-braintree"]}]

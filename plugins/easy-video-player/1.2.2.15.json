@@ -1,0 +1,1 @@
+{"slug":"easy-video-player","title":"Easy Video Player","version":"1.2.2.15","versions":["1.2.2.15"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:21:17+00:00","items":[{"type":"option","name":"evp_enable_jquery","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"easy-video-player.php:97"}]}

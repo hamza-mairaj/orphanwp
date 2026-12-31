@@ -1,0 +1,1 @@
+{"slug":"compact-archives","title":"Compact Archives","version":"4.1.1","versions":["4.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:41:46+00:00","items":[{"type":"option","name":"widget_wpb-caw-widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/class-wpbeginner-caw-widget.php:16"}]}

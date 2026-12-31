@@ -1,0 +1,1 @@
+[{"name":"sd_edi_import_log","match":"exact","plugins":["easy-demo-importer"]},{"name":"sd_edi_snap_*","match":"specific","plugins":["easy-demo-importer"]},{"name":"sd_edi_taxonomy_import","match":"exact","plugins":["easy-demo-importer"]},{"name":"sdm_downloads","match":"exact","plugins":["simple-download-monitor"]}]

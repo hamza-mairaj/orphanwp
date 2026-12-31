@@ -1,0 +1,1 @@
+[{"name":"_pods_field","match":"exact","plugins":["pods"]},{"name":"_pods_group","match":"exact","plugins":["pods"]},{"name":"_pods_page","match":"exact","plugins":["pods"]},{"name":"_pods_pod","match":"exact","plugins":["pods"]},{"name":"_pods_template","match":"exact","plugins":["pods"]}]

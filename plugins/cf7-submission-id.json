@@ -1,0 +1,1 @@
+{"slug":"cf7-submission-id","title":"UniqueID for Contact Form 7","version":"2.4.0","versions":["2.4.0"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T21:36:08+00:00","items":[{"type":"post_meta","name":"cf7_submission_id_COUNTER","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"cf7-submission-id.php:95"}]}

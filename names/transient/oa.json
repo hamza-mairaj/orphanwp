@@ -1,0 +1,1 @@
+[{"name":"oauth_dead_*","match":"specific","plugins":["bit-form"]},{"name":"oauth_in_progress","match":"exact","plugins":["post-smtp"]},{"name":"oauth_init","match":"exact","plugins":["woocommerce-gateway-affirm"]},{"name":"oauth_seen_","match":"exact","plugins":["bit-form"]},{"name":"oauth_seen_*","match":"specific","plugins":["bit-form"]}]

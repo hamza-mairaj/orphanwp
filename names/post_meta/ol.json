@@ -1,0 +1,1 @@
+[{"name":"old_site_url","match":"exact","plugins":["sync-post-with-other-site"]},{"name":"old_value","match":"exact","plugins":["tainacan"]}]

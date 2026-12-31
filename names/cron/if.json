@@ -1,0 +1,1 @@
+[{"name":"ife_delete_past_events_cron","match":"exact","plugins":["import-facebook-events"]},{"name":"ifeprofeed_background_sync","match":"exact","plugins":["import-facebook-events"]},{"name":"ifeprofeed_weekly_image_cleanup","match":"exact","plugins":["import-facebook-events"]}]

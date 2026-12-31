@@ -1,0 +1,1 @@
+{"slug":"hotline-phone-ring","title":"Hotline Phone Ring","version":"2.0.6","versions":["2.0.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:36:37+00:00","items":[{"type":"option","name":"hpr_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"off","location":"includes/class-hotline-phone-ring.php:257"}]}

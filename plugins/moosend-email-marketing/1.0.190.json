@@ -1,0 +1,1 @@
+{"slug":"moosend-email-marketing","title":"Moosend Website Connector","version":"1.0.190","versions":["1.0.190"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:48:12+00:00","items":[{"type":"option","name":"moo_site_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"MooTracker.php:267"}]}

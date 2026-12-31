@@ -1,0 +1,1 @@
+[{"name":"fdp_admin_notices","match":"exact","plugins":["freesoul-deactivate-plugins"]},{"name":"fdp_csp","match":"exact","plugins":["freesoul-deactivate-plugins"]},{"name":"fdp_metabox","match":"exact","plugins":["freesoul-deactivate-plugins"]},{"name":"fdp_toplevel_admin_menu","match":"exact","plugins":["freesoul-deactivate-plugins"]}]

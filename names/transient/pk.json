@@ -1,0 +1,1 @@
+[{"name":"pk_image_placeholder_*_*","match":"specific","plugins":["powerkit"]},{"name":"pk_image_placeholder_*_1","match":"specific","plugins":["powerkit"]},{"name":"pk_image_placeholder_1_*","match":"specific","plugins":["powerkit"]},{"name":"pk_image_placeholder_1_1","match":"exact","plugins":["powerkit"]}]

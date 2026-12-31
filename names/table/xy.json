@@ -1,0 +1,1 @@
+[{"name":"xyz_ihs_short_code","match":"exact","plugins":["insert-html-snippet"]},{"name":"xyz_ihs_usage","match":"exact","plugins":["insert-html-snippet"]},{"name":"xyz_ips_short_code","match":"exact","plugins":["insert-php-code-snippet"]},{"name":"xyz_ips_usage","match":"exact","plugins":["insert-php-code-snippet"]}]

@@ -1,0 +1,1 @@
+[{"name":"jtmce_features","match":"exact","plugins":["just-tinymce-styles"]},{"name":"jtmce_source_settings","match":"exact","plugins":["just-tinymce-styles"]},{"name":"jtmce_source_theme_path","match":"exact","plugins":["just-tinymce-styles"]},{"name":"jtmce_style_formats","match":"exact","plugins":["just-tinymce-styles"]}]

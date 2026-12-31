@@ -1,0 +1,1 @@
+[{"name":"academy_guardian","match":"exact","plugins":["academy"]},{"name":"academy_instructor","match":"exact","plugins":["academy"]},{"name":"academy_manager","match":"exact","plugins":["academy"]},{"name":"academy_student","match":"exact","plugins":["academy","advanced-form-integration"]}]

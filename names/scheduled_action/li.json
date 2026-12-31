@@ -1,0 +1,1 @@
+[{"name":"lifterlms_engagement_award_*","match":"specific","plugins":["lifterlms"]},{"name":"lifterlms_engagement_send_*","match":"specific","plugins":["lifterlms"]},{"name":"lifterlms_rest_deliver_webhook_async","match":"exact","plugins":["lifterlms"]}]

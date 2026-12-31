@@ -1,0 +1,1 @@
+[{"name":"iyzico_db_update","match":"exact","plugins":["iyzico-woocommerce"]},{"name":"iyzico_generate_google_products_xml","match":"exact","plugins":["iyzico-woocommerce"]},{"name":"iyzico_generate_google_products_xml_activation","match":"exact","plugins":["iyzico-woocommerce"]},{"name":"iyzico_recheck_payment","match":"exact","plugins":["iyzico-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"np_newsletters_ad_stats_cleanup","match":"exact","plugins":["newspack-newsletters"]},{"name":"np_newsletters_subscription_attempts_cleanup","match":"exact","plugins":["newspack-newsletters"]}]

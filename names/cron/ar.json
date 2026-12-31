@@ -1,0 +1,1 @@
+[{"name":"ares_schedule_run","match":"exact","plugins":["modular-connector"]},{"name":"artifex_telemetry_track","match":"exact","plugins":["coupon-creator"]}]

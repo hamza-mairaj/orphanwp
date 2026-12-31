@@ -1,0 +1,1 @@
+{"slug":"flexy-breadcrumb","title":"Flexy Breadcrumb","version":"1.3.2","versions":["1.3.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:46:55+00:00","items":[{"type":"option","name":"fbc_settings_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/class-flexy-breadcrumb-activator.php:43"}]}

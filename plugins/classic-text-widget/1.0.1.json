@@ -1,0 +1,1 @@
+{"slug":"classic-text-widget","title":"Classic Text Widget","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:59:53+00:00","items":[{"type":"option","name":"widget_classictextwidget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"lib/class-classic-wp-widget-text.php:27"}]}

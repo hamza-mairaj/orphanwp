@@ -1,0 +1,1 @@
+[{"name":"t4bnt_activation_time","match":"exact","plugins":["t4b-news-ticker"]},{"name":"t4bnt_advance","match":"exact","plugins":["t4b-news-ticker"]},{"name":"t4bnt_content","match":"exact","plugins":["t4b-news-ticker"]},{"name":"t4bnt_general","match":"exact","plugins":["t4b-news-ticker"]},{"name":"t4bnt_review_nt","match":"exact","plugins":["t4b-news-ticker"]}]

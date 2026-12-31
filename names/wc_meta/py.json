@@ -1,0 +1,1 @@
+[{"name":"pys_enrich_data","match":"exact","plugins":["pixelyoursite","woo-razorpay"]},{"name":"pys_fb_cookie","match":"exact","plugins":["pixelyoursite"]}]

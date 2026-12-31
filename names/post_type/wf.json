@@ -1,0 +1,1 @@
+[{"name":"wfacp_checkout","match":"exact","plugins":["funnel-builder"]},{"name":"wffn_landing","match":"exact","plugins":["funnel-builder"]},{"name":"wffn_optin","match":"exact","plugins":["funnel-builder"]},{"name":"wffn_oty","match":"exact","plugins":["funnel-builder"]},{"name":"wffn_ty","match":"exact","plugins":["funnel-builder"]}]

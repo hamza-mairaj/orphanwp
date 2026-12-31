@@ -1,0 +1,1 @@
+[{"name":"rxpp_blocked_methods_count","match":"exact","plugins":["remove-xmlrpc-pingback-ping"]},{"name":"rxpp_disable_xmlrpc","match":"exact","plugins":["remove-xmlrpc-pingback-ping"]}]

@@ -1,0 +1,1 @@
+{"slug":"yivic-easy-live-chat-express","title":"Yivic Easy Live Chat","version":"1.0.4","versions":["1.0.4"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T22:06:52+00:00","items":[{"type":"option","name":"elce","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"src/base/Admin.php:30"}]}

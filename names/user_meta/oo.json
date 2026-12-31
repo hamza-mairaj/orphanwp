@@ -1,0 +1,1 @@
+[{"name":"oopspam_notice_dismissed_","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_notice_dismissed_*","match":"specific","plugins":["oopspam-anti-spam"]}]

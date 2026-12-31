@@ -1,0 +1,1 @@
+[{"name":"sxmlsg_cpt","match":"exact","plugins":["simple-xml-sitemap-generator"]},{"name":"sxmlsg_kategorien","match":"exact","plugins":["simple-xml-sitemap-generator"]},{"name":"sxmlsg_sitemap_hash","match":"exact","plugins":["simple-xml-sitemap-generator"]},{"name":"sxra_settings","match":"exact","plugins":["stop-xml-rpc-attacks"]}]

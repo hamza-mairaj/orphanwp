@@ -1,0 +1,1 @@
+[{"name":"pspCode","match":"exact","plugins":["parsigate"]},{"name":"pspName","match":"exact","plugins":["parsigate"]}]

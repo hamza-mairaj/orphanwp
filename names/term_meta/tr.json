@@ -1,0 +1,1 @@
+[{"name":"tracking_url_template","match":"exact","plugins":["woocommerce"]},{"name":"transaction_id","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"travail_term_image_id","match":"exact","plugins":["tour-booking-manager"]}]

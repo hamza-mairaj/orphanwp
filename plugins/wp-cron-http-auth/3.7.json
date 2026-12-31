@@ -1,0 +1,1 @@
+{"slug":"wp-cron-http-auth","title":"WP Cron HTTP Auth","version":"3.7","versions":["3.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:17:35+00:00","items":[{"type":"option","name":"wpcron_httpauth_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:5"}]}

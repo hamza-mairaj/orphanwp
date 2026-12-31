@@ -1,0 +1,1 @@
+{"slug":"themify-icons","title":"Themify Icons","version":"2.0.4","versions":["2.0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:14:55+00:00","items":[{"type":"post_meta","name":"_themify_menu_item_icon","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/menu-icons.php:46"}]}

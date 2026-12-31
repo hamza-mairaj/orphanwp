@@ -1,0 +1,1 @@
+[{"name":"um_content_restriction","match":"exact","plugins":["ultimate-member"]},{"name":"um_form_version","match":"exact","plugins":["ultimate-member"]},{"name":"um_tab_slug","match":"exact","plugins":["ultimate-member"]}]

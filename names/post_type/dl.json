@@ -1,0 +1,1 @@
+[{"name":"dlm_download","match":"exact","plugins":["download-monitor"]},{"name":"dlm_download_version","match":"exact","plugins":["download-monitor"]},{"name":"dlm_product","match":"exact","plugins":["download-monitor"]},{"name":"dlp_document","match":"exact","plugins":["document-library-lite"]},{"name":"dlssus_sheet","match":"exact","plugins":["sign-up-sheets"]}]

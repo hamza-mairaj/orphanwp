@@ -1,0 +1,1 @@
+[{"name":"kaliforms_delete_entries","match":"exact","plugins":["kali-forms"]},{"name":"kaliforms_delete_transient_file","match":"exact","plugins":["kali-forms"]},{"name":"kanbanz_sync_cron","match":"exact","plugins":["kanbanz"]}]

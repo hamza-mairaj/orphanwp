@@ -1,0 +1,1 @@
+[{"name":"klarna_hide_banner","match":"exact","plugins":["klarna-checkout-for-woocommerce"]},{"name":"klarna_payments_settings_page_config","match":"exact","plugins":["klarna-payments-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"fb_scheduled_imports","match":"exact","plugins":["import-facebook-events"]},{"name":"fblb_shortcode_cpt","match":"exact","plugins":["facebook-likebox-widget-and-shortcode"]}]

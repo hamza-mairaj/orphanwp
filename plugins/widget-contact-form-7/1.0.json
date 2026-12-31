@@ -1,0 +1,1 @@
+{"slug":"widget-contact-form-7","title":"Widget Contact Form 7","version":"1.0","versions":["1.0"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T23:34:17+00:00","items":[{"type":"option","name":"widget_custom_cf7","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"cf7-widget.php:17"}]}

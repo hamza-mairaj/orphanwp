@@ -1,0 +1,1 @@
+[{"name":"cdekdelivery_automation","match":"exact","plugins":["cdekdelivery"]},{"name":"cdekdelivery_task_manager","match":"exact","plugins":["cdekdelivery"]},{"name":"cdekdelivery_task_manager-*","match":"specific","plugins":["cdekdelivery"]},{"name":"cdekdelivery_upgrade","match":"exact","plugins":["cdekdelivery"]}]

@@ -1,0 +1,1 @@
+[{"name":"youtube","match":"exact","plugins":["events-manager"]},{"name":"youzify_type_bg_left_color","match":"exact","plugins":["youzify"]},{"name":"youzify_type_bg_right_color","match":"exact","plugins":["youzify"]},{"name":"youzify_type_icon","match":"exact","plugins":["youzify"]}]

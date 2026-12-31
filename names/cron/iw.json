@@ -1,0 +1,1 @@
+[{"name":"IWP_backup","match":"exact","plugins":["iwp-client"]},{"name":"IWP_backup_database","match":"exact","plugins":["iwp-client"]},{"name":"IWP_backup_resume","match":"exact","plugins":["iwp-client"]},{"name":"iwp_client_backup_tasks","match":"exact","plugins":["iwp-client"]}]

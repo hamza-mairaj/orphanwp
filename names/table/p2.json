@@ -1,0 +1,1 @@
+[{"name":"p2p","match":"exact","plugins":["posts-to-posts"]},{"name":"p2p_relationshipmeta","match":"exact","plugins":["awebooking"]},{"name":"p2p_relationships","match":"exact","plugins":["awebooking"]},{"name":"p2pmeta","match":"exact","plugins":["posts-to-posts"]}]

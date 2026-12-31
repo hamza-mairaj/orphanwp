@@ -1,0 +1,1 @@
+{"slug":"jquery-masonry-image-gallery","title":"jQuery Masonry Image Gallery","version":"3.0.2","versions":["3.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:22:58+00:00","items":[{"type":"option","name":"jmig_option","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"init.php:41"}]}

@@ -1,0 +1,1 @@
+{"slug":"scroll-triggered-animations","title":"Animator – Scroll Triggered Animations","version":"3.1.1","versions":["3.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:24:08+00:00","items":[{"type":"option","name":"toast_sta_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"backend/init.php:53"}]}

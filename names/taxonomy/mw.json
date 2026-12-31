@@ -1,0 +1,1 @@
+[{"name":"mwb_booking_cost","match":"exact","plugins":["mwb-bookings-for-woocommerce"]},{"name":"mwb_booking_service","match":"exact","plugins":["mwb-bookings-for-woocommerce"]}]

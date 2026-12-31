@@ -1,0 +1,1 @@
+[{"name":"xcloner_scheduler","match":"exact","plugins":["xcloner-backup-and-restore"]}]

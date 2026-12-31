@@ -1,0 +1,1 @@
+[{"name":"exactmetrics_note","match":"exact","plugins":["google-analytics-dashboard-for-wp"]},{"name":"export_template","match":"exact","plugins":["woocommerce-exporter"]},{"name":"extra","match":"exact","plugins":["wp-hotelier"]}]

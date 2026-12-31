@@ -1,0 +1,1 @@
+[{"name":"pgc_sgb_archive","match":"exact","plugins":["simply-gallery-block"]},{"name":"pgc_simply_gallery","match":"exact","plugins":["simply-gallery-block"]},{"name":"pgc_simply_preset","match":"exact","plugins":["simply-gallery-block"]}]

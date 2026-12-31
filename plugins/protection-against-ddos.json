@@ -1,0 +1,1 @@
+{"slug":"protection-against-ddos","title":"Protection Against DDoS","version":"1.5.2","versions":["1.5.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:34:24+00:00","items":[{"type":"option","name":"paddos","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"off","location":"protection-against-ddos.php:102"}]}

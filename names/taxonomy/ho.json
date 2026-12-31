@@ -1,0 +1,1 @@
+[{"name":"hotel_amenity","match":"exact","plugins":["awebooking"]},{"name":"hotel_extra_service","match":"exact","plugins":["awebooking"]},{"name":"hotel_feature","match":"exact","plugins":["tourfic"]},{"name":"hotel_location","match":"exact","plugins":["tourfic"]},{"name":"hotel_type","match":"exact","plugins":["tourfic"]}]

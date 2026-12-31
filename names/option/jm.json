@@ -1,0 +1,1 @@
+[{"name":"jm_promoted_job_count","match":"exact","plugins":["wp-job-manager"]},{"name":"jmig_option","match":"exact","plugins":["jquery-masonry-image-gallery"]},{"name":"jms-framework","match":"exact","plugins":["scroll-back-to-top"]}]

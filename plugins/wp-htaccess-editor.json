@@ -1,0 +1,1 @@
+{"slug":"wp-htaccess-editor","title":"Htaccess File Editor – Safely Edit Htaccess File","version":"1.73","versions":["1.73"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:55:38+00:00","items":[{"type":"option","name":"wp-htaccess-editor","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"on","location":"wp-htaccess-editor.php:311"}]}

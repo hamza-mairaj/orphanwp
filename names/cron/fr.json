@@ -1,0 +1,1 @@
+[{"name":"frenet_labels_auto_create","match":"exact","plugins":["woo-shipping-gateway"]},{"name":"frm_altcha_purge_used","match":"exact","plugins":["formidable"]},{"name":"frm_daily_event","match":"exact","plugins":["formidable"]},{"name":"frm_payment_cron","match":"exact","plugins":["formidable"]}]

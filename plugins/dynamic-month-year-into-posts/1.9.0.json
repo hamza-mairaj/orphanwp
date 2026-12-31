@@ -1,0 +1,1 @@
+{"slug":"dynamic-month-year-into-posts","title":"Dynamic Month & Year into Posts","version":"1.9.0","versions":["1.9.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:19:50+00:00","items":[{"type":"cron","name":"dmyip_daily_refresh","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"src/Cache/DailyRefresh.php:74"}]}

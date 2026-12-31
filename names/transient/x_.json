@@ -1,0 +1,1 @@
+[{"name":"x-currency-currency-update","match":"exact","plugins":["x-currency"]},{"name":"x-currency_plugins_data","match":"exact","plugins":["x-currency"]}]

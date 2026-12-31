@@ -1,0 +1,1 @@
+[{"name":"bwf_as_run_queue","match":"exact","plugins":["wp-marketing-automations"]},{"name":"bwf_track_usage_scheduled_single","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]},{"name":"bwg_schedule_event_hook","match":"exact","plugins":["photo-gallery"]}]

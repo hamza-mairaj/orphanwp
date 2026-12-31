@@ -1,0 +1,1 @@
+{"slug":"matchheight","title":"matchHeight","version":"1.2.1","versions":["1.2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:53:15+00:00","items":[{"type":"option","name":"matchheight_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"matchheight.php:80"}]}

@@ -1,0 +1,1 @@
+[{"name":"sc_customer","match":"exact","plugins":["surecart"]},{"name":"sc_shop_accountant","match":"exact","plugins":["surecart"]},{"name":"sc_shop_manager","match":"exact","plugins":["surecart"]},{"name":"sc_shop_worker","match":"exact","plugins":["surecart"]}]

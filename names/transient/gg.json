@@ -1,0 +1,1 @@
+[{"name":"gg_c_opt_*_v*_g*","match":"vague","plugins":["new-grid-gallery"]},{"name":"gg_c_opt_*_v1_g*","match":"vague","plugins":["new-grid-gallery"]},{"name":"ggexurl_*","match":"vague","plugins":["garden-gnome-package"]},{"name":"ggpkg_unpack_notices_*","match":"specific","plugins":["garden-gnome-package"]}]

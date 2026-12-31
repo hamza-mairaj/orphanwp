@@ -1,0 +1,1 @@
+[{"name":"yith_wapo_addons_price","match":"exact","plugins":["yith-woocommerce-product-add-ons"]},{"name":"yith_wapo_price","match":"exact","plugins":["yith-woocommerce-product-add-ons"]},{"name":"yith_wcpb_is_bundled","match":"exact","plugins":["yith-woocommerce-product-bundles"]}]

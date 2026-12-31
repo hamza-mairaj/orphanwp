@@ -1,0 +1,1 @@
+[{"name":"deal_category","match":"exact","plugins":["content-egg"]},{"name":"deal_store","match":"exact","plugins":["content-egg"]},{"name":"department","match":"exact","plugins":["js-support-ticket"]},{"name":"depicter-category","match":"exact","plugins":["depicter"]},{"name":"destination","match":"exact","plugins":["wp-travel-engine"]}]

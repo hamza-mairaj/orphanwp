@@ -1,0 +1,1 @@
+[{"name":"firebox_execute_js","match":"exact","plugins":["firebox"]},{"name":"firebox_execute_php","match":"exact","plugins":["firebox"]}]

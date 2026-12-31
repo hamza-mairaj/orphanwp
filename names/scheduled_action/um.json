@@ -1,0 +1,1 @@
+[{"name":"um__package_start","match":"exact","plugins":["ultimate-member"]},{"name":"um_dispatch_email","match":"exact","plugins":["ultimate-member"]},{"name":"um_schedule_empty_account_status_check","match":"exact","plugins":["ultimate-member"]},{"name":"um_set_default_account_status","match":"exact","plugins":["ultimate-member"]}]

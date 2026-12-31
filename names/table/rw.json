@@ -1,0 +1,1 @@
+[{"name":"rwpp_product_order","match":"exact","plugins":["rearrange-woocommerce-products"]},{"name":"rwpp_sort_presets","match":"exact","plugins":["rearrange-woocommerce-products"]},{"name":"rwpp_sort_schedules","match":"exact","plugins":["rearrange-woocommerce-products"]}]

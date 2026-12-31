@@ -1,0 +1,1 @@
+[{"name":"hcaptcha_dismissed","match":"exact","plugins":["hcaptcha-for-forms-and-more"]},{"name":"hcaptcha_events_per_page","match":"exact","plugins":["hcaptcha-for-forms-and-more"]},{"name":"hcaptcha_forms_per_page","match":"exact","plugins":["hcaptcha-for-forms-and-more"]},{"name":"hcaptcha_user_settings","match":"exact","plugins":["hcaptcha-for-forms-and-more"]}]

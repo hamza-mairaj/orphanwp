@@ -1,0 +1,1 @@
+[{"name":"image_id","match":"exact","plugins":["masvideos"]},{"name":"imoje_processed_refund_uuids","match":"exact","plugins":["imoje"]},{"name":"imoje_transaction_uuid","match":"exact","plugins":["imoje"]}]

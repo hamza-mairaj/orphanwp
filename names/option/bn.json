@@ -1,0 +1,1 @@
+[{"name":"bnfw_allow_tracking","match":"exact","plugins":["bnfw"]},{"name":"bnfw_email_format","match":"exact","plugins":["bnfw"]},{"name":"bnfw_enable_shortcodes","match":"exact","plugins":["bnfw"]},{"name":"bnfw_suppress_spam","match":"exact","plugins":["bnfw"]}]

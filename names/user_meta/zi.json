@@ -1,0 +1,1 @@
+[{"name":"zinn_kit_prefs","match":"exact","plugins":["tranzly"]},{"name":"zip","match":"exact","plugins":["wc-multivendor-membership"]},{"name":"zip-admin-notice","match":"exact","plugins":["zipmoney-payments-woocommerce"]},{"name":"zip_ai_setup_gate_dismissed","match":"exact","plugins":["zip-ai"]}]

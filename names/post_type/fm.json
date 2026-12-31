@@ -1,0 +1,1 @@
+[{"name":"fma_blocks","match":"exact","plugins":["file-manager-advanced"]},{"name":"fmemailverification","match":"exact","plugins":["form-maker"]},{"name":"fmp_reservation","match":"exact","plugins":["tlp-food-menu"]},{"name":"fmsc","match":"exact","plugins":["tlp-food-menu"]}]

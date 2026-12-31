@@ -1,0 +1,1 @@
+{"slug":"simple-custom-css","title":"Simple Custom CSS Plugin","version":"4.0.7","versions":["4.0.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:11:55+00:00","items":[{"type":"option","name":"sccss_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/admin.php:71"}]}

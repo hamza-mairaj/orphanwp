@@ -1,0 +1,1 @@
+[{"name":"pe_push_options","match":"exact","plugins":["pushengage"]},{"name":"pending_seats","match":"exact","plugins":["wp-event-solution"]},{"name":"percent_content","match":"exact","plugins":["ads-for-wp"]},{"name":"permalink","match":"exact","plugins":["metasync"]},{"name":"personal_data","match":"exact","plugins":["masterstudy-lms-learning-management-system"]}]

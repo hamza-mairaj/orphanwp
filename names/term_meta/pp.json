@@ -1,0 +1,1 @@
+[{"name":"ppma-migrated","match":"exact","plugins":["publishpress-authors"]},{"name":"ppma_error_migrating","match":"exact","plugins":["publishpress-authors"]},{"name":"ppma_migrated","match":"exact","plugins":["publishpress-authors"]}]

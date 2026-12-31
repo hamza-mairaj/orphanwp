@@ -1,0 +1,1 @@
+[{"name":"jch_optimize_clear_expired","match":"exact","plugins":["jch-optimize"]},{"name":"jch_optimize_migrate_image_records","match":"exact","plugins":["jch-optimize"]}]

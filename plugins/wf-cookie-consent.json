@@ -1,0 +1,1 @@
+{"slug":"wf-cookie-consent","title":"WF Cookie Consent","version":"1.3","versions":["1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:44:42+00:00","items":[{"type":"option","name":"wf_cookieconsent_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wf-cookie-consent.php:235"}]}

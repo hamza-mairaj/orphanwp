@@ -1,0 +1,1 @@
+[{"name":"np_check_ttn","match":"exact","plugins":["morkva-ua-shipping"]},{"name":"np_nl_field_tag_*","match":"specific","plugins":["newspack-newsletters"]},{"name":"np_statuses","match":"exact","plugins":["morkva-ua-shipping"]}]

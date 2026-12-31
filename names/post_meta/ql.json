@@ -1,0 +1,1 @@
+[{"name":"qlwcdc_add_product_text","match":"exact","plugins":["woocommerce-direct-checkout"]},{"name":"qlwcdc_add_product_text_content","match":"exact","plugins":["woocommerce-direct-checkout"]}]

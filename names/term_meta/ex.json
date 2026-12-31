@@ -1,0 +1,1 @@
+[{"name":"exclude_author","match":"exact","plugins":["publishpress-authors"]},{"name":"exclude_search_form","match":"exact","plugins":["all-in-one-video-gallery"]},{"name":"export_settings","match":"exact","plugins":["directorist"]},{"name":"exposer_mapping","match":"exact","plugins":["tainacan"]},{"name":"externalUrl","match":"exact","plugins":["real-cookie-banner"]}]

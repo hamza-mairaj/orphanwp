@@ -1,0 +1,1 @@
+{"slug":"cleaner-gallery","title":"Cleaner Gallery","version":"1.1.0","versions":["1.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:35:15+00:00","items":[{"type":"option","name":"cleaner_gallery_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/admin.php:50"}]}

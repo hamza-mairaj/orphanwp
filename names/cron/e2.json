@@ -1,0 +1,1 @@
+[{"name":"e2pdf_bulk_export_cron","match":"exact","plugins":["e2pdf"]},{"name":"e2pdf_cache_pdfs_cron","match":"exact","plugins":["e2pdf"]},{"name":"e2pdf_cache_tmp_cron","match":"exact","plugins":["e2pdf"]}]

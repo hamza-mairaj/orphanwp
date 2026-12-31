@@ -1,0 +1,1 @@
+[{"name":"yesno_question","match":"exact","plugins":["yesno"]},{"name":"yesno_set","match":"exact","plugins":["yesno"]}]

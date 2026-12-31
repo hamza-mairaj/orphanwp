@@ -1,0 +1,1 @@
+{"slug":"bst-dsgvo-cookie","title":"BST DSGVO Cookie","version":"1.2.9","versions":["1.2.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:33:21+00:00","items":[{"type":"option","name":"bst_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/register-settings.php:6"}]}

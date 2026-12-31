@@ -1,0 +1,1 @@
+[{"name":"zeffy_review_dismissed","match":"exact","plugins":["zeffy-donate-button"]},{"name":"zendesk_user_options","match":"exact","plugins":["zendesk"]},{"name":"zerospam_ui","match":"exact","plugins":["zero-spam"]}]

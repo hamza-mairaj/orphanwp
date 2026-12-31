@@ -1,0 +1,1 @@
+{"slug":"wp-editor-widget","title":"WP Editor Widget","version":"0.6.0","versions":["0.6.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:22:31+00:00","items":[{"type":"option","name":"widget_wp_editor_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"classes/class-widget.php:35"}]}

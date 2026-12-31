@@ -1,0 +1,1 @@
+[{"name":"encyclopedia-tag","match":"exact","plugins":["encyclopedia-lexicon-glossary-wiki-dictionary"]},{"name":"endo_wrc_group","match":"exact","plugins":["random-content"]}]

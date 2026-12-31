@@ -1,0 +1,1 @@
+[{"name":"cp_editor_view_category_permalinks","match":"exact","plugins":["custom-permalink-editor"]},{"name":"cp_editor_view_post_permalinks","match":"exact","plugins":["custom-permalink-editor"]},{"name":"cp_view_category_permalinks","match":"exact","plugins":["custom-permalinks"]},{"name":"cp_view_post_permalinks","match":"exact","plugins":["custom-permalinks"]}]

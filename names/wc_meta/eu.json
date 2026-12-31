@@ -1,0 +1,1 @@
+[{"name":"eu_vat_number","match":"exact","plugins":["eu-vat-for-woocommerce"]},{"name":"eu_vat_number_details","match":"exact","plugins":["eu-vat-for-woocommerce"]},{"name":"eu_vat_number_request_identifier","match":"exact","plugins":["eu-vat-for-woocommerce"]}]

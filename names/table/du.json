@@ -1,0 +1,1 @@
+[{"name":"duplicator_activity_logs","match":"exact","plugins":["duplicator"]},{"name":"duplicator_backups","match":"exact","plugins":["duplicator"]},{"name":"duplicator_entities","match":"exact","plugins":["duplicator"]}]

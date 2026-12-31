@@ -1,0 +1,1 @@
+[{"name":"aktt_accounts","match":"exact","plugins":["twitter-tools"]},{"name":"aktt_hashtags","match":"exact","plugins":["twitter-tools"]},{"name":"aktt_mentions","match":"exact","plugins":["twitter-tools"]},{"name":"aktt_types","match":"exact","plugins":["twitter-tools"]}]

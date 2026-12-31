@@ -1,0 +1,1 @@
+{"slug":"view-admin-as","title":"View Admin As","version":"1.8.10","versions":["1.8.10"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:13:37+00:00","items":[{"type":"option","name":"vaa_view_admin_as","match":"exact","in_code":false,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:46"}]}

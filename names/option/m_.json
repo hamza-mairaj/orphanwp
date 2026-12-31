@@ -1,0 +1,1 @@
+[{"name":"m-chart","match":"exact","plugins":["m-chart"]},{"name":"m-chart-units_children","match":"exact","plugins":["m-chart"]},{"name":"m_chart_hide_migration_notice","match":"exact","plugins":["m-chart"]},{"name":"m_chart_version","match":"exact","plugins":["m-chart"]},{"name":"m_ua_active_plugins","match":"exact","plugins":["morkva-ua-shipping"]}]

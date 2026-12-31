@@ -1,0 +1,1 @@
+[{"name":"give_accountant","match":"exact","plugins":["give"]},{"name":"give_donor","match":"exact","plugins":["give"]},{"name":"give_manager","match":"exact","plugins":["give"]},{"name":"give_subscriber","match":"exact","plugins":["give"]},{"name":"give_worker","match":"exact","plugins":["give"]}]

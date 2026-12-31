@@ -1,0 +1,1 @@
+[{"name":"zmhub_oauth_pending_*","match":"specific","plugins":["zoho-marketinghub"]},{"name":"zmhub_oauth_state_*","match":"specific","plugins":["zoho-marketinghub"]},{"name":"zmid_*_*","match":"vague","plugins":["datafeedr-api"]},{"name":"zmid_*____MISSING___","match":"vague","plugins":["datafeedr-api"]}]

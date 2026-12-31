@@ -1,0 +1,1 @@
+[{"name":"yaydp_release_cart_discount_use_hold","match":"exact","plugins":["yaypricing"]},{"name":"yaydp_release_checkout_fee_use_hold","match":"exact","plugins":["yaypricing"]},{"name":"yaydp_release_product_pricing_use_hold","match":"exact","plugins":["yaypricing"]},{"name":"yaydp_report_backfill_batch","match":"exact","plugins":["yaypricing"]}]

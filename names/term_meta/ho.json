@@ -1,0 +1,1 @@
+[{"name":"homegrid_spaces","match":"exact","plugins":["suredash"]},{"name":"hotel_location","match":"exact","plugins":["tourfic"]}]

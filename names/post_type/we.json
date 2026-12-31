@@ -1,0 +1,1 @@
+[{"name":"web-story","match":"exact","plugins":["web-stories"]},{"name":"web-story-font","match":"exact","plugins":["web-stories"]},{"name":"web-story-page","match":"exact","plugins":["web-stories"]},{"name":"wedocs_faq","match":"exact","plugins":["wedocs"]},{"name":"weed_email_logs","match":"exact","plugins":["welcome-email-editor"]}]

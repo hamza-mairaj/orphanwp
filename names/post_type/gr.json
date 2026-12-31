@@ -1,0 +1,1 @@
+[{"name":"graphql_document","match":"exact","plugins":["wpgraphql-smart-cache"]},{"name":"grbb","match":"exact","plugins":["business-review"]},{"name":"grid_gallery","match":"exact","plugins":["new-grid-gallery"]},{"name":"groovy_menu_preset","match":"exact","plugins":["groovy-menu-free"]},{"name":"grw_feed","match":"exact","plugins":["widget-google-reviews"]}]

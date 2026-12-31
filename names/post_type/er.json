@@ -1,0 +1,1 @@
+[{"name":"erm_menu","match":"exact","plugins":["quick-restaurant-menu"]},{"name":"erm_menu_item","match":"exact","plugins":["quick-restaurant-menu"]},{"name":"erp_hr_announcement","match":"exact","plugins":["erp"]}]

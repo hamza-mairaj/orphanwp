@@ -1,0 +1,1 @@
+[{"name":"ID","match":"exact","plugins":["wordpress"]},{"name":"id","match":"exact","plugins":["academy","depicter","erp"]},{"name":"ids_per_page","match":"exact","plugins":["elementinvader-addons-for-elementor"]},{"name":"idx_user_first_login","match":"exact","plugins":["idx-broker-platinum"]}]

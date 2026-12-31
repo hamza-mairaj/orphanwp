@@ -1,0 +1,1 @@
+[{"name":"rxpp_newsletter_subscribed","match":"exact","plugins":["remove-xmlrpc-pingback-ping"]},{"name":"rxpp_notice_dismissed_until","match":"exact","plugins":["remove-xmlrpc-pingback-ping"]}]

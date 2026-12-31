@@ -1,0 +1,1 @@
+[{"name":"dk_forms_duplicate","match":"exact","plugins":["duplicate-killer"]},{"name":"dk_speakout_petitions","match":"exact","plugins":["speakout"]},{"name":"dk_speakout_signatures","match":"exact","plugins":["speakout"]}]

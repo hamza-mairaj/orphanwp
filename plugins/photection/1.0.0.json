@@ -1,0 +1,1 @@
+{"slug":"photection","title":"Photection – Easy image protection for WordPress","version":"1.0.0","versions":["1.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:33:36+00:00","items":[{"type":"option","name":"photection","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/Photection_Admin_Options.php:71"}]}

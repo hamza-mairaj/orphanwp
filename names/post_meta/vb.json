@@ -1,0 +1,1 @@
+[{"name":"vbp-init-pattern-add-method","match":"exact","plugins":["vk-block-patterns"]},{"name":"vbp-init-post-type","match":"exact","plugins":["vk-block-patterns"]}]

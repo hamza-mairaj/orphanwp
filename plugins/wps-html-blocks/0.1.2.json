@@ -1,0 +1,1 @@
+{"slug":"wps-html-blocks","title":"WPS HTML Blocks","version":"0.1.2","versions":["0.1.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:08:57+00:00","items":[{"type":"post_type","name":"wpsbx_block","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"functions.php:45"}]}

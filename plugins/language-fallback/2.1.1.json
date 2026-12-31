@@ -1,0 +1,1 @@
+{"slug":"language-fallback","title":"Language Fallback","version":"2.1.1","versions":["2.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:14:24+00:00","items":[{"type":"option","name":"fallback_locale","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"language-fallback.php:257"}]}

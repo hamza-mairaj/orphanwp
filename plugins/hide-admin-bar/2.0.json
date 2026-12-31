@@ -1,0 +1,1 @@
+{"slug":"hide-admin-bar","title":"Hide Admin Bar","version":"2.0","versions":["2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:24:33+00:00","items":[{"type":"option","name":"hab_admin_bar_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/class-save-settings.php:41"}]}

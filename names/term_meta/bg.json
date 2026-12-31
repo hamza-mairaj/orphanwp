@@ -1,0 +1,1 @@
+[{"name":"bg_regions_address","match":"exact","plugins":["belingogeo"]},{"name":"bg_regions_phone","match":"exact","plugins":["belingogeo"]}]

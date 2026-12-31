@@ -1,0 +1,1 @@
+[{"name":"pda_free_subscribe","match":"exact","plugins":["prevent-direct-access"]},{"name":"pda_subscribed","match":"exact","plugins":["prevent-direct-access"]},{"name":"pdf_thumbnail_pro_dismissed","match":"exact","plugins":["pdf-thumbnail-generator"]},{"name":"pdfp_templates_skip_on_new","match":"exact","plugins":["pdf-poster"]}]

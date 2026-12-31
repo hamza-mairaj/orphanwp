@@ -1,0 +1,1 @@
+[{"name":"ts_gtin","match":"exact","plugins":["woocommerce-germanized"]},{"name":"ts_mpn","match":"exact","plugins":["woocommerce-germanized"]},{"name":"ts_shipment_status","match":"exact","plugins":["trackship-for-woocommerce"]}]

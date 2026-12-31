@@ -1,0 +1,1 @@
+[{"name":"x-currency-order","match":"exact","plugins":["x-currency"]},{"name":"x_currency_coupon_amounts","match":"exact","plugins":["x-currency"]},{"name":"x_currency_simple","match":"exact","plugins":["x-currency"]},{"name":"x_currency_variation","match":"exact","plugins":["x-currency"]}]

@@ -1,0 +1,1 @@
+[{"name":"number_room_booked","match":"exact","plugins":["tourfic"]},{"name":"nutri_score","match":"exact","plugins":["woocommerce-germanized"]},{"name":"nutrient_ids","match":"exact","plugins":["woocommerce-germanized"]},{"name":"nutrient_reference_value","match":"exact","plugins":["woocommerce-germanized"]}]

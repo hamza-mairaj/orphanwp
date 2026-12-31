@@ -1,0 +1,1 @@
+[{"name":"Items","match":"exact","plugins":["order-import-export-for-woocommerce","themehigh-multiple-addresses","wpfunnels"]},{"name":"itrk_wc_order_locale","match":"exact","plugins":["legal-texts-connector-it-recht-kanzlei"]}]

@@ -1,0 +1,1 @@
+{"slug":"check-conflicts","title":"Check Conflicts","version":"1.1.6","versions":["1.1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:10:59+00:00","items":[{"type":"option","name":"check_conflicts_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"mu-plugins/mu-check-conflicts.php:244"}]}

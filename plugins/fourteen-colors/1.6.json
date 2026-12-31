@@ -1,0 +1,1 @@
+{"slug":"fourteen-colors","title":"Fourteen Colors","version":"1.6","versions":["1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:26:29+00:00","items":[{"type":"option","name":"fourteen_colors_version","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"fourteen-colors.php:70"}]}

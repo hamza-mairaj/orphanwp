@@ -1,0 +1,1 @@
+[{"name":"tguy_more_evermore","match":"exact","plugins":["evermore"]},{"name":"tguy_search_meter","match":"exact","plugins":["search-meter"]},{"name":"tgwcfb_version","match":"exact","plugins":["registration-form-for-woocommerce"]}]

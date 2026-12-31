@@ -1,0 +1,1 @@
+{"slug":"easy-logo-link-change","title":"Easy Logo Link Change","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:52:43+00:00","items":[{"type":"option","name":"easylogolinkchange_url","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"easylogolinkchange.php:30"}]}

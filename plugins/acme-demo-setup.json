@@ -1,0 +1,1 @@
+{"slug":"acme-demo-setup","title":"Acme Demo Setup","version":"2.1.4","versions":["2.1.4"],"requires":["advanced-import"],"live_tested":true,"scanned_at":"2026-12-30T17:54:08+00:00","items":[{"type":"option","name":"__acme_demo_setup_do_redirect","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/hooks.php:84"}]}

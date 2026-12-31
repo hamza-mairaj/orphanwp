@@ -1,0 +1,1 @@
+{"slug":"which-template-file","title":"which template file","version":"5.2.0","versions":["5.2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:04:34+00:00","items":[{"type":"option","name":"wtf_tpl_name_visibility","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin/add_menu_page.php:53"}]}

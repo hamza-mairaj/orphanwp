@@ -1,0 +1,1 @@
+{"slug":"plugins-garbage-collector","title":"Plugins Garbage Collector (Database Cleanup)","version":"0.15","versions":["0.15"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:40:40+00:00","items":[{"type":"option","name":"pgc_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/classes/settings.php:33"}]}

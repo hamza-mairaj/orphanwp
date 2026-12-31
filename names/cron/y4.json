@@ -1,0 +1,1 @@
+[{"name":"y4ym_cron_sborki","match":"exact","plugins":["yml-for-yandex-market"]},{"name":"y4ym_cron_start_feed_creation","match":"exact","plugins":["yml-for-yandex-market"]}]

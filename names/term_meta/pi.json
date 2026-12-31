@@ -1,0 +1,1 @@
+[{"name":"pickup_location_details","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"pix_term_icon","match":"exact","plugins":["category-icon"]},{"name":"pix_term_image","match":"exact","plugins":["category-icon"]}]

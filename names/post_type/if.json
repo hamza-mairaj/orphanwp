@@ -1,0 +1,1 @@
+[{"name":"ife_import_history","match":"exact","plugins":["import-facebook-events"]},{"name":"ifepro_live_feed","match":"exact","plugins":["import-facebook-events"]},{"name":"iframe","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"ifso_triggers","match":"exact","plugins":["if-so"]}]

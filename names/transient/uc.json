@@ -1,0 +1,1 @@
+[{"name":"uc_changelog_import_error","match":"exact","plugins":["unlimited-elements-for-elementor"]},{"name":"uc_changelog_import_success","match":"exact","plugins":["unlimited-elements-for-elementor"]},{"name":"uc_license_check","match":"exact","plugins":["username-changer"]}]

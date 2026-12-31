@@ -1,0 +1,1 @@
+[{"name":"jeg_custom_menu","match":"exact","plugins":["jeg-elementor-kit"]},{"name":"jetpack_seo_html_title","match":"exact","plugins":["jetpack"]},{"name":"jetpack_seo_llms_txt_always_include","match":"exact","plugins":["jetpack"]},{"name":"jetpack_seo_noindex","match":"exact","plugins":["jetpack"]},{"name":"jetpack_seo_schema_type","match":"exact","plugins":["jetpack"]}]

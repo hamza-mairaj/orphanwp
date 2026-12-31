@@ -1,0 +1,1 @@
+[{"name":"wte-coupon","match":"exact","plugins":["wp-travel-engine"]},{"name":"wte-payments","match":"exact","plugins":["wp-travel-engine"]}]

@@ -1,0 +1,1 @@
+[{"name":"wapf_item_price_options","match":"exact","plugins":["yaycurrency"]},{"name":"wapf_item_price_options_default","match":"exact","plugins":["yaycurrency"]},{"name":"warranty_attachment_id","match":"exact","plugins":["woocommerce-germanized"]}]

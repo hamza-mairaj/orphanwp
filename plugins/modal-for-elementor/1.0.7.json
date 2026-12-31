@@ -1,0 +1,1 @@
+{"slug":"modal-for-elementor","title":"PopBox For Elementor","version":"1.0.7","versions":["1.0.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:23:00+00:00","items":[{"type":"post_type","name":"elementor-popup","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"modal-for-elementor.php:133"}]}

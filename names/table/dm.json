@@ -1,0 +1,1 @@
+[{"name":"dms_mapping_metas","match":"exact","plugins":["domain-mapping-system"]},{"name":"dms_mapping_values","match":"exact","plugins":["domain-mapping-system"]},{"name":"dms_mappings","match":"exact","plugins":["domain-mapping-system"]}]

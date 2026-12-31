@@ -1,0 +1,1 @@
+{"slug":"acf-quickedit-fields","title":"ACF Quick Edit Fields","version":"3.3.8","versions":["3.3.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:08:08+00:00","items":[{"type":"option","name":"acf_duplicate_repeater_version","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"off","location":"include/ACFQuickEdit/Core/Plugin.php:130"}]}

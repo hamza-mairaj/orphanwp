@@ -1,0 +1,1 @@
+[{"name":"omapi","match":"exact","plugins":["optinmonster"]},{"name":"omise_charge_items","match":"exact","plugins":["omise"]}]

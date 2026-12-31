@@ -1,0 +1,1 @@
+[{"name":"googlesitekit_email","match":"exact","plugins":["google-site-kit"]},{"name":"gotmls_quarantine","match":"exact","plugins":["gotmls"]},{"name":"gotmls_results","match":"exact","plugins":["gotmls"]}]

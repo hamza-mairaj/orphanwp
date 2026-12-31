@@ -1,0 +1,1 @@
+[{"name":"np_newsletters_lists_on_membership_deactivation","match":"exact","plugins":["newspack-newsletters"]},{"name":"np_status_preference","match":"exact","plugins":["wp-nested-pages"]},{"name":"np_visible_posts","match":"exact","plugins":["wp-nested-pages"]},{"name":"npwc_dashboard_theme","match":"exact","plugins":["nowpayments-for-woocommerce"]}]

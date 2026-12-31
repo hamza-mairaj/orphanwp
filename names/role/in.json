@@ -1,0 +1,1 @@
+[{"name":"instructor","match":"exact","plugins":["lifterlms"]},{"name":"instructors_assistant","match":"exact","plugins":["lifterlms"]}]

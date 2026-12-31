@@ -1,0 +1,1 @@
+[{"name":"gpay_html","match":"exact","plugins":["cartasi-x-pay"]},{"name":"gpls-wpsctr-form-subscriptions","match":"exact","plugins":["simple-countdown"]},{"name":"gpls-wpsctr-simple-countdown-timer-countdown-timer-cpt-settings-settings-key","match":"exact","plugins":["simple-countdown"]}]

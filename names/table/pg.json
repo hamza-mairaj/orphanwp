@@ -1,0 +1,1 @@
+[{"name":"pg_log","match":"exact","plugins":["parsigate"]},{"name":"pgly_pix","match":"exact","plugins":["pix-por-piggly"]},{"name":"pgmb_group_cache","match":"exact","plugins":["post-to-google-my-business"]},{"name":"pgmb_location_cache","match":"exact","plugins":["post-to-google-my-business"]}]

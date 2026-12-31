@@ -1,0 +1,1 @@
+[{"name":"switcher","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"swpm_payment_button","match":"exact","plugins":["simple-membership"]},{"name":"swpm_transactions","match":"exact","plugins":["simple-membership"]}]

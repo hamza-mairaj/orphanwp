@@ -1,0 +1,1 @@
+{"slug":"aio-files-excluder","title":"Folder Excluder for AIO WP Migration","version":"3.0","versions":["3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:40:57+00:00","items":[{"type":"option","name":"folderpathx","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"aio-files-exlcluder.php:27"}]}

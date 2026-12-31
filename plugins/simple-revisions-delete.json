@@ -1,0 +1,1 @@
+{"slug":"simple-revisions-delete","title":"Simple Revisions Delete","version":"2.0.2","versions":["2.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:52:33+00:00","items":[{"type":"option","name":"wpsrd_norev_dismissed","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/class-wpsrd-notices.php:153"}]}

@@ -1,0 +1,1 @@
+{"slug":"admin-taxonomy-filter","title":"Admin Taxonomy Filter","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:28:03+00:00","items":[{"type":"option","name":"admin_taxonomy_filter","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/settings.php:66"}]}

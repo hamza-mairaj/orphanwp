@@ -1,0 +1,1 @@
+[{"name":"wlfmc_list_layout","match":"exact","plugins":["smart-wishlist-for-more-convert"]},{"name":"wlfmc_shopengine_dismissed","match":"exact","plugins":["smart-wishlist-for-more-convert"]},{"name":"wll_user_ip_address","match":"exact","plugins":["when-last-login"]}]

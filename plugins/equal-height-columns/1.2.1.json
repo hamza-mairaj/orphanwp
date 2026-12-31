@@ -1,0 +1,1 @@
+{"slug":"equal-height-columns","title":"Equal Height Columns","version":"1.2.1","versions":["1.2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:44:15+00:00","items":[{"type":"option","name":"equal-height-columns","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/class-equal-height-columns-admin.php:234"}]}

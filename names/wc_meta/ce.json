@@ -1,0 +1,1 @@
+[{"name":"ced_order_note","match":"exact","plugins":["one-click-order-reorder"]},{"name":"ced_reorder_filter","match":"exact","plugins":["one-click-order-reorder"]}]

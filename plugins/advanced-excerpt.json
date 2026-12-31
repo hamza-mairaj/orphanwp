@@ -1,0 +1,1 @@
+{"slug":"advanced-excerpt","title":"Advanced Excerpt","version":"4.5","versions":["4.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:28:33+00:00","items":[{"type":"option","name":"advanced_excerpt","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"class/advanced-excerpt.php:212"}]}

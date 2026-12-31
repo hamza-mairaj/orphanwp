@@ -1,0 +1,1 @@
+{"slug":"default-post-author","title":"Default Post Author","version":"2.3.0","versions":["2.3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:41:17+00:00","items":[{"type":"option","name":"dpap_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"default-post-author.php:195"}]}

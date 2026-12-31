@@ -1,0 +1,1 @@
+{"slug":"small-phone-button-basic","title":"Click to Call Button","version":"1.1.3","versions":["1.1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:25:36+00:00","items":[{"type":"option","name":"dg2_phone_call_button_option_name","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"src/Settings/SettingsPage.php:39"}]}

@@ -1,0 +1,1 @@
+[{"name":"mdd_hash","match":"exact","plugins":["media-deduper"]},{"name":"mdd_size","match":"exact","plugins":["media-deduper"]}]

@@ -1,0 +1,1 @@
+[{"name":"vi_wpvs_terms_params","match":"exact","plugins":["product-variations-swatches-for-woocommerce"]},{"name":"visibility","match":"exact","plugins":["basepress","orderable"]},{"name":"visibility_scope","match":"exact","plugins":["suredash"]},{"name":"visualHeroButtonText","match":"exact","plugins":["real-cookie-banner"]}]

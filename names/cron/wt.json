@@ -1,0 +1,1 @@
+[{"name":"wt_mgdp_do_cron_export","match":"exact","plugins":["wp-migration-duplicator"]},{"name":"wt_productfeed_do_cron_export","match":"exact","plugins":["webtoffee-product-feed"]}]

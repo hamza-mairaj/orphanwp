@@ -1,0 +1,1 @@
+[{"name":"hollerbox","match":"exact","plugins":["holler-box"]},{"name":"hotel_location","match":"exact","plugins":["awebooking"]},{"name":"hotel_service","match":"exact","plugins":["awebooking"]}]

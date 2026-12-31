@@ -1,0 +1,1 @@
+[{"name":"rox_appointment_booking_agent_capability","match":"exact","plugins":["rox-appointment-booking"]},{"name":"rox_appointment_booking_customer_capability","match":"exact","plugins":["rox-appointment-booking"]}]

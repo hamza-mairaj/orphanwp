@@ -1,0 +1,1 @@
+{"slug":"random-post-for-widget","title":"Random Post for Widget","version":"5.0","versions":["5.0"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T23:17:47+00:00","items":[{"type":"option","name":"widget_randompostforwidget","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"random_post_widget.php:24"}]}

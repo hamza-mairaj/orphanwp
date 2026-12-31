@@ -1,0 +1,1 @@
+[{"name":"wlfmc_hidden_products","match":"exact","plugins":["smart-wishlist-for-more-convert"]},{"name":"wlfmc_mysql_timezone","match":"exact","plugins":["smart-wishlist-for-more-convert"]},{"name":"wlr_remote_addons_list","match":"exact","plugins":["wployalty"]},{"name":"wlr_remote_recommendation_list","match":"exact","plugins":["wployalty"]}]

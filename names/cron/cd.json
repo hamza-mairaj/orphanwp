@@ -1,0 +1,1 @@
+[{"name":"cdekdelivery_automation","match":"exact","plugins":["cdekdelivery"]},{"name":"cdp_cron_delete","match":"exact","plugins":["copy-delete-posts"]}]

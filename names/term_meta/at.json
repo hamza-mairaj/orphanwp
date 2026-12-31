@@ -1,0 +1,1 @@
+[{"name":"attr_default","match":"exact","plugins":["product-specifications"]},{"name":"attr_type","match":"exact","plugins":["product-specifications"]},{"name":"attr_values","match":"exact","plugins":["product-specifications"]}]

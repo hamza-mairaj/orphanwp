@@ -1,0 +1,1 @@
+{"slug":"wpcc-seo-meta-keywords","title":"Codevyne SEO Meta Keywords","version":"1.4","versions":["1.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:22:51+00:00","items":[{"type":"post_meta","name":"wpcc_seo_meta_keywords","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wpcc-seo-meta-keywords.php:118"}]}

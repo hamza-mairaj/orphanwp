@@ -1,0 +1,1 @@
+[{"name":"GoPay_Transaction_id","match":"exact","plugins":["gopay-gateway"]},{"name":"google_product_category","match":"exact","plugins":["masterstudy-lms-learning-management-system"]},{"name":"googlepay_npg_response","match":"exact","plugins":["cartasi-x-pay"]}]

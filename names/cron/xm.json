@@ -1,0 +1,1 @@
+[{"name":"xml_sitemaps_ping","match":"exact","plugins":["xml-sitemaps"]},{"name":"xmlsf_gsc_keep_alive","match":"exact","plugins":["xml-sitemap-feed"]}]

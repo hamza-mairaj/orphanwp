@@ -1,0 +1,1 @@
+{"slug":"canonical-link","title":"Canonical Link","version":"1.7","versions":["1.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:22:43+00:00","items":[{"type":"post_meta","name":"canonicalink_custom","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"canonical-link.php:43"}]}

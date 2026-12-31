@@ -1,0 +1,1 @@
+[{"name":"tcg_cleanup_transients","match":"exact","plugins":["the-courier-guy"]},{"name":"tcmp_daily_scheduled_events","match":"exact","plugins":["tracking-code-manager"]},{"name":"tcmp_weekly_scheduled_events","match":"exact","plugins":["tracking-code-manager"]}]

@@ -1,0 +1,1 @@
+[{"name":"zbs-migration-general-errors","match":"exact","plugins":["zero-bs-crm"]},{"name":"zbs-nag-extension-update-now","match":"exact","plugins":["zero-bs-crm"]},{"name":"zbs-nag-license-key-now","match":"exact","plugins":["zero-bs-crm"]}]

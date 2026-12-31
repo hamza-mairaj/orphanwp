@@ -1,0 +1,1 @@
+[{"name":"portal_comment_likes","match":"exact","plugins":["suredash"]},{"name":"post_title","match":"exact","plugins":["wp-ultimate-csv-importer"]}]

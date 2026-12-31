@@ -1,0 +1,1 @@
+[{"name":"name_directory","match":"exact","plugins":["name-directory"]},{"name":"name_directory_name","match":"exact","plugins":["name-directory"]}]

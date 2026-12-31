@@ -1,0 +1,1 @@
+[{"name":"bh_site_migrator_cleaned","match":"exact","plugins":["bluehost-site-migrator"]},{"name":"bhm_hide_inline_promos","match":"exact","plugins":["hide-admin-menu"]}]

@@ -1,0 +1,1 @@
+[{"name":"cybocfi_hide_featured_image","match":"exact","plugins":["conditionally-display-featured-image-on-singular-pages"]},{"name":"cyclic_av","match":"exact","plugins":["ba-book-everything"]},{"name":"cyclic_start_every","match":"exact","plugins":["ba-book-everything"]}]

@@ -1,0 +1,1 @@
+[{"name":"backwpup_admin","match":"exact","plugins":["backwpup"]},{"name":"backwpup_check","match":"exact","plugins":["backwpup"]},{"name":"backwpup_helper","match":"exact","plugins":["backwpup"]}]

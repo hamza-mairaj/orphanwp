@@ -1,0 +1,1 @@
+{"slug":"shk-hide-title","title":"SHK Hide Title","version":"1.0.5","versions":["1.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:21:00+00:00","items":[{"type":"post_meta","name":"st_hide_title_check_option","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"hide_title.php:49"}]}

@@ -1,0 +1,1 @@
+[{"name":"nif","match":"exact","plugins":["eupago-gateway-for-woocommerce"]},{"name":"ninja_van_tracking_number","match":"exact","plugins":["ninja-van-my"]}]

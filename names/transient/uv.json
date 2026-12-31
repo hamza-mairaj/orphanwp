@@ -1,0 +1,1 @@
+[{"name":"uv_otp_count_","match":"exact","plugins":["user-verification"]},{"name":"uv_otp_count_*","match":"specific","plugins":["user-verification"]}]

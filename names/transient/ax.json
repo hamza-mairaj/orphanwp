@@ -1,0 +1,1 @@
+[{"name":"axeptio/recommanded_plugin_settings","match":"exact","plugins":["axeptio-sdk-integration"]},{"name":"axeptio/settings_reference","match":"exact","plugins":["axeptio-sdk-integration"]},{"name":"axeptio_sdk_content","match":"exact","plugins":["axeptio-sdk-integration"]}]

@@ -1,0 +1,1 @@
+[{"name":"SingleUseToken","match":"exact","plugins":["wpfunnels"]},{"name":"site_reviews","match":"exact","plugins":["site-reviews"]},{"name":"site_reviews_form","match":"exact","plugins":["site-reviews"]},{"name":"site_reviews_summary","match":"exact","plugins":["site-reviews"]}]

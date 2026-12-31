@@ -1,0 +1,1 @@
+[{"name":"fkwcs_status_before_dispute","match":"exact","plugins":["funnelkit-stripe-woo-payment-gateway"]},{"name":"fkwcs_status_before_review","match":"exact","plugins":["funnelkit-stripe-woo-payment-gateway"]}]

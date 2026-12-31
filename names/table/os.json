@@ -1,0 +1,1 @@
+[{"name":"oses_attachments","match":"exact","plugins":["wp-ses"]},{"name":"oses_clicks","match":"exact","plugins":["wp-ses"]},{"name":"oses_email_attachments","match":"exact","plugins":["wp-ses"]},{"name":"oses_emails","match":"exact","plugins":["wp-ses"]},{"name":"oses_failures","match":"exact","plugins":["wp-ses"]},{"name":"oses_jobs","match":"exact","plugins":["wp-ses"]}]

@@ -1,0 +1,1 @@
+[{"name":"kb_design_tokens","match":"exact","plugins":["kadence-blocks"]},{"name":"kb_design_tokens_history","match":"exact","plugins":["kadence-blocks"]},{"name":"kb_optimizer","match":"exact","plugins":["kadence-blocks"]},{"name":"kb_optimizer_viewport_hashes","match":"exact","plugins":["kadence-blocks"]}]

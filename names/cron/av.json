@@ -1,0 +1,1 @@
+[{"name":"avatar_privacy_daily","match":"exact","plugins":["avatar-privacy"]},{"name":"avcf_send_content_changes","match":"exact","plugins":["atarim-visual-collaboration"]},{"name":"avcf_site_key_upgrade","match":"exact","plugins":["atarim-visual-collaboration"]},{"name":"avf-layout_refresh","match":"exact","plugins":["acf-views"]}]

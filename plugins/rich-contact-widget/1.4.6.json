@@ -1,0 +1,1 @@
+{"slug":"rich-contact-widget","title":"Rich Contact Widget","version":"1.4.6","versions":["1.4.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:42:44+00:00","items":[{"type":"option","name":"widget_rc_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"rich-contact-widget.php:182"}]}

@@ -1,0 +1,1 @@
+[{"name":"oopspam_cleanup_ham_entries_cron","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_cleanup_ratelimit_entries_cron","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_cleanup_spam_entries_cron","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_spam_report_cron","match":"exact","plugins":["oopspam-anti-spam"]}]

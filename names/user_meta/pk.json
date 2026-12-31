@@ -1,0 +1,1 @@
+[{"name":"pkg_autologin_code","match":"exact","plugins":["autologin-links"]},{"name":"pkg_autologin_staged_code","match":"exact","plugins":["autologin-links"]},{"name":"pkg_autologin_staged_code_nonce","match":"exact","plugins":["autologin-links"]}]

@@ -1,0 +1,1 @@
+[{"name":"bdt_fetch_remote_plugins_cron","match":"exact","plugins":["bdthemes-element-pack-lite","bdthemes-prime-slider-lite","ultimate-post-kit"]},{"name":"bdtc_cron","match":"exact","plugins":["bulk-datetime-change"]},{"name":"bdtpg_fetch_remote_plugins_cron","match":"exact","plugins":["pixel-gallery"]}]

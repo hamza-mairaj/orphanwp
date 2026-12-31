@@ -1,0 +1,1 @@
+[{"name":"cincopa_cp_mt_api_token","match":"exact","plugins":["video-playlist-and-gallery-plugin"]},{"name":"city","match":"exact","plugins":["edwiser-bridge","erp","kivicare-clinic-management-system","sunshine-photo-cart","wc-multivendor-membership"]}]

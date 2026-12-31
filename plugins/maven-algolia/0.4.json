@@ -1,0 +1,1 @@
+{"slug":"maven-algolia","title":"Maven Algolia","version":"0.4","versions":["0.4"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T18:56:06+00:00","items":[{"type":"option","name":"maven-algolia","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"core/registry.php:195"}]}

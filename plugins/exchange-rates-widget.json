@@ -1,0 +1,1 @@
+{"slug":"exchange-rates-widget","title":"Exchange Rates Widget","version":"1.4.5","versions":["1.4.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:19:12+00:00","items":[{"type":"option","name":"widget_erw_exchange_rates_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"widget_init.php:102"}]}

@@ -1,0 +1,1 @@
+[{"name":"new_fbv_id","match":"exact","plugins":["filebird"]},{"name":"new_listing_status","match":"exact","plugins":["directorist"]},{"name":"new_value","match":"exact","plugins":["tainacan"]}]

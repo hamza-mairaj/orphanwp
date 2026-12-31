@@ -1,0 +1,1 @@
+{"slug":"limit-revisions","title":"Limit Revisions","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:29:27+00:00","items":[{"type":"option","name":"cmr_lwr_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"limit-wordpress-revisions.php:28"}]}

@@ -1,0 +1,1 @@
+[{"name":"web_story_category","match":"exact","plugins":["web-stories"]},{"name":"web_story_media_source","match":"exact","plugins":["web-stories"]},{"name":"web_story_tag","match":"exact","plugins":["web-stories"]},{"name":"wedocs_faq_group","match":"exact","plugins":["wedocs"]}]

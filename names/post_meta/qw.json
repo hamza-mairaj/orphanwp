@@ -1,0 +1,1 @@
+[{"name":"qwc_display_prices","match":"exact","plugins":["quotes-for-woocommerce"]},{"name":"qwc_enable_quotes","match":"exact","plugins":["quotes-for-woocommerce"]}]

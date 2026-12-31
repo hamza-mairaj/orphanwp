@@ -1,0 +1,1 @@
+{"slug":"wp-login-form","title":"WP Login Form","version":"1.0.14","versions":["1.0.14"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:39:43+00:00","items":[{"type":"option","name":"wp_login_form_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"main.php:363"}]}

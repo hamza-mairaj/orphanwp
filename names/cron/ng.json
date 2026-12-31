@@ -1,0 +1,1 @@
+[{"name":"ngg_add_pictures_unique_key","match":"exact","plugins":["nextgen-gallery"]},{"name":"ngg_delete_expired_transients","match":"exact","plugins":["nextgen-gallery"]},{"name":"ngg_relocate_image_backups","match":"exact","plugins":["nextgen-gallery"]}]

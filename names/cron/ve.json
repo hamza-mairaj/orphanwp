@@ -1,0 +1,1 @@
+[{"name":"vendi_cron_plugin_health_check_batching","match":"exact","plugins":["vendi-abandoned-plugin-check"]},{"name":"vendi_cron_plugin_health_check_daily","match":"exact","plugins":["vendi-abandoned-plugin-check"]},{"name":"vendi_cron_plugin_health_check_watcher","match":"exact","plugins":["vendi-abandoned-plugin-check"]}]

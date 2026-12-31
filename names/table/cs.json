@@ -1,0 +1,1 @@
+[{"name":"csg_sitemap","match":"exact","plugins":["companion-sitemap-generator"]},{"name":"csmm_subscribers","match":"exact","plugins":["coming-soon-maintenance-mode"]},{"name":"css_js_manager","match":"exact","plugins":["css-js-manager"]}]

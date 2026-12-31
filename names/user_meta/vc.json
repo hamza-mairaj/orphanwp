@@ -1,0 +1,1 @@
+[{"name":"vcv:*:notice:*","match":"vague","plugins":["visualcomposer"]},{"name":"vczapi_user_zoom_email_address","match":"exact","plugins":["video-conferencing-with-zoom-api"]},{"name":"{prefix}vcv-hubTeaserVisit","match":"exact","plugins":["visualcomposer"]}]

@@ -1,0 +1,1 @@
+[{"name":"dhl_myaccount_pwd_expiration_month","match":"exact","plugins":["dhl-for-woocommerce"]},{"name":"dhl_myaccount_pwd_expiration_week","match":"exact","plugins":["dhl-for-woocommerce"]}]

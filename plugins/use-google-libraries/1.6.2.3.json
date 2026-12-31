@@ -1,0 +1,1 @@
+{"slug":"use-google-libraries","title":"Use Google Libraries","version":"1.6.2.3","versions":["1.6.2.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:56:08+00:00","items":[{"type":"transient","name":"JCP_UseGoogleLibraries_cache","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"use-google-libraries.php:446"}]}

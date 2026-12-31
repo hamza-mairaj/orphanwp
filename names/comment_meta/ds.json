@@ -1,0 +1,1 @@
+[{"name":"dsq_thread_link","match":"exact","plugins":["disqus-comment-system"]},{"name":"dsq_thread_title","match":"exact","plugins":["disqus-comment-system"]}]

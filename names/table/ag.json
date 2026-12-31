@@ -1,0 +1,1 @@
+[{"name":"aga_analytics","match":"exact","plugins":["autocomplete-google-address"]},{"name":"agg_displays","match":"exact","plugins":["wp-rss-aggregator"]},{"name":"agg_progress","match":"exact","plugins":["wp-rss-aggregator"]},{"name":"agg_reject_list","match":"exact","plugins":["wp-rss-aggregator"]},{"name":"agg_sources","match":"exact","plugins":["wp-rss-aggregator"]}]

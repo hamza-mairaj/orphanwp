@@ -1,0 +1,1 @@
+{"slug":"my-favorites","title":"My Favorites","version":"1.4.4","versions":["1.4.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:15:23+00:00","items":[{"type":"user_meta","name":"ccc_my_favorite_post_ids","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"function.php:64"}]}

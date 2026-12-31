@@ -1,0 +1,1 @@
+{"slug":"reachedge","title":"LocaliQ – Tracking Code","version":"1.10","versions":["1.10"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:42:27+00:00","items":[{"type":"option","name":"reachlocal_tracking_code_id","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:7"}]}

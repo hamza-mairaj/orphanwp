@@ -1,0 +1,1 @@
+[{"name":"uimptr_cleanup_temp_files","match":"exact","plugins":["url-image-importer"]},{"name":"uip_auto_site_sync","match":"exact","plugins":["uipress-lite"]}]

@@ -1,0 +1,1 @@
+[{"name":"dbclnr_fake_taxonomy","match":"exact","plugins":["database-cleaner"]}]

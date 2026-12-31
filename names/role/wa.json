@@ -1,0 +1,1 @@
+[{"name":"wappointment_manager","match":"exact","plugins":["wappointment"]},{"name":"wappointment_staff","match":"exact","plugins":["wappointment"]}]

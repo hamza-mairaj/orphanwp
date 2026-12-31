@@ -1,0 +1,1 @@
+[{"name":"qazero-admin","match":"exact","plugins":["qa-heatmap-analytics"]},{"name":"qazero-atelier","match":"exact","plugins":["qa-heatmap-analytics"]},{"name":"qazero-view","match":"exact","plugins":["qa-heatmap-analytics"]}]

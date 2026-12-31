@@ -1,0 +1,1 @@
+[{"name":".js*","match":"vague","plugins":["wpsso"]},{"name":"_jetpack_related_posts_cache_*_*","match":"specific","plugins":["jetpack"]},{"name":"_jpibfi_activation_redirect","match":"exact","plugins":["jquery-pin-it-button-for-images"]}]

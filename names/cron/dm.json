@@ -1,0 +1,1 @@
+[{"name":"dm_admin_cron_notice_check","match":"exact","plugins":["popups-for-divi"]},{"name":"dmidp_daily_schedules","match":"exact","plugins":["different-menus-in-different-pages"]},{"name":"dms_fs_is_premium_check_event","match":"exact","plugins":["domain-mapping-system"]},{"name":"dmyip_daily_refresh","match":"exact","plugins":["dynamic-month-year-into-posts"]}]

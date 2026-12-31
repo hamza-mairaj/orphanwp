@@ -1,0 +1,1 @@
+[{"name":"sc_account","match":"exact","plugins":["surecart"]},{"name":"sc_id","match":"exact","plugins":["surecart"]},{"name":"script_debugging","match":"exact","plugins":["directorist"]}]

@@ -1,0 +1,1 @@
+{"slug":"trustmary","title":"Review & testimonial widgets","version":"1.0.10","versions":["1.0.10"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:53:34+00:00","items":[{"type":"option","name":"trustmary_widgets_config","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"trustmary.php:105"}]}

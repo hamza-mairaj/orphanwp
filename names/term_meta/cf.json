@@ -1,0 +1,1 @@
+[{"name":"cfgp_menu_item_control","match":"exact","plugins":["cf-geoplugin"]},{"name":"cfvsw_color","match":"exact","plugins":["variation-swatches-woo"]},{"name":"cfvsw_image","match":"exact","plugins":["variation-swatches-woo"]}]

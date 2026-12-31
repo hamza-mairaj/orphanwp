@@ -1,0 +1,1 @@
+[{"name":"mint_automation_runs_fill","match":"exact","plugins":["mail-mint"]},{"name":"mint_automation_runs_sweep","match":"exact","plugins":["mail-mint"]},{"name":"mint_process_automation_data","match":"exact","plugins":["mail-mint"]}]

@@ -1,0 +1,1 @@
+{"slug":"smtp-yandex-mail-server","title":"Yandex Mail SMTP Server for WordPress","version":"1.0.2","versions":["1.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:57:59+00:00","items":[{"type":"option","name":"yandex_smtp_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"class-yandex-smtp.php:31"}]}

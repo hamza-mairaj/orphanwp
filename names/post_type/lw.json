@@ -1,0 +1,1 @@
+[{"name":"lwp_form_submission","match":"exact","plugins":["contact-form-db-divi"]},{"name":"lws-wre-event","match":"exact","plugins":["woorewards"]},{"name":"lws-wre-pool","match":"exact","plugins":["woorewards"]},{"name":"lws-wre-unlockable","match":"exact","plugins":["woorewards"]}]

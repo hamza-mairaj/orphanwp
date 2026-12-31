@@ -1,0 +1,1 @@
+[{"name":"ckwc_abandoned_cart","match":"exact","plugins":["convertkit-for-woocommerce"]},{"name":"ckwc_app_server_heartbeat","match":"exact","plugins":["convertkit-for-woocommerce"]}]

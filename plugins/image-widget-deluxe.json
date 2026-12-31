@@ -1,0 +1,1 @@
+{"slug":"image-widget-deluxe","title":"Image Widget Deluxe","version":"2.0.1","versions":["2.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:37:01+00:00","items":[{"type":"option","name":"widget_rommeled_image","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"image-widget-deluxe.php:36"}]}

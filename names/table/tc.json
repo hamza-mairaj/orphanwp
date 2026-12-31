@@ -1,0 +1,1 @@
+[{"name":"tc_analytics_answers","match":"exact","plugins":["tickera-event-ticketing-system"]},{"name":"tc_analytics_scans","match":"exact","plugins":["tickera-event-ticketing-system"]},{"name":"tc_analytics_tickets","match":"exact","plugins":["tickera-event-ticketing-system"]},{"name":"tc_analytics_views","match":"exact","plugins":["tickera-event-ticketing-system"]}]

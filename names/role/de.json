@@ -1,0 +1,1 @@
+[{"name":"default_inactive_role","match":"exact","plugins":["woocommerce-payments"]},{"name":"default_subscriber_role","match":"exact","plugins":["woocommerce-payments"]},{"name":"delicious_recipes_editor","match":"exact","plugins":["delicious-recipes"]},{"name":"delicious_recipes_subscriber","match":"exact","plugins":["delicious-recipes"]}]

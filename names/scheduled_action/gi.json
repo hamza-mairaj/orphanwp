@@ -1,0 +1,1 @@
+[{"name":"givewp-batch-*","match":"specific","plugins":["give"]},{"name":"givewp_cache_campaign_data","match":"exact","plugins":["give"]},{"name":"givewp_donation_counters_rebuild","match":"exact","plugins":["give"]}]

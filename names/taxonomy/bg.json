@@ -1,0 +1,1 @@
+[{"name":"bg_block_type","match":"exact","plugins":["post-and-page-builder"]},{"name":"bg_regions","match":"exact","plugins":["belingogeo"]},{"name":"bgmp-category","match":"exact","plugins":["basic-google-maps-placemarks"]}]

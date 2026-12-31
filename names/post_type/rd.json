@@ -1,0 +1,1 @@
+[{"name":"rdcf7_integrations","match":"exact","plugins":["integracao-rd-station"]},{"name":"rdcfe_config","match":"exact","plugins":["rox-dynamic-cpt-fields-engine"]},{"name":"rdgf_integrations","match":"exact","plugins":["integracao-rd-station"]}]

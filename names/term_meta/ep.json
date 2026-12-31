@@ -1,0 +1,1 @@
+[{"name":"epkb_category_icon_user_changed","match":"exact","plugins":["echo-knowledge-base"]},{"name":"epkb_glossary_sort_key","match":"exact","plugins":["echo-knowledge-base"]},{"name":"epkb_glossary_status","match":"exact","plugins":["echo-knowledge-base"]}]

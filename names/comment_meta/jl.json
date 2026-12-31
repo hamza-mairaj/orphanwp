@@ -1,0 +1,1 @@
+[{"name":"jltma_*","match":"vague","plugins":["master-addons"]},{"name":"jltma_dislike_count","match":"exact","plugins":["master-addons"]},{"name":"jltma_like_count","match":"exact","plugins":["master-addons"]}]

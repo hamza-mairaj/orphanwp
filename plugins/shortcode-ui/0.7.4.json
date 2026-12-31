@@ -1,0 +1,1 @@
+{"slug":"shortcode-ui","title":"Shortcake (Shortcode UI)","version":"0.7.4","versions":["0.7.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:54:41+00:00","items":[{"type":"option","name":"shortcode_ui_activation_notice","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"shortcode-ui.php:119"}]}

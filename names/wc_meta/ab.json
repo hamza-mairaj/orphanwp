@@ -1,0 +1,1 @@
+[{"name":"abandoned_id","match":"exact","plugins":["woo-razorpay"]},{"name":"abandoned_user_id","match":"exact","plugins":["woo-razorpay"]}]

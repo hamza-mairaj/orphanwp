@@ -1,0 +1,1 @@
+{"slug":"interact-quiz-embed","title":"Interact Quiz & Form Embed","version":"3.3","versions":["3.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:44:39+00:00","items":[{"type":"option","name":"interact_promotion_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"interact-quiz-embed.php:367"}]}

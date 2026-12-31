@@ -1,0 +1,1 @@
+{"slug":"advanced-posts-per-page","title":"Advanced Posts/Page","version":"1.0","versions":["1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:23:36+00:00","items":[{"type":"option","name":"cd_appp_options","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/settings.php:45"}]}

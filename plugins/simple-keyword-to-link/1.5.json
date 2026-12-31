@@ -1,0 +1,1 @@
+{"slug":"simple-keyword-to-link","title":"Simple Keyword to Link","version":"1.5","versions":["1.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:10:30+00:00","items":[{"type":"option","name":"simple-keyword-to-link_data","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"simple-keyword-to-link.php:216"}]}

@@ -1,0 +1,1 @@
+[{"name":"social_rocket_count_data","match":"exact","plugins":["social-rocket"]},{"name":"social_rocket_count_queue","match":"exact","plugins":["social-rocket"]},{"name":"social_users","match":"exact","plugins":["nextend-facebook-connect"]},{"name":"socialsnap_stats","match":"exact","plugins":["socialsnap"]}]

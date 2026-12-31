@@ -1,0 +1,1 @@
+[{"name":"fdm-menu","match":"exact","plugins":["food-and-drink-menu"]},{"name":"fdm-menu-item","match":"exact","plugins":["food-and-drink-menu"]},{"name":"fdm-order","match":"exact","plugins":["food-and-drink-menu"]}]

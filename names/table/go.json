@@ -1,0 +1,1 @@
+[{"name":"goal","match":"exact","plugins":["matomo"]},{"name":"gopay_gateway_log","match":"exact","plugins":["gopay-gateway"]},{"name":"gopay_gateway_payment_cards","match":"exact","plugins":["gopay-gateway"]}]

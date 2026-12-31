@@ -1,0 +1,1 @@
+[{"name":"oum-region","match":"exact","plugins":["open-user-map"]},{"name":"oum-type","match":"exact","plugins":["open-user-map"]},{"name":"outside_space","match":"exact","plugins":["propertyhive"]}]

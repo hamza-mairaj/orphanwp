@@ -1,0 +1,1 @@
+[{"name":"header_templates","match":"exact","plugins":["wpsection"]},{"name":"heading","match":"exact","plugins":["woocommerce-quick-buy"]},{"name":"health-check-images","match":"exact","plugins":["health-check"]},{"name":"helpie_faq","match":"exact","plugins":["helpie-faq"]},{"name":"helpie_menu","match":"exact","plugins":["helpie-faq"]}]

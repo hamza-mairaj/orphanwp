@@ -1,0 +1,1 @@
+[{"name":"ddp_dismissed_notices","match":"exact","plugins":["delete-duplicate-posts"]},{"name":"ddwc_driver_availability","match":"exact","plugins":["mstore-api"]}]

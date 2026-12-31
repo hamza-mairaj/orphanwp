@@ -1,0 +1,1 @@
+[{"name":"hide_empty","match":"exact","plugins":["tainacan"]},{"name":"hide_items_thumbnail_on_lists","match":"exact","plugins":["tainacan"]},{"name":"hide_label","match":"exact","plugins":["suredash"]},{"name":"hierarchical","match":"exact","plugins":["tainacan"]}]

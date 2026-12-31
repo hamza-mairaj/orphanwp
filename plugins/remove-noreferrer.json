@@ -1,0 +1,1 @@
+{"slug":"remove-noreferrer","title":"Remove Noreferrer","version":"2.1.0","versions":["2.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:30:08+00:00","items":[{"type":"option","name":"remove_noreferrer","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"core/class-options.php:85"}]}

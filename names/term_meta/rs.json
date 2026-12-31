@@ -1,0 +1,1 @@
+[{"name":"rswpbs_book_author_description","match":"exact","plugins":["rs-wp-books-showcase"]},{"name":"rswpbs_book_author_picture","match":"exact","plugins":["rs-wp-books-showcase"]},{"name":"rswpbs_book_author_social_profiles","match":"exact","plugins":["rs-wp-books-showcase"]},{"name":"rswpbs_book_series_picture","match":"exact","plugins":["rs-wp-books-showcase"]}]

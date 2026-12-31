@@ -1,0 +1,1 @@
+{"slug":"search-and-replace","title":"Search & Replace","version":"3.2.5","versions":["3.2.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:11:34+00:00","items":[{"type":"transient","name":"insr_backup_*","match":"specific","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"inc/Database/Exporter.php:227"}]}

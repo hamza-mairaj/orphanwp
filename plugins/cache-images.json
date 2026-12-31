@@ -1,0 +1,1 @@
+{"slug":"cache-images","title":"Cache Images","version":"3.2.2","versions":["3.2.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:59:52+00:00","items":[{"type":"option","name":"cache_images_automatic_caching","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"cache-images.php:590"}]}

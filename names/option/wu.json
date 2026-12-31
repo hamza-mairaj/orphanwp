@@ -1,0 +1,1 @@
+[{"name":"WUR_REVIEW_VERSION","match":"exact","plugins":["wp-ultimate-review"]},{"name":"wur_updater_cache_*","match":"specific","plugins":["wp-ultimate-review"]}]

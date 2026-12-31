@@ -1,0 +1,1 @@
+[{"name":"nn_credit_tid","match":"exact","plugins":["woocommerce-novalnet-gateway"]},{"name":"nn_failed_renewal","match":"exact","plugins":["woocommerce-novalnet-gateway"]}]

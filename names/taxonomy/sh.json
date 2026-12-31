@@ -1,0 +1,1 @@
+[{"name":"shared-file-tag","match":"exact","plugins":["shared-files"]},{"name":"shop_coupon_cat","match":"exact","plugins":["advanced-coupons-for-woocommerce-free","wt-smart-coupons-for-woocommerce"]},{"name":"shows","match":"exact","plugins":["podlove-podcasting-plugin-for-wordpress"]}]

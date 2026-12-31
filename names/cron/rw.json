@@ -1,0 +1,1 @@
+[{"name":"rw_ai_refresh","match":"exact","plugins":["social-testimonials-and-reviews-widget"]},{"name":"rw_ai_refresh_widget","match":"exact","plugins":["social-testimonials-and-reviews-widget"]},{"name":"rwpp_wpml_resync","match":"exact","plugins":["rearrange-woocommerce-products"]}]

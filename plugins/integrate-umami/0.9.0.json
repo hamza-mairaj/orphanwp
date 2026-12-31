@@ -1,0 +1,1 @@
+{"slug":"integrate-umami","title":"Integrate Umami","version":"0.9.0","versions":["0.9.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:47:23+00:00","items":[{"type":"option","name":"integrate_umami_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"inc/class-options.php:66"}]}

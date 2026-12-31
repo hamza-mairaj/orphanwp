@@ -1,0 +1,1 @@
+{"slug":"slicknav-mobile-menu","title":"SlickNav Mobile Menu","version":"1.9.4","versions":["1.9.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:33:46+00:00","items":[{"type":"option","name":"ng_slicknavmenu","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"slicknav-mobile-menu.php:185"}]}

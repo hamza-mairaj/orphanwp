@@ -1,0 +1,1 @@
+[{"name":"dbclnr_fake","match":"exact","plugins":["database-cleaner"]},{"name":"dbclnr_fake_for_timeout","match":"exact","plugins":["database-cleaner"]}]

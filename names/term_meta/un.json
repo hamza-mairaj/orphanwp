@@ -1,0 +1,1 @@
+[{"name":"unified_importer_id","match":"exact","plugins":["jetpack"]},{"name":"unit_exturl","match":"exact","plugins":["einsatzverwaltung"]},{"name":"unit_order","match":"exact","plugins":["einsatzverwaltung"]},{"name":"unit_pid","match":"exact","plugins":["einsatzverwaltung"]}]

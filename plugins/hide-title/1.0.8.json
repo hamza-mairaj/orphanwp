@@ -1,0 +1,1 @@
+{"slug":"hide-title","title":"Hide Title","version":"1.0.8","versions":["1.0.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:05:29+00:00","items":[{"type":"post_meta","name":"dojodigital_toggle_title","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"dojo-digital-hide-title.php:159"}]}

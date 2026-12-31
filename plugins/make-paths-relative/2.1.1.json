@@ -1,0 +1,1 @@
+{"slug":"make-paths-relative","title":"Make Paths Relative","version":"2.1.1","versions":["2.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:59:49+00:00","items":[{"type":"option","name":"make_paths_relative_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"off","location":"includes/class-make-paths-relative.php:99"}]}

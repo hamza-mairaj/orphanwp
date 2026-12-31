@@ -1,0 +1,1 @@
+[{"name":"idx-wrapper","match":"exact","plugins":["idx-broker-platinum"]},{"name":"idx_page","match":"exact","plugins":["idx-broker-platinum"]}]

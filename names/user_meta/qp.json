@@ -1,0 +1,1 @@
+[{"name":"qpp_dismissed_notices","match":"exact","plugins":["quick-paypal-payments"]},{"name":"qpp_ipn_log_notice_dismissed","match":"exact","plugins":["quick-paypal-payments"]}]

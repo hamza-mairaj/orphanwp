@@ -1,0 +1,1 @@
+[{"name":"gwolle_gb_moderate_comments","match":"exact","plugins":["gwolle-gb"]},{"name":"gwolle_gb_upload_files","match":"exact","plugins":["gwolle-gb"]}]

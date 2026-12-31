@@ -1,0 +1,1 @@
+[{"name":"gla_notifications_state","match":"exact","plugins":["google-listings-and-ads"]},{"name":"{prefix}gllr_media_library_mode","match":"exact","plugins":["gallery-plugin"]}]

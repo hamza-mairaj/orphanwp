@@ -1,0 +1,1 @@
+{"slug":"text-spinner","title":"Text Spinner","version":"1.3.0","versions":["1.3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:57:37+00:00","items":[{"type":"transient","name":"wpts_cached_*","match":"specific","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"text-spinner.php:74"}]}

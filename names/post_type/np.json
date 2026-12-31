@@ -1,0 +1,1 @@
+[{"name":"np-redirect","match":"exact","plugins":["wp-nested-pages"]},{"name":"np_nl_sub_intent","match":"exact","plugins":["newspack-newsletters"]},{"name":"npg_gallery","match":"exact","plugins":["new-photo-gallery"]}]

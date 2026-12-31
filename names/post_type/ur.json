@@ -1,0 +1,1 @@
+[{"name":"ur_membership","match":"exact","plugins":["user-registration"]},{"name":"ur_membership_groups","match":"exact","plugins":["user-registration"]},{"name":"urcr_access_rule","match":"exact","plugins":["user-registration"]}]

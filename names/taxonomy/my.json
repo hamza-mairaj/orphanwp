@@ -1,0 +1,1 @@
+[{"name":"my_keywords_cat","match":"exact","plugins":["bluet-keywords-tooltip-generator"]},{"name":"mycred_badge","match":"exact","plugins":["mycred"]},{"name":"mycred_badge_category","match":"exact","plugins":["mycred"]},{"name":"mycred_badge_plus_type","match":"exact","plugins":["mycred"]},{"name":"mycred_rank_types","match":"exact","plugins":["mycred"]}]

@@ -1,0 +1,1 @@
+{"slug":"all-in-one-facebook-like-widget","title":"All-in-one Like Widget","version":"2.3.1","versions":["2.3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:29:50+00:00","items":[{"type":"option","name":"widget_aio_facebook_like_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"index.php:48"}]}

@@ -1,0 +1,1 @@
+[{"name":"kivicare_appointment_reminder","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"kivicare_send_scheduled_email","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"kivicare_wc_auto_cancel_appointment","match":"exact","plugins":["kivicare-clinic-management-system"]}]

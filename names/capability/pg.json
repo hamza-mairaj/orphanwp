@@ -1,0 +1,1 @@
+[{"name":"pgmb_manage_google_accounts","match":"exact","plugins":["post-to-google-my-business"]},{"name":"pgmb_see_others_accounts","match":"exact","plugins":["post-to-google-my-business"]}]

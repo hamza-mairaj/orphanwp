@@ -1,0 +1,1 @@
+[{"name":"archive_control_term_after","match":"exact","plugins":["archive-control"]},{"name":"archive_control_term_before","match":"exact","plugins":["archive-control"]},{"name":"archive_control_term_image","match":"exact","plugins":["archive-control"]},{"name":"archive_control_term_meta","match":"exact","plugins":["archive-control"]}]

@@ -1,0 +1,1 @@
+[{"name":"object_cache","match":"exact","plugins":["sqlite-object-cache"]},{"name":"object_flags","match":"exact","plugins":["sqlite-object-cache"]},{"name":"object_stats","match":"exact","plugins":["sqlite-object-cache"]}]

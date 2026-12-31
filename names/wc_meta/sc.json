@@ -1,0 +1,1 @@
+[{"name":"sc_country_of_origin","match":"exact","plugins":["sendcloud-connected-shipping"]},{"name":"sc_ean_code","match":"exact","plugins":["sendcloud-connected-shipping"]},{"name":"sc_hs_code","match":"exact","plugins":["sendcloud-connected-shipping"]},{"name":"scheme","match":"exact","plugins":["woocommerce-gateway-gocardless"]}]

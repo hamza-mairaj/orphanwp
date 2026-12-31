@@ -1,0 +1,1 @@
+[{"name":"om-dam-edit","match":"exact","plugins":["optimole-wp"]},{"name":"om-dam-imported","match":"exact","plugins":["optimole-wp"]},{"name":"om_disable_all_campaigns","match":"exact","plugins":["optinmonster"]},{"name":"om_image_offloaded","match":"exact","plugins":["optimole-wp"]},{"name":"omnipay_transaction_id","match":"exact","plugins":["knit-pay"]}]

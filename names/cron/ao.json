@@ -1,0 +1,1 @@
+[{"name":"ao_cachechecker","match":"exact","plugins":["autoptimize"]},{"name":"ao_ccss_keychecker","match":"exact","plugins":["autoptimize"]},{"name":"ao_ccss_maintenance","match":"exact","plugins":["autoptimize"]},{"name":"ao_ccss_queue","match":"exact","plugins":["autoptimize"]},{"name":"aol_migrate_transcript_batch","match":"exact","plugins":["apply-online"]}]

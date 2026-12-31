@@ -1,0 +1,1 @@
+{"slug":"easy-hide-login","title":"Easy Hide Login","version":"1.7","versions":["1.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:27:32+00:00","items":[{"type":"option","name":"easy_hide_login_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"on","location":"wp-hide-login.php:371"}]}

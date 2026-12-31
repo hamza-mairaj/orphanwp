@@ -1,0 +1,1 @@
+[{"name":"oidc_id_token","match":"exact","plugins":["authorizer"]},{"name":"oidc_server_id","match":"exact","plugins":["authorizer"]}]

@@ -1,0 +1,1 @@
+[{"name":"fma_zipdl_cleanup_event","match":"exact","plugins":["file-manager-advanced"]},{"name":"fme_extra_data_update","match":"exact","plugins":["conditional-fields-for-elementor-form","country-code-field-for-elementor-form","form-masks-for-elementor","mask-form-elementor","sb-elementor-contact-form-db"]}]

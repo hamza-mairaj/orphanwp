@@ -1,0 +1,1 @@
+{"slug":"no-category-parents","title":"No Category Parents","version":"0.3.1","versions":["0.3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:53:22+00:00","items":[{"type":"option","name":"ncp_needs_flush","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"no-category-parents.php:244"}]}

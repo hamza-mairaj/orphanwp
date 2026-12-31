@@ -1,0 +1,1 @@
+[{"name":"gd_event_tags","match":"exact","plugins":["events-for-geodirectory"]},{"name":"gd_eventcategory","match":"exact","plugins":["events-for-geodirectory"]},{"name":"gd_place_tags","match":"exact","plugins":["geodirectory"]},{"name":"gd_placecategory","match":"exact","plugins":["geodirectory"]}]

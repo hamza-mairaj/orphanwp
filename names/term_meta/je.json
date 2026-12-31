@@ -1,0 +1,1 @@
+[{"name":"jet_abaf_everyday_service","match":"exact","plugins":["import-woocommerce"]},{"name":"jet_abaf_guests_multiplier","match":"exact","plugins":["import-woocommerce"]},{"name":"jet_abaf_service_cost","match":"exact","plugins":["import-woocommerce"]},{"name":"jet_abaf_service_cost_format","match":"exact","plugins":["import-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"wmc_order_info","match":"exact","plugins":["woo-multi-currency"]},{"name":"wmd_last_event_date","match":"exact","plugins":["wc-multishipping"]},{"name":"wms_last_event_code","match":"exact","plugins":["wc-multishipping"]}]

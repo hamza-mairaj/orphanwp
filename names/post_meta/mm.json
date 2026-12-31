@@ -1,0 +1,1 @@
+[{"name":"mmqw_rule_groups","match":"exact","plugins":["min-and-max-quantity-for-woocommerce"]},{"name":"mmqw_total_groups","match":"exact","plugins":["min-and-max-quantity-for-woocommerce"]}]

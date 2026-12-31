@@ -1,0 +1,1 @@
+{"slug":"seo-image","title":"SEO Friendly Images","version":"3.0.5","versions":["3.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:52:37+00:00","items":[{"type":"option","name":"seo-friendly-images","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"seo-friendly-images.class.php:198"}]}

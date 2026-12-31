@@ -1,0 +1,1 @@
+[{"name":"lrgawidget_global_settings","match":"exact","plugins":["lara-google-analytics"]},{"name":"lrsync","match":"exact","plugins":["wplr-sync"]},{"name":"lrsync_collections","match":"exact","plugins":["wplr-sync"]},{"name":"lrsync_meta","match":"exact","plugins":["wplr-sync"]},{"name":"lrsync_relations","match":"exact","plugins":["wplr-sync"]}]

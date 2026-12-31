@@ -1,0 +1,1 @@
+[{"name":"jwt_auth_purge_expired_refresh_tokens","match":"exact","plugins":["jwt-auth"]},{"name":"jwt_auth_share_data","match":"exact","plugins":["jwt-authentication-for-wp-rest-api"]},{"name":"jwt_auth_upgrade_refresh_tokens","match":"exact","plugins":["jwt-auth"]}]

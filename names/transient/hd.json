@@ -1,0 +1,1 @@
+[{"name":"hd_meta_notice_*","match":"specific","plugins":["hd-quiz"]},{"name":"hdi_import_log","match":"exact","plugins":["hashthemes-demo-importer"]},{"name":"hdq_new_addon","match":"exact","plugins":["hd-quiz"]}]

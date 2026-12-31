@@ -1,0 +1,1 @@
+[{"name":"yeepdf_delete_pdf","match":"exact","plugins":["pdf-for-wpforms"]},{"name":"yeepdf_el_delete_pdf","match":"exact","plugins":["pdf-for-elementor-forms"]}]

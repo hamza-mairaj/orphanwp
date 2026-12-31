@@ -1,0 +1,1 @@
+[{"name":"dpd_shipping_note","match":"exact","plugins":["woo-shipping-dpd-baltic"]},{"name":"dpd_shipping_return","match":"exact","plugins":["woo-shipping-dpd-baltic"]}]

@@ -1,0 +1,1 @@
+[{"name":"zprint_management","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]},{"name":"zprint_quick_print","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]}]

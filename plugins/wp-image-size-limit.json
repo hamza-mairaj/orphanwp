@@ -1,0 +1,1 @@
+{"slug":"wp-image-size-limit","title":"WP Image Size Limit","version":"1.0.4","versions":["1.0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:51:29+00:00","items":[{"type":"option","name":"wpisl_options","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wpisl-options.php:20"}]}

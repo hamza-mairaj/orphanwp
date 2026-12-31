@@ -1,0 +1,1 @@
+[{"name":"fk_cart","match":"exact","plugins":["cart-for-woocommerce"]},{"name":"fk_cart_products","match":"exact","plugins":["cart-for-woocommerce"]},{"name":"fkai_grants","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]}]

@@ -1,0 +1,1 @@
+[{"name":"iee_import_history","match":"exact","plugins":["import-eventbrite-events"]},{"name":"iee_scheduled_import","match":"exact","plugins":["import-eventbrite-events"]},{"name":"iepa_template","match":"exact","plugins":["ibtana-ecommerce-product-addons"]}]

@@ -1,0 +1,1 @@
+{"slug":"wp-quicklatex","title":"WP QuickLaTeX","version":"3.8.11","versions":["3.8.11"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:49:01+00:00","items":[{"type":"option","name":"quicklatex","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"wp-quicklatex.php:179"}]}

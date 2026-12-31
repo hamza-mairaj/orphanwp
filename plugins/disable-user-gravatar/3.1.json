@@ -1,0 +1,1 @@
+{"slug":"disable-user-gravatar","title":"Disable User Gravatar","version":"3.1","versions":["3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:51:19+00:00","items":[{"type":"option","name":"gravatar_substitute","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"disable-user-gravatar-admin.php:12"}]}

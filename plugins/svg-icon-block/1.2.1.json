@@ -1,0 +1,1 @@
+{"slug":"svg-icon-block","title":"SVG Icon Block","version":"1.2.1","versions":["1.2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:31:55+00:00","items":[{"type":"option","name":"svgib_my_icons","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/classes/my-icons.php:288"}]}

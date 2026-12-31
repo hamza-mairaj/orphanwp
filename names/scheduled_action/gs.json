@@ -1,0 +1,1 @@
+[{"name":"gsf_process_abandoned_customers","match":"exact","plugins":["shopping-feed-for-google"]},{"name":"gsfwc_get_feed_status","match":"exact","plugins":["shopping-feed-for-google"]}]

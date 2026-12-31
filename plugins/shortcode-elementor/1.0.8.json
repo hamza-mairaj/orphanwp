@@ -1,0 +1,1 @@
+{"slug":"shortcode-elementor","title":"Shortcodes for Elementor","version":"1.0.8","versions":["1.0.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:33:08+00:00","items":[{"type":"post_type","name":"rs_elements","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"includes/post-type.php:31"}]}

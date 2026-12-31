@@ -1,0 +1,1 @@
+[{"name":"qr","match":"exact","plugins":["qyrr-code"]},{"name":"qrcode","match":"exact","plugins":["qr-redirector"]},{"name":"qrcode-card","match":"exact","plugins":["wp-qrcode-me-v-card"]}]

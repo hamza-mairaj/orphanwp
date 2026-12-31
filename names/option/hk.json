@@ -1,0 +1,1 @@
+[{"name":"hkdev_maintenance_mode_version","match":"exact","plugins":["hkdev-maintenance-mode"]},{"name":"hkdev_mm","match":"exact","plugins":["hkdev-maintenance-mode"]}]

@@ -1,0 +1,1 @@
+[{"name":"nq_messaging_check_abandoned","match":"exact","plugins":["wc-messaging"]},{"name":"nq_process_abandoned_scheduled","match":"exact","plugins":["wc-messaging"]}]

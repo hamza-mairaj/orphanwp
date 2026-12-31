@@ -1,0 +1,1 @@
+[{"name":"lock_form","match":"exact","plugins":["ws-form"]},{"name":"lock_form_style","match":"exact","plugins":["ws-form"]},{"name":"loco_admin","match":"exact","plugins":["loco-translate"]}]

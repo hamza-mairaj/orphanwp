@@ -1,0 +1,1 @@
+[{"name":"jx-layout-builder-footer-behavior","match":"exact","plugins":["jupiterx-core"]},{"name":"jx-layout-builder-header-behavior","match":"exact","plugins":["jupiterx-core"]},{"name":"jx-layout-type","match":"exact","plugins":["jupiterx-core","sellkit"]},{"name":"jx_editor_first_load","match":"exact","plugins":["jupiterx-core"]}]

@@ -1,0 +1,1 @@
+[{"name":"bp_activity_akismet_delete_old_metadata","match":"exact","plugins":["buddypress"]},{"name":"bplde_insights_prune","match":"exact","plugins":["document-emberdder"]},{"name":"bpm_hourly_unpaid_order_cancellation","match":"exact","plugins":["bangladeshi-payments-mobile"]}]

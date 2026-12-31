@@ -1,0 +1,1 @@
+[{"name":"uddoktapay_international_payment_data","match":"exact","plugins":["uddoktapay-gateway"]},{"name":"uddoktapay_payment_data","match":"exact","plugins":["uddoktapay-gateway"]},{"name":"udf4","match":"exact","plugins":["payu-india"]}]

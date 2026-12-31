@@ -1,0 +1,1 @@
+[{"name":"xo_security_loginlog","match":"exact","plugins":["xo-security"]},{"name":"xoo_wl_crons","match":"exact","plugins":["waitlist-woocommerce"]},{"name":"xoo_wl_list","match":"exact","plugins":["waitlist-woocommerce"]},{"name":"xoo_wl_list_meta","match":"exact","plugins":["waitlist-woocommerce"]}]

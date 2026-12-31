@@ -1,0 +1,1 @@
+[{"name":"oopspam_frm_ham_entries","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_frm_spam_entries","match":"exact","plugins":["oopspam-anti-spam"]},{"name":"oopspam_rate_limits","match":"exact","plugins":["oopspam-anti-spam"]}]

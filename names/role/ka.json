@@ -1,0 +1,1 @@
+[{"name":"kanbanz_manager","match":"exact","plugins":["kanbanz"]},{"name":"kanbanz_staff","match":"exact","plugins":["kanbanz"]}]

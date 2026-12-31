@@ -1,0 +1,1 @@
+{"slug":"wpallimport-user-import","title":"WP All Import – User Import Add-On","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:27:40+00:00","items":[{"type":"post_type","name":"import_users","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"actions/init.php:30"}]}

@@ -1,0 +1,1 @@
+[{"name":"dealer_review","match":"exact","plugins":["motors-car-dealership-classified-listings"]},{"name":"deleted_event","match":"exact","plugins":["the-events-calendar"]},{"name":"depicter","match":"exact","plugins":["depicter"]},{"name":"desktop_mode_chat","match":"exact","plugins":["desktop-mode"]}]

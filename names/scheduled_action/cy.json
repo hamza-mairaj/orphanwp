@@ -1,0 +1,1 @@
+[{"name":"cynder_paymongo_cancel_order_intents","match":"exact","plugins":["wc-paymongo-payment-gateway"]}]

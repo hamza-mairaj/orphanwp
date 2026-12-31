@@ -1,0 +1,1 @@
+[{"name":"eo_events","match":"exact","plugins":["event-organiser"]},{"name":"eo_venuemeta","match":"exact","plugins":["event-organiser"]}]

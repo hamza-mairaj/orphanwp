@@ -1,0 +1,1 @@
+[{"name":"kng_doc_category","match":"exact","plugins":["king-addons"]},{"name":"kng_doc_tag","match":"exact","plugins":["king-addons"]},{"name":"knowledgebase_cat","match":"exact","plugins":["basepress"]}]

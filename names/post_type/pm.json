@@ -1,0 +1,1 @@
+[{"name":"pmb_content","match":"exact","plugins":["print-my-blog"]},{"name":"pmb_design","match":"exact","plugins":["print-my-blog"]},{"name":"pmb_project","match":"exact","plugins":["print-my-blog"]},{"name":"pms-discount-codes","match":"exact","plugins":["paid-member-subscriptions"]},{"name":"pms-subscription","match":"exact","plugins":["paid-member-subscriptions"]}]

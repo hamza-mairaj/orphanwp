@@ -1,0 +1,1 @@
+[{"name":"hc_avatar","match":"exact","plugins":["jetpack"]},{"name":"hc_foreign_user_id","match":"exact","plugins":["jetpack"]},{"name":"hc_post_as","match":"exact","plugins":["jetpack"]},{"name":"hc_wpcom_id_sig","match":"exact","plugins":["jetpack"]}]

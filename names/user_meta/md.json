@@ -1,0 +1,1 @@
+[{"name":"mdd_dismissed_notices","match":"exact","plugins":["media-deduper"]},{"name":"mdd_per_page","match":"exact","plugins":["media-deduper"]}]

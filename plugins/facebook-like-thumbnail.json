@@ -1,0 +1,1 @@
+{"slug":"facebook-like-thumbnail","title":"Like Thumbnail","version":"0.4","versions":["0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:23:52+00:00","items":[{"type":"option","name":"fb_like_thumbnail","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:6"}]}

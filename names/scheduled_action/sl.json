@@ -1,0 +1,1 @@
+[{"name":"slimstat_ecommerce_import","match":"exact","plugins":["wp-slimstat"]},{"name":"slimstat_ecommerce_sync","match":"exact","plugins":["wp-slimstat"]}]

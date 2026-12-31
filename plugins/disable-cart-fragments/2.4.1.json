@@ -1,0 +1,1 @@
+{"slug":"disable-cart-fragments","title":"Disable Cart Fragments by Optimocha","version":"2.4.1","versions":["2.4.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:55:22+00:00","items":[{"type":"user_meta","name":"dcf_dismissed_notices","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"DCF_Notice_Manager.php:22"}]}

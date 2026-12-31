@@ -1,0 +1,1 @@
+[{"name":"genre","match":"exact","plugins":["apollo13-framework-extensions","real-category-library-lite"]},{"name":"genres","match":"exact","plugins":["radio-station","toocheke-companion"]}]

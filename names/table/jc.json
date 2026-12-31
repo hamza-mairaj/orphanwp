@@ -1,0 +1,1 @@
+[{"name":"jchoptimize_cache_items","match":"exact","plugins":["jch-optimize"]},{"name":"jchoptimize_page_cache","match":"exact","plugins":["jch-optimize"]},{"name":"jchoptimize_page_cache_items","match":"exact","plugins":["jch-optimize"]}]

@@ -1,0 +1,1 @@
+[{"name":"llar_admin","match":"exact","plugins":["limit-login-attempts-reloaded"]}]

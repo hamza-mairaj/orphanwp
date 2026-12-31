@@ -1,0 +1,1 @@
+[{"name":"rl_category","match":"exact","plugins":["responsive-lightbox"]},{"name":"rl_media_folder","match":"exact","plugins":["responsive-lightbox"]},{"name":"rl_media_tag","match":"exact","plugins":["responsive-lightbox"]},{"name":"rl_tag","match":"exact","plugins":["responsive-lightbox"]}]

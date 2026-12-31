@@ -1,0 +1,1 @@
+[{"name":"krokedil_debuglog_kco","match":"exact","plugins":["klarna-checkout-for-woocommerce"]},{"name":"krokedil_support_kco","match":"exact","plugins":["klarna-checkout-for-woocommerce"]},{"name":"krokedil_support_klarna_payments","match":"exact","plugins":["klarna-payments-for-woocommerce"]}]

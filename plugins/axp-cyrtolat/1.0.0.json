@@ -1,0 +1,1 @@
+{"slug":"axp-cyrtolat","title":"AXP Cyrillic to Latin","version":"1.0.0","versions":["1.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:24:27+00:00","items":[{"type":"option","name":"axp-cyrtolat-fields","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"axp-cyrtolat.php:57"}]}

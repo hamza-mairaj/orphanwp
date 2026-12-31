@@ -1,0 +1,1 @@
+{"slug":"role-based-redirect","title":"Role Based Redirect","version":"1.6","versions":["1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:44:58+00:00","items":[{"type":"table","name":"rbrurls_redirect","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":null,"location":"role-based-redirect.php:109"}]}

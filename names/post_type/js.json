@@ -1,0 +1,1 @@
+[{"name":"json_consumer","match":"exact","plugins":["rest-api-oauth1"]}]

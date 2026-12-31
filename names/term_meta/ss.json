@@ -1,0 +1,1 @@
+[{"name":"ssp_meta_canonical","match":"exact","plugins":["seo-simple-pack"]},{"name":"ssp_meta_description","match":"exact","plugins":["seo-simple-pack"]},{"name":"ssp_meta_image","match":"exact","plugins":["seo-simple-pack"]},{"name":"ssp_meta_robots","match":"exact","plugins":["seo-simple-pack"]},{"name":"ssp_meta_title","match":"exact","plugins":["seo-simple-pack"]}]

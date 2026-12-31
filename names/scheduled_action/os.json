@@ -1,0 +1,1 @@
+[{"name":"oss_woocommerce_daily_cleanup","match":"exact","plugins":["one-stop-shop-woocommerce"]},{"name":"oss_woocommerce_daily_observer","match":"exact","plugins":["one-stop-shop-woocommerce"]}]

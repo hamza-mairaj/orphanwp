@@ -1,0 +1,1 @@
+[{"name":"sq_google_indexing_retry","match":"exact","plugins":["squirrly-seo"]},{"name":"sq_indexnow_retry","match":"exact","plugins":["squirrly-seo"]},{"name":"sqlite_object_cache_clean","match":"exact","plugins":["sqlite-object-cache"]}]

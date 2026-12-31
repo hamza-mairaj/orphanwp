@@ -1,0 +1,1 @@
+[{"name":"komoju_payment_id","match":"exact","plugins":["komoju-japanese-payments"]},{"name":"komoju_session_id","match":"exact","plugins":["komoju-japanese-payments"]},{"name":"komoju_test_mode","match":"exact","plugins":["komoju-japanese-payments"]}]

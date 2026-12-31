@@ -1,0 +1,1 @@
+[{"name":"wxr_file_*","match":"vague","plugins":["demo-importer-plus"]},{"name":"wxr_file_*-*-*-*","match":"vague","plugins":["demo-importer-plus"]}]

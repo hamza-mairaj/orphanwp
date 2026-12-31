@@ -1,0 +1,1 @@
+{"slug":"wp-seo-html-sitemap","title":"WP SEO HTML Sitemap","version":"0.9.6","versions":["0.9.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:18:47+00:00","items":[{"type":"option","name":"wpseosms","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"sitemap.php:40"}]}

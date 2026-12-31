@@ -1,0 +1,1 @@
+[{"name":"ilj_limitincominglinks","match":"exact","plugins":["internal-links"]},{"name":"ilj_linkdefinition","match":"exact","plugins":["internal-links"]},{"name":"ilj_maxincominglinks","match":"exact","plugins":["internal-links"]}]

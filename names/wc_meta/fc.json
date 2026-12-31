@@ -1,0 +1,1 @@
+[{"name":"fc","match":"exact","plugins":["woocommerce-paynl-payment-methods"]},{"name":"fcpdf_order_item_*_coupon_code","match":"specific","plugins":["flexible-coupons"]},{"name":"fcpdf_order_item_*_coupon_id","match":"specific","plugins":["flexible-coupons"]}]

@@ -1,0 +1,1 @@
+[{"name":"_activitypub_remote_actor_id","match":"exact","plugins":["activitypub"]},{"name":"_activitypub_source_id_hash","match":"exact","plugins":["activitypub"]}]

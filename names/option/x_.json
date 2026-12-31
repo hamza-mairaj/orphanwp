@@ -1,0 +1,1 @@
+[{"name":"x-base-currency","match":"exact","plugins":["x-currency"]},{"name":"x-currency-currency-sort-ids","match":"exact","plugins":["x-currency"]},{"name":"x-currency-migrations","match":"exact","plugins":["x-currency"]},{"name":"x-currency-rates","match":"exact","plugins":["x-currency"]}]

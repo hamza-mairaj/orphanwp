@@ -1,0 +1,1 @@
+{"slug":"click-to-call-or-chat-buttons","title":"Click to Call or Chat Buttons","version":"1.6.0","versions":["1.6.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:59:56+00:00","items":[{"type":"option","name":"ctcocb","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"ctcocb.php:525"}]}

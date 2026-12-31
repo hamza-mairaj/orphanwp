@@ -1,0 +1,1 @@
+[{"name":"kustom_checkout_settings_page_config","match":"exact","plugins":["klarna-checkout-for-woocommerce"]},{"name":"kustom_customer_id_*","match":"specific","plugins":["klarna-checkout-for-woocommerce"]}]

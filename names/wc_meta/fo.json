@@ -1,0 +1,1 @@
+[{"name":"food_description","match":"exact","plugins":["woocommerce-germanized"]},{"name":"food_distributor","match":"exact","plugins":["woocommerce-germanized"]},{"name":"food_place_of_origin","match":"exact","plugins":["woocommerce-germanized"]}]

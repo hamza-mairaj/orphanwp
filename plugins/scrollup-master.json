@@ -1,0 +1,1 @@
+{"slug":"scrollup-master","title":"Scroll Back To Top Button","version":"2.9.0","versions":["2.9.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:13:41+00:00","items":[{"type":"option","name":"sis_scrooltotop_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"scrollup-master.php:184"}]}

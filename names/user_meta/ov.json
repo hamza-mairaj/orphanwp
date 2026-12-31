@@ -1,0 +1,1 @@
+[{"name":"overall_grade","match":"exact","plugins":["lifterlms"]},{"name":"overall_progress","match":"exact","plugins":["lifterlms"]}]

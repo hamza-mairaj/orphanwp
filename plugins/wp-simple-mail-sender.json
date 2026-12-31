@@ -1,0 +1,1 @@
+{"slug":"wp-simple-mail-sender","title":"WP Simple Mail Sender","version":"1.0.2","versions":["1.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:51:12+00:00","items":[{"type":"option","name":"wses-main-options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/class-wp-simple-mail-sender-admin.php:165"}]}

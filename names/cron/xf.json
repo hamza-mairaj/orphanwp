@@ -1,0 +1,1 @@
+[{"name":"xfgmc_cron_sborki","match":"exact","plugins":["xml-for-google-merchant-center"]},{"name":"xfgmc_cron_start_feed_creation","match":"exact","plugins":["xml-for-google-merchant-center"]}]

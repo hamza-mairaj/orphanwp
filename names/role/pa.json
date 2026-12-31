@@ -1,0 +1,1 @@
+[{"name":"parent","match":"exact","plugins":["wpschoolpress"]},{"name":"payer","match":"exact","plugins":["knit-pay","pronamic-ideal"]}]

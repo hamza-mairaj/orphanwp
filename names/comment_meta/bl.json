@@ -1,0 +1,1 @@
+[{"name":"blogger_author","match":"exact","plugins":["wordpress"]},{"name":"blogger_blog","match":"exact","plugins":["wordpress"]},{"name":"blogger_internal","match":"exact","plugins":["blogger-importer"]},{"name":"blogger_permalink","match":"exact","plugins":["wordpress"]}]

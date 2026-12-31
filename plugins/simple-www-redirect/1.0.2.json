@@ -1,0 +1,1 @@
+{"slug":"simple-www-redirect","title":"Simple WWW Redirect","version":"1.0.2","versions":["1.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:58:10+00:00","items":[{"type":"option","name":"swr_force_type","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"index.php:204"}]}

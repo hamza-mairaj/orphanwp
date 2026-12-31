@@ -1,0 +1,1 @@
+{"slug":"leadbooster-by-pipedrive","title":"LeadBooster Chatbot by Pipedrive","version":"1.1.1","versions":["1.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:09:16+00:00","items":[{"type":"option","name":"Pipedrive_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/admin.php:169"}]}

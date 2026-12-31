@@ -1,0 +1,1 @@
+[{"name":"QUICKPAY_PAYMENT_ID","match":"exact","plugins":["woocommerce-quickpay"]},{"name":"QUICKPAY_PAYMENT_LINK","match":"exact","plugins":["woocommerce-quickpay"]},{"name":"quantity","match":"exact","plugins":["flexible-quantity-measurement-price-calculator-for-woocommerce","woocommerce"]},{"name":"quote_request_notes","match":"exact","plugins":["tier-pricing-table"]}]

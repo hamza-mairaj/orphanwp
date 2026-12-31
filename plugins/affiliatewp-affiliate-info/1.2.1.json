@@ -1,0 +1,1 @@
+{"slug":"affiliatewp-affiliate-info","title":"AffiliateWP – Affiliate Info","version":"1.2.1","versions":["1.2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:38:20+00:00","items":[{"type":"option","name":"affwp_ai_version","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"affiliatewp-affiliate-info.php:133"}]}

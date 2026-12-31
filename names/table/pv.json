@@ -1,0 +1,1 @@
+[{"name":"pv_commission","match":"exact","plugins":["wc-vendors"]},{"name":"pvb_visitor_action_log","match":"exact","plugins":["proxy-vpn-blocker"]},{"name":"pvc_daily","match":"exact","plugins":["page-views-count"]},{"name":"pvc_total","match":"exact","plugins":["page-views-count"]}]

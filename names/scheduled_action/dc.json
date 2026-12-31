@@ -1,0 +1,1 @@
+[{"name":"dc_bkash_verify_payment","match":"exact","plugins":["woo-payment-bkash"]}]

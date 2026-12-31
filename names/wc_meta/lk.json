@@ -1,0 +1,1 @@
+[{"name":"lknWcRedeGooglePayOrderLogs","match":"exact","plugins":["woo-rede"]},{"name":"lknWcRedeOrderLogs","match":"exact","plugins":["woo-rede"]},{"name":"lkn_rede_data_format","match":"exact","plugins":["woo-rede"]},{"name":"lkn_rede_transaction_data","match":"exact","plugins":["woo-rede"]}]

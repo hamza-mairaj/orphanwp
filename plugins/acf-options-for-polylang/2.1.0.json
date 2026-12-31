@@ -1,0 +1,1 @@
+{"slug":"acf-options-for-polylang","title":"ACF Options for Polylang","version":"2.1.0","versions":["2.1.0"],"requires":["polylang"],"live_tested":false,"scanned_at":"2026-12-30T16:38:25+00:00","items":[{"type":"option","name":"bea_aofp_custom_*","match":"specific","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"classes/inheritance.php:113"}]}

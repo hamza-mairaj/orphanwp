@@ -1,0 +1,1 @@
+{"slug":"wp-cron-control","title":"WP-Cron Control","version":"0.7.1","versions":["0.7.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:35:37+00:00","items":[{"type":"option","name":"wpcroncontrol_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wp-cron-control.php:140"}]}

@@ -1,0 +1,1 @@
+{"slug":"gravityformscli","title":"Gravity Forms CLI Add-On","version":"1.9.1","versions":["1.9.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:30:32+00:00","items":[{"type":"option","name":"rg_gforms_key","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/class-gf-cli-root.php:346"}]}

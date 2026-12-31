@@ -1,0 +1,1 @@
+[{"name":"fkmcp_allow_writes","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]},{"name":"fkmcp_connected","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]},{"name":"fkmcp_last_test","match":"exact","plugins":["funnel-builder","wp-marketing-automations"]}]

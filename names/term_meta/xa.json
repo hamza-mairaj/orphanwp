@@ -1,0 +1,1 @@
+[{"name":"XAGIO_SEO_DESCRIPTION","match":"exact","plugins":["xagio-seo"]},{"name":"XAGIO_SEO_ROBOTS","match":"exact","plugins":["xagio-seo"]},{"name":"XAGIO_SEO_SCHEMA_DATA","match":"exact","plugins":["xagio-seo"]},{"name":"XAGIO_SEO_SCHEMA_META","match":"exact","plugins":["xagio-seo"]},{"name":"XAGIO_SEO_TITLE","match":"exact","plugins":["xagio-seo"]}]

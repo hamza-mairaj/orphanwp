@@ -1,0 +1,1 @@
+[{"name":"lc_avoid_notice","match":"exact","plugins":["loan-calculator-wp"]},{"name":"lc_rating_notice","match":"exact","plugins":["loan-calculator-wp"]}]

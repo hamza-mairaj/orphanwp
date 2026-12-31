@@ -1,0 +1,1 @@
+{"slug":"thumbnail-crop-position","title":"Thumbnail Crop Position","version":"1.3","versions":["1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:30:28+00:00","items":[{"type":"option","name":"thumb_crop_position_option","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"class-thumbnail-crop-position.php:48"}]}

@@ -1,0 +1,1 @@
+[{"name":"oauth1_access_*","match":"specific","plugins":["rest-api-oauth1"]},{"name":"oauth1_request_*","match":"specific","plugins":["rest-api-oauth1"]},{"name":"oauth_token","match":"exact","plugins":["wp-to-twitter"]},{"name":"oauth_token_secret","match":"exact","plugins":["wp-to-twitter"]}]

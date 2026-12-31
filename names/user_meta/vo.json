@@ -1,0 +1,1 @@
+[{"name":"vouchers_per_page","match":"exact","plugins":["gift-voucher"]},{"name":"voxel:plan","match":"exact","plugins":["suretriggers"]},{"name":"voxel:test_plan","match":"exact","plugins":["suretriggers"]}]

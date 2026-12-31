@@ -1,0 +1,1 @@
+{"slug":"api-key-for-google-maps","title":"API KEY for Google Maps","version":"1.2.17","versions":["1.2.17"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:59:04+00:00","items":[{"type":"option","name":"rgmk_google_map_api_key","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"api-key-for-google-maps.php:242"}]}

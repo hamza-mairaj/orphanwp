@@ -1,0 +1,1 @@
+{"slug":"recaptcha-for-mw-wp-form","title":"reCAPTCHA for MW WP Form","version":"1.1.9","versions":["1.1.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:01:01+00:00","items":[{"type":"option","name":"mwfrv3","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"recaptcha-for-mw-wp-form.php:88"}]}

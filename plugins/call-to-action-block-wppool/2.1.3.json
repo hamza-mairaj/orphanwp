@@ -1,0 +1,1 @@
+{"slug":"call-to-action-block-wppool","title":"Call to Action Block by WPPOOL","version":"2.1.3","versions":["2.1.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:01:24+00:00","items":[{"type":"option","name":"cta_gutenberg_version","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"init.php:107"}]}

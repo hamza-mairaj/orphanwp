@@ -1,0 +1,1 @@
+[{"name":"wwp_customer_import_batch","match":"exact","plugins":["woocommerce-wholesale-prices"]},{"name":"wwp_customer_import_cleanup","match":"exact","plugins":["woocommerce-wholesale-prices"]},{"name":"wwp_migrate_variable_price_range","match":"exact","plugins":["woocommerce-wholesale-prices"]}]

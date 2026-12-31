@@ -1,0 +1,1 @@
+[{"name":"mc-event-access","match":"exact","plugins":["my-calendar"]},{"name":"mc-event-category","match":"exact","plugins":["my-calendar"]},{"name":"mc-location-access","match":"exact","plugins":["my-calendar"]}]

@@ -1,0 +1,1 @@
+[{"name":"e_events","match":"exact","plugins":["elementor"]},{"name":"e_fw_slider","match":"exact","plugins":["full-width-responsive-slider-wp"]},{"name":"e_portfolio","match":"exact","plugins":["responsive-filterable-portfolio"]}]

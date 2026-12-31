@@ -1,0 +1,1 @@
+[{"name":"swcfpc_*","match":"vague","plugins":["wp-cloudflare-page-cache"]},{"name":"swish_process_order_retry","match":"exact","plugins":["woo-swish-e-commerce"]},{"name":"swish_retrieve_payment_info","match":"exact","plugins":["woo-swish-e-commerce"]},{"name":"swish_retrieve_payment_info_delayed","match":"exact","plugins":["woo-swish-e-commerce"]}]

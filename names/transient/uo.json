@@ -1,0 +1,1 @@
+[{"name":"uo_2fa_attempts_*","match":"specific","plugins":["uncanny-learndash-toolkit"]},{"name":"uo_toolkit_menu_icon_data_uri","match":"exact","plugins":["uncanny-learndash-toolkit"]}]

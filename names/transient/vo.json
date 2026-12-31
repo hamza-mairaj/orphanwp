@@ -1,0 +1,1 @@
+[{"name":"vod_last_import","match":"exact","plugins":["vod-infomaniak"]},{"name":"void_categories","match":"exact","plugins":["void-elementor-post-grid-addon-for-elementor-page-builder"]},{"name":"void_grid_image_size","match":"exact","plugins":["void-elementor-post-grid-addon-for-elementor-page-builder"]}]

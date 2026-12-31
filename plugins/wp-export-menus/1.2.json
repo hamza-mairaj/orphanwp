@@ -1,0 +1,1 @@
+{"slug":"wp-export-menus","title":"Export WordPress Menus","version":"1.2","versions":["1.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:17:18+00:00","items":[{"type":"option","name":"wem_version","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wp-export-menus.php:453"}]}

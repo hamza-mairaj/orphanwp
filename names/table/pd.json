@@ -1,0 +1,1 @@
+[{"name":"pda_passwords","match":"exact","plugins":["password-protect-page"]},{"name":"pdfposter_presets","match":"exact","plugins":["pdf-poster"]},{"name":"pdfposter_stats","match":"exact","plugins":["pdf-poster"]}]

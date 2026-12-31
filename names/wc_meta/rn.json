@@ -1,0 +1,1 @@
+[{"name":"rn_entry","match":"exact","plugins":["additional-product-fields-for-woocommerce"]},{"name":"rn_line_items","match":"exact","plugins":["additional-product-fields-for-woocommerce"]},{"name":"rn_options","match":"exact","plugins":["additional-product-fields-for-woocommerce"]},{"name":"rn_tax_percentage","match":"exact","plugins":["woo-pdf-invoice-builder"]}]

@@ -1,0 +1,1 @@
+[{"name":"av_facturare","match":"exact","plugins":["facturare-persoana-fizica-sau-juridica"]},{"name":"av_shipping_facturare","match":"exact","plugins":["facturare-persoana-fizica-sau-juridica"]}]

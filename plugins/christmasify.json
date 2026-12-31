@@ -1,0 +1,1 @@
+{"slug":"christmasify","title":"Christmasify!","version":"1.5.9","versions":["1.5.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:14:25+00:00","items":[{"type":"option","name":"cf_christmasify_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/class-cf-christmasification-settings.php:48"}]}

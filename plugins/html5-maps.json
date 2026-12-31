@@ -1,0 +1,1 @@
+{"slug":"html5-maps","title":"HTML5 Maps","version":"1.7.2.2","versions":["1.7.2.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:43:20+00:00","items":[{"type":"option","name":"freehtml5map_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"off","location":"freehtmlmap.php:467"}]}

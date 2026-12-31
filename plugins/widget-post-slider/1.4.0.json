@@ -1,0 +1,1 @@
+{"slug":"widget-post-slider","title":"Widget Post Slider","version":"1.4.0","versions":["1.4.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:11:23+00:00","items":[{"type":"option","name":"widget_sp_widget_post_slider","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/class-sp-widget-post-slider.php:40"}]}

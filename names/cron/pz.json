@@ -1,0 +1,1 @@
+[{"name":"pz_linkcard_alive","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_linkcard_check","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_linkcard_click_cleanup","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_linkcard_get","match":"exact","plugins":["pz-linkcard"]}]

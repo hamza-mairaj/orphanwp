@@ -1,0 +1,1 @@
+[{"name":"bt_ipay_retry_order_update","match":"exact","plugins":["bt-ipay-payments"]}]

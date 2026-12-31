@@ -1,0 +1,1 @@
+{"slug":"sitewide-notice-wp","title":"Sitewide Notice WP","version":"2.4.2","versions":["2.4.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:45:19+00:00","items":[{"type":"option","name":"swnza_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"sitewide-notice-settings.php:129"}]}

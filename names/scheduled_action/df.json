@@ -1,0 +1,1 @@
+[{"name":"dfrapi_as_*","match":"specific","plugins":["datafeedr-api"]}]

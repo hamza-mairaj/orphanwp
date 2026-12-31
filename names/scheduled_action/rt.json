@@ -1,0 +1,1 @@
+[{"name":"rtcl/import/google_run","match":"exact","plugins":["classified-listing"]},{"name":"rtcl/import/rss_sync","match":"exact","plugins":["classified-listing"]}]

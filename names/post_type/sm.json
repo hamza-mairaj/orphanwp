@@ -1,0 +1,1 @@
+[{"name":"sm-masonry-layout","match":"exact","plugins":["simple-masonry-layout"]},{"name":"smart-custom-fields","match":"exact","plugins":["smart-custom-fields"]},{"name":"smartblock","match":"exact","plugins":["smart-wysiwyg-blocks-of-content"]},{"name":"sms-alert","match":"exact","plugins":["sms-alert"]}]

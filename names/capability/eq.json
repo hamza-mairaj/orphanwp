@@ -1,0 +1,1 @@
+[{"name":"eqw_pdf_check","match":"exact","plugins":["equalweb"]},{"name":"eqw_pdf_remediate","match":"exact","plugins":["equalweb"]},{"name":"eqw_pdf_replace","match":"exact","plugins":["equalweb"]},{"name":"eqw_pdf_view","match":"exact","plugins":["equalweb"]},{"name":"eqw_pdf_view_all","match":"exact","plugins":["equalweb"]}]

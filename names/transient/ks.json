@@ -1,0 +1,1 @@
+[{"name":"kss_data_*","match":"vague","plugins":["klarna-checkout-for-woocommerce"]},{"name":"kss_override_data_*","match":"specific","plugins":["klarna-checkout-for-woocommerce"]}]

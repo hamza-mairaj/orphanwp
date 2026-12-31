@@ -1,0 +1,1 @@
+[{"name":"qnap_storage_cleanup","match":"exact","plugins":["qnap-nas-backup"]}]

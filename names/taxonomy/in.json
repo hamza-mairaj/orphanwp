@@ -1,0 +1,1 @@
+[{"name":"invoice_status","match":"exact","plugins":["sliced-invoices"]}]

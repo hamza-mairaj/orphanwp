@@ -1,0 +1,1 @@
+[{"name":"al_product-attributes","match":"exact","plugins":["ecommerce-product-catalog"]},{"name":"al_product-cat","match":"exact","plugins":["ecommerce-product-catalog","post-type-x"]},{"name":"alarmierungsart","match":"exact","plugins":["einsatzverwaltung"]}]

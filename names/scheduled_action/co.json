@@ -1,0 +1,1 @@
+[{"name":"con_process_rules_batch","match":"exact","plugins":["custom-order-numbers-for-woocommerce"]},{"name":"con_renumerate_batch","match":"exact","plugins":["custom-order-numbers-for-woocommerce"]},{"name":"conveythis_warm_email","match":"exact","plugins":["conveythis-translate"]}]

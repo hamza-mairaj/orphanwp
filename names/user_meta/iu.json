@@ -1,0 +1,1 @@
+[{"name":"{prefix}iufsr:*","match":"vague","plugins":["index-wp-users-for-speed"]},{"name":"{prefix}iufsr:administrator","match":"exact","plugins":["index-wp-users-for-speed"]}]

@@ -1,0 +1,1 @@
+[{"name":"404_to_301_logs","match":"exact","plugins":["404-to-301"]},{"name":"404_to_301_redirects","match":"exact","plugins":["404-to-301"]}]

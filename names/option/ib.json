@@ -1,0 +1,1 @@
+[{"name":"ibbac_settings","match":"exact","plugins":["insert-blocks-before-or-after-posts-content"]},{"name":"ibtana_template_type_children","match":"exact","plugins":["ibtana-visual-editor"]}]

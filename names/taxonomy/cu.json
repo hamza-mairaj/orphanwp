@@ -1,0 +1,1 @@
+[{"name":"cuar_log_event_type","match":"exact","plugins":["customer-area"]},{"name":"cuar_private_file_category","match":"exact","plugins":["customer-area"]},{"name":"cuar_private_page_category","match":"exact","plugins":["customer-area"]},{"name":"cuisine","match":"exact","plugins":["tasty-recipes-lite"]}]

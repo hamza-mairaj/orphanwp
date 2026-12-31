@@ -1,0 +1,1 @@
+{"slug":"wp-last-login","title":"WP Last Login","version":"12","versions":["12"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:46:12+00:00","items":[{"type":"user_meta","name":"wp-last-login","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":null,"location":"wp-last-login.php:41"}]}

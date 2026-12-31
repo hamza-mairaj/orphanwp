@@ -1,0 +1,1 @@
+[{"name":"lzb_db_version","match":"exact","plugins":["lazy-blocks"]},{"name":"lzb_dummy_added","match":"exact","plugins":["lazy-blocks"]},{"name":"lzb_field_group_owner_*","match":"specific","plugins":["lazy-blocks"]}]

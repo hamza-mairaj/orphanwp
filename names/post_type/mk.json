@@ -1,0 +1,1 @@
+[{"name":"mkl_global_layer","match":"exact","plugins":["product-configurator-for-woocommerce"]},{"name":"mkl_pc_global_config","match":"exact","plugins":["product-configurator-for-woocommerce"]},{"name":"mkl_pc_quote","match":"exact","plugins":["product-configurator-for-woocommerce"]}]

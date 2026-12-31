@@ -1,0 +1,1 @@
+[{"name":"pgbf_pro_migrate_product_batch","match":"exact","plugins":["checkout-fees-for-woocommerce"]},{"name":"pgbf_pro_migrate_single_product","match":"exact","plugins":["checkout-fees-for-woocommerce"]}]

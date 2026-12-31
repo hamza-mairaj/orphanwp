@@ -1,0 +1,1 @@
+{"slug":"bootstrap-modals","title":"Bootstrap Modals","version":"1.3.3","versions":["1.3.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:43:26+00:00","items":[{"type":"option","name":"bootstrap_modal_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"modal.php:121"}]}

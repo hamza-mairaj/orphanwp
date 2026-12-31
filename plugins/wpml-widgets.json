@@ -1,0 +1,1 @@
+{"slug":"wpml-widgets","title":"WPML Widgets","version":"1.0.6","versions":["1.0.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:20:57+00:00","items":[{"type":"option","name":"ignore_wpml_widgets_nag","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wpml-widgets.php:201"}]}

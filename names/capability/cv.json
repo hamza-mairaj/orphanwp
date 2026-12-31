@@ -1,0 +1,1 @@
+[{"name":"cvm_automatic_import","match":"exact","plugins":["codeflavors-vimeo-video-post-lite"]},{"name":"cvm_manual_import","match":"exact","plugins":["codeflavors-vimeo-video-post-lite"]}]

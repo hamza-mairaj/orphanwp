@@ -1,0 +1,1 @@
+[{"name":"bbpress_notify_bg_reply","match":"exact","plugins":["bbpress-notify-nospam"]},{"name":"bbpress_notify_bg_topic","match":"exact","plugins":["bbpress-notify-nospam"]}]

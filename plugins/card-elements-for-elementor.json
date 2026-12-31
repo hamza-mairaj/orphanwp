@@ -1,0 +1,1 @@
+{"slug":"card-elements-for-elementor","title":"Card Elements for Elementor","version":"2.1","versions":["2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:35:04+00:00","items":[{"type":"option","name":"card_elements_reviews","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"card-elements-for-elementor.php:341"}]}

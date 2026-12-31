@@ -1,0 +1,1 @@
+[{"name":"etn_coupon_redemptions","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_coupons","match":"exact","plugins":["wp-event-solution"]},{"name":"etn_ticket_sales_summary","match":"exact","plugins":["wp-event-solution"]},{"name":"etracker_logging","match":"exact","plugins":["etracker"]},{"name":"etracker_reporting_data","match":"exact","plugins":["etracker"]}]

@@ -1,0 +1,1 @@
+[{"name":"fl_asst_label","match":"exact","plugins":["assistant"]},{"name":"flamingo_contact_tag","match":"exact","plugins":["flamingo"]},{"name":"flamingo_inbound_channel","match":"exact","plugins":["flamingo"]},{"name":"flipbook_category","match":"exact","plugins":["pdf-generator-for-wp"]}]

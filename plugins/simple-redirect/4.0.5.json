@@ -1,0 +1,1 @@
+{"slug":"simple-redirect","title":"Redirect","version":"4.0.5","versions":["4.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:36:06+00:00","items":[{"type":"post_meta","name":"gos_simple_redirect","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"simple-redirect.php:224"}]}

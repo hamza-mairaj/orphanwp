@@ -1,0 +1,1 @@
+[{"name":"omnisend_contact_cache","match":"exact","plugins":["omnisend-connect"]},{"name":"omnisend_logs","match":"exact","plugins":["omnisend-connect"]}]

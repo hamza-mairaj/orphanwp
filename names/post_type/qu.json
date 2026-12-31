@@ -1,0 +1,1 @@
+[{"name":"quantity-rule","match":"exact","plugins":["quantities-and-units-for-woocommerce"]},{"name":"question","match":"exact","plugins":["sensei-lms","wordpress-faq-manager"]},{"name":"quill_forms","match":"exact","plugins":["quillforms"]},{"name":"quiz","match":"exact","plugins":["sensei-lms"]},{"name":"quote","match":"exact","plugins":["quotes-and-tips"]}]

@@ -1,0 +1,1 @@
+[{"name":"spam_*","match":"vague","plugins":["wp-simple-firewall"]}]

@@ -1,0 +1,1 @@
+{"slug":"fd-footnotes","title":"FD Footnotes Plugin","version":"1.36","versions":["1.36"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:30:06+00:00","items":[{"type":"option","name":"fdfootnote","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"fdfootnotes.php:77"}]}

@@ -1,0 +1,1 @@
+{"slug":"persian-font","title":"راست‌چین‌سازی و فونت‌های فارسی","version":"2.5.7","versions":["2.5.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:00:42+00:00","items":[{"type":"option","name":"persian-font","match":"exact","in_code":false,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/PersianFont/class-persian-font.php:181"}]}

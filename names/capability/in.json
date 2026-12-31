@@ -1,0 +1,1 @@
+[{"name":"install_plugins","match":"exact","plugins":["wordpress"]},{"name":"install_recommended_h5p_libraries","match":"exact","plugins":["h5p"]},{"name":"install_themes","match":"exact","plugins":["wordpress"]},{"name":"invoke_force_refresh","match":"exact","plugins":["force-refresh"]}]

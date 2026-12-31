@@ -1,0 +1,1 @@
+[{"name":"sjb_enable_single_page_app_features","match":"exact","plugins":["simple-job-board"]},{"name":"sjb_enable_single_page_app_fields","match":"exact","plugins":["simple-job-board"]},{"name":"sjb_jobapp_status","match":"exact","plugins":["simple-job-board"]}]

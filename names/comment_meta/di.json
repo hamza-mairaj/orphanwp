@@ -1,0 +1,1 @@
+[{"name":"Dislikes","match":"exact","plugins":["likebtn-like-button"]},{"name":"dismissed_wp_pointers","match":"exact","plugins":["wordpress"]}]

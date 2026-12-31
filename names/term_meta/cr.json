@@ -1,0 +1,1 @@
+[{"name":"crawlwp_last_update","match":"exact","plugins":["mihdan-index-now"]},{"name":"created_by","match":"exact","plugins":["folders"]},{"name":"created_date_gmt","match":"exact","plugins":["amp"]},{"name":"creation_date","match":"exact","plugins":["tainacan"]},{"name":"credits","match":"exact","plugins":["sunshine-photo-cart"]}]

@@ -1,0 +1,1 @@
+[{"name":"sv_wp_background_job_cron","match":"exact","plugins":["woocommerce-square"]},{"name":"svi_core_sync_bulk_batch","match":"exact","plugins":["smart-variations-images"]},{"name":"svi_mirror_sync_batch","match":"exact","plugins":["smart-variations-images"]}]

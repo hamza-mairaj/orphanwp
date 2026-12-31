@@ -1,0 +1,1 @@
+[{"name":"onelogin_saml_assertions","match":"exact","plugins":["onelogin-saml-sso"]}]

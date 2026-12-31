@@ -1,0 +1,1 @@
+[{"name":"hcap_cleanup_events_trash","match":"exact","plugins":["hcaptcha-for-forms-and-more"]},{"name":"hcap_update_disposable_email_blocklist","match":"exact","plugins":["hcaptcha-for-forms-and-more"]},{"name":"hcap_update_maxmind_db","match":"exact","plugins":["hcaptcha-for-forms-and-more"]}]

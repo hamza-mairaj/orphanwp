@@ -1,0 +1,1 @@
+[{"name":"mtphr_post_duplicator_notice_dismissed_","match":"exact","plugins":["post-duplicator"]},{"name":"mtphr_post_duplicator_notice_dismissed_*","match":"specific","plugins":["post-duplicator"]}]

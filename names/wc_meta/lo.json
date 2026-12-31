@@ -1,0 +1,1 @@
+[{"name":"load","match":"exact","plugins":["woocommerce-square"]},{"name":"localInvoiceId","match":"exact","plugins":["parsigate"]},{"name":"longitude","match":"exact","plugins":["shiptastic-for-woocommerce"]},{"name":"loyalty_free_product","match":"exact","plugins":["wployalty"]}]

@@ -1,0 +1,1 @@
+[{"name":"gd-security-headers-standard","match":"exact","plugins":["gd-security-headers"]},{"name":"gdrts_standard","match":"exact","plugins":["gd-rating-system"]}]

@@ -1,0 +1,1 @@
+[{"name":"xirki_gfonts_*","match":"specific","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]},{"name":"xirki_googlefonts_cache","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]}]

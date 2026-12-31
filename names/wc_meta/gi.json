@@ -1,0 +1,1 @@
+[{"name":"gift_set","match":"exact","plugins":["ithemeland-free-gifts-for-woo"]},{"name":"gifting#order","match":"exact","plugins":["woo-gift-cards-lite"]}]

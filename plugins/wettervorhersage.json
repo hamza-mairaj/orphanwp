@@ -1,0 +1,1 @@
+{"slug":"wettervorhersage","title":"Wettervorhersage","version":"1.0.0","versions":["1.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:00:27+00:00","items":[{"type":"option","name":"widget_wettervorhersage_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wettervorhersage.php:92"}]}

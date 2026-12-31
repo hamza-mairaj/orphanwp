@@ -1,0 +1,1 @@
+[{"name":"ba_*","match":"vague","plugins":["ba-book-everything"]},{"name":"ba_features","match":"exact","plugins":["ba-book-everything"]},{"name":"bafg_gallery","match":"exact","plugins":["beaf-before-and-after-gallery"]}]

@@ -1,0 +1,1 @@
+[{"name":"oauth_provider","match":"exact","plugins":["login-with-google"]},{"name":"oauth_token","match":"exact","plugins":["wp-to-twitter"]},{"name":"oauth_token_secret","match":"exact","plugins":["wp-to-twitter"]},{"name":"oauth_user","match":"exact","plugins":["login-with-google"]}]

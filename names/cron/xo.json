@@ -1,0 +1,1 @@
+[{"name":"xo_security_optimize_table","match":"exact","plugins":["xo-security"]},{"name":"xoo_wl_cron_fetch_old_waitlist","match":"exact","plugins":["waitlist-woocommerce"]},{"name":"xoo_wl_cron_send_back_in_stock_email_for_product","match":"exact","plugins":["waitlist-woocommerce"]},{"name":"xoo_wl_test_cron","match":"exact","plugins":["waitlist-woocommerce"]}]

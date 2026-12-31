@@ -1,0 +1,1 @@
+[{"name":"cwg_bis_subscribers_last_seen","match":"exact","plugins":["back-in-stock-notifier-for-woocommerce"]},{"name":"cwginstock_addons_banner_dismissed","match":"exact","plugins":["back-in-stock-notifier-for-woocommerce"]},{"name":"cwp_relation_*","match":"specific","plugins":["cubewp-framework"]},{"name":"cwp_save_user_post","match":"exact","plugins":["cubewp-framework"]}]

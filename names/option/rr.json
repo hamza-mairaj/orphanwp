@@ -1,0 +1,1 @@
+[{"name":"rrp_enabled_plugin","match":"exact","plugins":["ns-remove-related-products-for-woocommerce"]},{"name":"rrpw_reviews_installed_on","match":"exact","plugins":["ns-remove-related-products-for-woocommerce"]},{"name":"rrrlgvwr_options","match":"exact","plugins":["error-log-viewer"]}]

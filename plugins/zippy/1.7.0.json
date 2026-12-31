@@ -1,0 +1,1 @@
+{"slug":"zippy","title":"Zippy","version":"1.7.0","versions":["1.7.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:43:34+00:00","items":[{"type":"transient","name":"zippy_admin_notices_*","match":"specific","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"ZippyCore.php:1295"}]}

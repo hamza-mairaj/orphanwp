@@ -1,0 +1,1 @@
+[{"name":"nq_ac_*","match":"vague","plugins":["wc-messaging"]},{"name":"nq_recovered_*","match":"specific","plugins":["wc-messaging"]}]

@@ -1,0 +1,1 @@
+{"slug":"convertbox-auto-embed","title":"ConvertBox Auto Embed WordPress plugin","version":"1.1.2","versions":["1.1.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:32:17+00:00","items":[{"type":"option","name":"convbox_embed_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"convert-box-plugin.php:64"}]}

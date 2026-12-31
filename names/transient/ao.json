@@ -1,0 +1,1 @@
+[{"name":"ao3_ccss_explain","match":"exact","plugins":["autoptimize"]},{"name":"ao_ccss_cronwarning","match":"exact","plugins":["autoptimize"]},{"name":"ao_ccss_explain","match":"exact","plugins":["autoptimize"]},{"name":"aol_transcript_migration_lock","match":"exact","plugins":["apply-online"]},{"name":"aopro_explain","match":"exact","plugins":["autoptimize"]}]

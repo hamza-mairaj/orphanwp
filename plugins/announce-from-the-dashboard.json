@@ -1,0 +1,1 @@
+{"slug":"announce-from-the-dashboard","title":"Announce from the Dashboard","version":"1.5.3","versions":["1.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:43:18+00:00","items":[{"type":"option","name":"announce_from_the_dashboard","match":"exact","in_code":false,"seen_live":true,"left_behind":true,"autoload":"auto","location":null}]}

@@ -1,0 +1,1 @@
+[{"name":"sp_event_manager","match":"exact","plugins":["sportspress"]},{"name":"sp_league_manager","match":"exact","plugins":["sportspress"]},{"name":"sp_player","match":"exact","plugins":["sportspress"]},{"name":"sp_staff","match":"exact","plugins":["sportspress"]},{"name":"sp_team_manager","match":"exact","plugins":["sportspress"]}]

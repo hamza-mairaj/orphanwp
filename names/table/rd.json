@@ -1,0 +1,1 @@
+[{"name":"rdcfe_migrations","match":"exact","plugins":["rox-dynamic-cpt-fields-engine"]},{"name":"rdcfe_relations","match":"exact","plugins":["rox-dynamic-cpt-fields-engine"]},{"name":"rdcfe_snapshots","match":"exact","plugins":["rox-dynamic-cpt-fields-engine"]}]

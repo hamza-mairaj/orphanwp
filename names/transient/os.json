@@ -1,0 +1,1 @@
+[{"name":"osm_route_*","match":"specific","plugins":["osm-map-elementor"]},{"name":"osm_route_*_lock","match":"specific","plugins":["osm-map-elementor"]},{"name":"oss_reports_counts","match":"exact","plugins":["one-stop-shop-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"ig_campaign","match":"exact","plugins":["icegram"]},{"name":"ig_es_campaign","match":"exact","plugins":["email-subscribers"]},{"name":"ig_message","match":"exact","plugins":["icegram"]}]

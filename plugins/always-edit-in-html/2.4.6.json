@@ -1,0 +1,1 @@
+{"slug":"always-edit-in-html","title":"Always Edit In HTML","version":"2.4.6","versions":["2.4.6"],"requires":["classic-editor"],"live_tested":true,"scanned_at":"2026-12-30T23:18:11+00:00","items":[{"type":"post_meta","name":"editInHTML","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"always-edit-in-html.php:162"}]}

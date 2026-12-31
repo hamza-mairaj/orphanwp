@@ -1,0 +1,1 @@
+[{"name":"wc_author","match":"exact","plugins":["usc-e-shop"]},{"name":"wc_management","match":"exact","plugins":["usc-e-shop"]},{"name":"wc_shipstation_api","match":"exact","plugins":["woocommerce-shipstation-integration"]},{"name":"wcfm_vendor","match":"exact","plugins":["wc-frontend-manager","wc-multivendor-marketplace","wc-multivendor-membership"]}]

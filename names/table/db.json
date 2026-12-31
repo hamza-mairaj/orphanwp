@@ -1,0 +1,1 @@
+[{"name":"db7_forms","match":"exact","plugins":["contact-form-cfdb7"]},{"name":"dbclnr_fake_table","match":"exact","plugins":["database-cleaner"]}]

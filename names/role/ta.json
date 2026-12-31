@@ -1,0 +1,1 @@
+[{"name":"tainacan-*","match":"specific","plugins":["tainacan"]},{"name":"tainacan-administrator","match":"exact","plugins":["tainacan"]},{"name":"tainacan-author","match":"exact","plugins":["tainacan"]},{"name":"tainacan-editor","match":"exact","plugins":["tainacan"]}]

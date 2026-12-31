@@ -1,0 +1,1 @@
+{"slug":"query-filter","title":"Query Filter","version":"0.0.2","versions":["0.0.2"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T19:50:15+00:00","items":[{"type":"option","name":"widget_j_query_filter_widget","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/JQueryFilterWidget.php:5"}]}

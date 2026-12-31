@@ -1,0 +1,1 @@
+{"slug":"genesis-footer-builder","title":"Genesis Footer Builder","version":"1.3.5","versions":["1.3.5"],"requires":[],"live_tested":false,"scanned_at":"2026-12-30T23:28:55+00:00","items":[{"type":"option","name":"genesis-footer-builder","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin/gfb-update.php:18"}]}

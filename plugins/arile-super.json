@@ -1,0 +1,1 @@
+{"slug":"arile-super","title":"Arile Super","version":"2.0","versions":["2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:29:08+00:00","items":[{"type":"option","name":"fresh_site_activate","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/arile-super-activator.php:39"}]}

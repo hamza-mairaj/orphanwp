@@ -1,0 +1,1 @@
+[{"name":"mihdan-index-now__clear-log","match":"exact","plugins":["mihdan-index-now"]},{"name":"mint_send_usage_report","match":"exact","plugins":["mail-mint"]}]

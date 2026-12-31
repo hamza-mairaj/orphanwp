@@ -1,0 +1,1 @@
+{"slug":"blob-mimes","title":"Lord of the Files: Enhanced Upload Security","version":"1.5.0","versions":["1.5.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:43:12+00:00","items":[{"type":"option","name":"lotf_cleanup","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"on","location":"lib/blobfolio/wp/bm/admin.php:127"}]}

@@ -1,0 +1,1 @@
+[{"name":"hp_display_areas","match":"exact","plugins":["hivepress"]},{"name":"hp_display_format","match":"exact","plugins":["hivepress"]},{"name":"hp_edit_field_type","match":"exact","plugins":["hivepress"]},{"name":"hp_search_field_type","match":"exact","plugins":["hivepress"]},{"name":"hpt_headertitle","match":"exact","plugins":["hide-page-and-post-title"]}]

@@ -1,0 +1,1 @@
+[{"name":"pg_notification_added","match":"exact","plugins":["profilegrid-user-profiles-groups-and-communities"]},{"name":"pgc_sgb_lightbox_settings","match":"exact","plugins":["simply-gallery-block"]},{"name":"pgc_sgb_link","match":"exact","plugins":["simply-gallery-block"]},{"name":"pgc_sgb_tag","match":"exact","plugins":["simply-gallery-block"]}]

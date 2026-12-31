@@ -1,0 +1,1 @@
+{"slug":"slick-slider","title":"Slick Slider","version":"0.5.3","versions":["0.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:40:37+00:00","items":[{"type":"option","name":"slick-slider","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"inc/class-options.php:92"}]}

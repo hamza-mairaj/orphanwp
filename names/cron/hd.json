@@ -1,0 +1,1 @@
+[{"name":"hdd_cache_cron","match":"exact","plugins":["cachify"]},{"name":"hdi_import_image_sizes","match":"exact","plugins":["hashthemes-demo-importer"]}]

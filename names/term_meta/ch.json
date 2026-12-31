@@ -1,0 +1,1 @@
+[{"name":"chapter-image-id","match":"exact","plugins":["toocheke-companion"]},{"name":"chapter-order","match":"exact","plugins":["toocheke-companion"]},{"name":"character-image-id","match":"exact","plugins":["toocheke-companion"]},{"name":"character-order","match":"exact","plugins":["toocheke-companion"]}]

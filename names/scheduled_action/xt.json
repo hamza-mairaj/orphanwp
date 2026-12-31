@@ -1,0 +1,1 @@
+[{"name":"xtfw_events_rollup","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]},{"name":"xtfw_send_email","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]},{"name":"xtfw_service_mail","match":"exact","plugins":["woo-floating-cart-lite","xt-woo-ajax-add-to-cart"]}]

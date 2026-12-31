@@ -1,0 +1,1 @@
+{"slug":"styleguide","title":"Styleguide – Custom Fonts and Colors","version":"1.8.1","versions":["1.8.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:56:36+00:00","items":[{"type":"option","name":"styleguide_character_set","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/class.styleguide.php:591"}]}

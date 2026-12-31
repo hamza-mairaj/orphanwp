@@ -1,0 +1,1 @@
+[{"name":"wholesalex_customer_import_job_expire","match":"exact","plugins":["wholesalex"]},{"name":"wholesalex_dynamic_import_expire","match":"exact","plugins":["wholesalex"]},{"name":"whp_maybe_cancel_order","match":"exact","plugins":["wp-helper-lite"]},{"name":"whp_task_hook","match":"exact","plugins":["wp-security-hardening"]}]

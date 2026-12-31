@@ -1,0 +1,1 @@
+{"slug":"storefront-footer-bar","title":"Storefront Footer Bar","version":"1.0.4","versions":["1.0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:27:34+00:00","items":[{"type":"option","name":"storefront-footer-bar-version","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"storefront-footer-bar.php:166"}]}

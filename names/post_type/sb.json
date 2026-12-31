@@ -1,0 +1,1 @@
+[{"name":"sbr_review_alert","match":"exact","plugins":["reviews-feed"]},{"name":"sbr_trust_badge","match":"exact","plugins":["reviews-feed"]},{"name":"sbss_email_log","match":"exact","plugins":["simple-smtp"]}]

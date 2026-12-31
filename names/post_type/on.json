@@ -1,0 +1,1 @@
+[{"name":"onepage-docs","match":"exact","plugins":["eazydocs"]},{"name":"ontrapage","match":"exact","plugins":["ontrapages"]}]

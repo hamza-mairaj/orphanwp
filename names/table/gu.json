@@ -1,0 +1,1 @@
+[{"name":"gutenaforms","match":"exact","plugins":["gutena-forms"]},{"name":"gutenaforms_entries","match":"exact","plugins":["gutena-forms"]},{"name":"gutenaforms_field_value","match":"exact","plugins":["gutena-forms"]},{"name":"gutenaforms_meta","match":"exact","plugins":["gutena-forms"]}]

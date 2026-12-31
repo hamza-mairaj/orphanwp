@@ -1,0 +1,1 @@
+{"slug":"wp-theme-plugin-download","title":"WP Theme Plugin Download","version":"2.0.0","versions":["2.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:10:49+00:00","items":[{"type":"option","name":"ab_wtpd_export_history","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"wp-theme-plugin-download.php:566"}]}

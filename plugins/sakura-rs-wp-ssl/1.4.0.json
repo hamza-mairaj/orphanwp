@@ -1,0 +1,1 @@
+{"slug":"sakura-rs-wp-ssl","title":"Easy SSL Plugin for SAKURA Rental Server","version":"1.4.0","versions":["1.4.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T15:45:54+00:00","items":[{"type":"option","name":"sakura-force-ssl","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"modules/model/force-ssl.php:114"}]}

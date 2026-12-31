@@ -1,0 +1,1 @@
+[{"name":"smart_link_destination","match":"exact","plugins":["wp-parsely"]},{"name":"smart_link_source","match":"exact","plugins":["wp-parsely"]},{"name":"smart_link_status","match":"exact","plugins":["wp-parsely"]}]

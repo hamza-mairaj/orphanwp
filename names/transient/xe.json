@@ -1,0 +1,1 @@
+[{"name":"xendit_merchant_info","match":"exact","plugins":["woo-xendit-virtual-accounts"]},{"name":"xendit_notification_jwks","match":"exact","plugins":["woo-xendit-virtual-accounts"]},{"name":"xendit_notification_jwks_refresh_lock","match":"exact","plugins":["woo-xendit-virtual-accounts"]},{"name":"xendit_oauth_error","match":"exact","plugins":["woo-xendit-virtual-accounts"]}]

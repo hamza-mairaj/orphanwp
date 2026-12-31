@@ -1,0 +1,1 @@
+[{"name":"iqblock_debug_logging","match":"exact","plugins":["iq-block-country"]},{"name":"iqblock_logging","match":"exact","plugins":["iq-block-country"]}]

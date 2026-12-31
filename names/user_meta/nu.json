@@ -1,0 +1,1 @@
+[{"name":"nua_invcode_used","match":"exact","plugins":["new-user-approve"]},{"name":"nua_user_role_based_approved","match":"exact","plugins":["new-user-approve"]},{"name":"nua_wl_domain_used","match":"exact","plugins":["new-user-approve"]},{"name":"nume_banca","match":"exact","plugins":["facturare-persoana-fizica-sau-juridica"]}]

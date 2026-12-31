@@ -1,0 +1,1 @@
+{"slug":"zoho-salesiq","title":"Zoho SalesIQ – Live chat, chatbots, and visitor tracking","version":"2.0.5","versions":["2.0.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:50:50+00:00","items":[{"type":"option","name":"ldwidgetcodeurl","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"salesiq.php:14"}]}

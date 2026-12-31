@@ -1,0 +1,1 @@
+[{"name":"Due","match":"exact","plugins":["tourfic"]},{"name":"due","match":"exact","plugins":["tourfic"]},{"name":"duplicate_temp_brand_ids","match":"exact","plugins":["woocommerce"]}]

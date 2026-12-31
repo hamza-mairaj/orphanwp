@@ -1,0 +1,1 @@
+{"slug":"easy-google-adsense","title":"Easy Google AdSense","version":"1.0.13","versions":["1.0.13"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:31:48+00:00","items":[{"type":"option","name":"easy_google_adsense_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"main.php:331"}]}

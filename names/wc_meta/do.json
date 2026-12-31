@@ -1,0 +1,1 @@
+[{"name":"do_wallet_refund","match":"exact","plugins":["cancel-order-request-woocommerce"]},{"name":"doctor_id","match":"exact","plugins":["kivicare-clinic-management-system"]},{"name":"dokan_gateway_fee","match":"exact","plugins":["dokan-lite"]},{"name":"door_code","match":"exact","plugins":["multiparcels-shipping-for-woocommerce"]}]

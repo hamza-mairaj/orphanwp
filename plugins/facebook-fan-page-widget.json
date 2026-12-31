@@ -1,0 +1,1 @@
+{"slug":"facebook-fan-page-widget","title":"Fan Page Widget by ThemeNcode","version":"2.1","versions":["2.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:55:48+00:00","items":[{"type":"option","name":"widget_ffpw_social","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"facebook-fan-page-widget.php:49"}]}

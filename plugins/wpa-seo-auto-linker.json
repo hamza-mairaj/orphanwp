@@ -1,0 +1,1 @@
+{"slug":"wpa-seo-auto-linker","title":"SEO Auto Linker","version":"1.5.3","versions":["1.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:54:47+00:00","items":[{"type":"option","name":"SEOAutoLinks","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wpa-seo-auto-linker.php:111"}]}

@@ -1,0 +1,1 @@
+{"slug":"unbloater","title":"Unbloater","version":"1.7.1","versions":["1.7.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:21:40+00:00","items":[{"type":"option","name":"unbloater_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"unbloater.php:45"}]}

@@ -1,0 +1,1 @@
+{"slug":"simple-cookie-notification-bar","title":"Simple Cookie Notification Bar","version":"1.5","versions":["1.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:02:48+00:00","items":[{"type":"option","name":"scnb_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"includes/class-admin.php:148"}]}

@@ -1,0 +1,1 @@
+[{"name":"lctr2_conf","match":"exact","plugins":["locatoraid"]},{"name":"lctr2_locations","match":"exact","plugins":["locatoraid"]},{"name":"lctr2_migrations","match":"exact","plugins":["locatoraid"]},{"name":"lctr2_relations","match":"exact","plugins":["locatoraid"]},{"name":"lctr2_searchlog","match":"exact","plugins":["locatoraid"]}]

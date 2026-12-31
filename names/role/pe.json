@@ -1,0 +1,1 @@
+[{"name":"pending","match":"exact","plugins":["wp-discussion-board"]},{"name":"pending_vendor","match":"exact","plugins":["wc-vendors"]},{"name":"person","match":"exact","plugins":["wpsso"]}]

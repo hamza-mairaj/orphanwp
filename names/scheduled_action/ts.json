@@ -1,0 +1,1 @@
+[{"name":"ts_easy_integration_delete_export","match":"exact","plugins":["trusted-shops-easy-integration-for-woocommerce"]},{"name":"ts_easy_integration_fetch_json_ld","match":"exact","plugins":["trusted-shops-easy-integration-for-woocommerce"]},{"name":"ts_status_change_trigger","match":"exact","plugins":["trackship-for-woocommerce"]}]

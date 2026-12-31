@@ -1,0 +1,1 @@
+[{"name":"gt3pg_ai_oauth_grants","match":"exact","plugins":["gt3-photo-video-gallery"]},{"name":"gtm4wp_user_notices_dismisses_json","match":"exact","plugins":["duracelltomi-google-tag-manager"]},{"name":"{prefix}gtmkit_notifications","match":"exact","plugins":["gtm-kit"]}]

@@ -1,0 +1,1 @@
+{"slug":"bulk-move","title":"Bulk Move","version":"1.3.0","versions":["1.3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:27:06+00:00","items":[{"type":"option","name":"bm_max_execution_time","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"include/class-bulk-move-posts.php:407"}]}

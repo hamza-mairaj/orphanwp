@@ -1,0 +1,1 @@
+[{"name":"_iwp_ref_uid","match":"exact","plugins":["jc-importer"]},{"name":"_iwp_session_*","match":"specific","plugins":["jc-importer"]}]

@@ -1,0 +1,1 @@
+{"slug":"dofollow-case-by-case","title":"DoFollow Case by Case","version":"3.6.1","versions":["3.6.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:27:35+00:00","items":[{"type":"table","name":"nodofollow","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":null,"location":"dofollow-case-by-case.php:33"}]}

@@ -1,0 +1,1 @@
+[{"name":"happyform","match":"exact","plugins":["happyforms"]},{"name":"happyforms-activity","match":"exact","plugins":["happyforms"]},{"name":"hashform-styles","match":"exact","plugins":["hash-form"]}]

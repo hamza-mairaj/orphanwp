@@ -1,0 +1,1 @@
+{"slug":"custom-404-error-page","title":"Custom 404 Error Page","version":"0.2.6","versions":["0.2.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:56:59+00:00","items":[{"type":"option","name":"page_for_404","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"php/class-plugin.php:49"}]}

@@ -1,0 +1,1 @@
+{"slug":"prepare-new-version","title":"Prepare New Version","version":"1.0","versions":["1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:02:20+00:00","items":[{"type":"post_meta","name":"_pnv_duplicata","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"prepare_new_version.php:260"}]}

@@ -1,0 +1,1 @@
+{"slug":"categorized-tag-cloud","title":"Categorized Tag Cloud","version":"1.2.25","versions":["1.2.25"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:35:09+00:00","items":[{"type":"option","name":"widget_categorizedtagcloudwidget","match":"exact","in_code":false,"seen_live":true,"left_behind":true,"autoload":"auto","location":null}]}

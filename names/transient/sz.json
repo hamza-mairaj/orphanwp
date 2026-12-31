@@ -1,0 +1,1 @@
+[{"name":"szl_ec_verify_auth_*","match":"specific","plugins":["sezzle-woocommerce-payment"]}]

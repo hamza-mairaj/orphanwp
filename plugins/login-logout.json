@@ -1,0 +1,1 @@
+{"slug":"login-logout","title":"Login-Logout","version":"3.8","versions":["3.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:49:07+00:00","items":[{"type":"option","name":"widget_login_logout","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"login-logout.php:18"}]}

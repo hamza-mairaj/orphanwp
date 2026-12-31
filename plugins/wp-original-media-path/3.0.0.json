@@ -1,0 +1,1 @@
+{"slug":"wp-original-media-path","title":"WP Original Media Path","version":"3.0.0","versions":["3.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:12:12+00:00","items":[{"type":"option","name":"wpomp_mode","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"class/Settings.php:115"}]}

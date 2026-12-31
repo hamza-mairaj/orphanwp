@@ -1,0 +1,1 @@
+[{"name":"pm_*_*","match":"vague","plugins":["woosquare"]},{"name":"pm_*_{prefix}insert_id","match":"vague","plugins":["woosquare"]}]

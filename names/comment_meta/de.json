@@ -1,0 +1,1 @@
+[{"name":"default_password_nag","match":"exact","plugins":["wordpress"]},{"name":"description","match":"exact","plugins":["wordpress"]},{"name":"descriptor","match":"exact","plugins":["wp-file-upload"]},{"name":"{prefix}default_password_nag","match":"exact","plugins":["wordpress"]}]

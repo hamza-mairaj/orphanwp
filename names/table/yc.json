@@ -1,0 +1,1 @@
+[{"name":"ycd_newsletters","match":"exact","plugins":["countdown-builder"]},{"name":"ycd_subscribers","match":"exact","plugins":["countdown-builder"]}]

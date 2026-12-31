@@ -1,0 +1,1 @@
+[{"name":"tz_dfq_*","match":"vague","plugins":["tranzly"]},{"name":"tz_dfq_ip_*","match":"vague","plugins":["tranzly"]},{"name":"tzwb_admin_notice_*","match":"specific","plugins":["themezee-widget-bundle"]}]

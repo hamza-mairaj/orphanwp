@@ -1,0 +1,1 @@
+{"slug":"animated-blocks","title":"Animated Blocks on Scroll","version":"1.1.6","versions":["1.1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:27:21+00:00","items":[{"type":"option","name":"ab_enable_all_blocks","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/class-animated-blocks-settings.php:37"}]}

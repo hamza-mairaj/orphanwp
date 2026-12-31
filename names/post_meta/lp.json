@@ -1,0 +1,1 @@
+[{"name":"lp_course_rating_average","match":"exact","plugins":["learnpress-course-review"]},{"name":"lp_subscription_amount","match":"exact","plugins":["learnpress"]},{"name":"lp_subscription_currency","match":"exact","plugins":["learnpress"]}]

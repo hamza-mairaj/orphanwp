@@ -1,0 +1,1 @@
+[{"name":"dvew_checkbox","match":"exact","plugins":["disable-visual-editor-wysiwyg"]},{"name":"dvls_data","match":"exact","plugins":["devvn-local-store"]}]

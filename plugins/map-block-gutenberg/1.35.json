@@ -1,0 +1,1 @@
+{"slug":"map-block-gutenberg","title":"Map Block for Google Maps","version":"1.35","versions":["1.35"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:42:04+00:00","items":[{"type":"option","name":"gmw-map-block-key","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"map-block-gutenberg.php:77"}]}

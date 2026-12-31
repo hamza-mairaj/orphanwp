@@ -1,0 +1,1 @@
+[{"name":"od_rest_api_unavailable","match":"exact","plugins":["optimization-detective"]},{"name":"odb_rvg_excluded_tabs","match":"exact","plugins":["rvg-optimize-database"]},{"name":"odb_rvg_options","match":"exact","plugins":["rvg-optimize-database"]},{"name":"odyssey_stats_admin_asset_cache_buster","match":"exact","plugins":["jetpack","jetpack-stats"]}]

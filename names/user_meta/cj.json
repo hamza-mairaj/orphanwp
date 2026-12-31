@@ -1,0 +1,1 @@
+[{"name":"cjt_block_active_file_*","match":"specific","plugins":["css-javascript-toolbox"]},{"name":"{prefix}cjt_templates__manager","match":"exact","plugins":["css-javascript-toolbox"]}]

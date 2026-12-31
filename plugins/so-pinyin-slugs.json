@@ -1,0 +1,1 @@
+{"slug":"so-pinyin-slugs","title":"Pinyin Slugs","version":"2.4.1","versions":["2.4.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:38:07+00:00","items":[{"type":"option","name":"sops_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"on","location":"so-pinyin-slugs.php:182"}]}

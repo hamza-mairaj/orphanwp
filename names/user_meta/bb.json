@@ -1,0 +1,1 @@
+[{"name":"bbhcuschma_opportunity_remind","match":"exact","plugins":["bbh-custom-schema"]},{"name":"bbhcuschma_review_snoozed","match":"exact","plugins":["bbh-custom-schema"]},{"name":"bbhcuschma_welcome_dismissed","match":"exact","plugins":["bbh-custom-schema"]},{"name":"bbpress-wp-tweaks_last_login","match":"exact","plugins":["bbpress-wp-tweaks"]}]

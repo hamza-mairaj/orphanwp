@@ -1,0 +1,1 @@
+[{"name":"cx_unique_coupon","match":"exact","plugins":["coupon-x-discount-pop-up"]},{"name":"cx_widget_id","match":"exact","plugins":["coupon-x-discount-pop-up"]}]

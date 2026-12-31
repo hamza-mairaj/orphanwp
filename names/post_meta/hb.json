@@ -1,0 +1,1 @@
+[{"name":"hb_average_rating","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_blocked_id","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_blocked_time","match":"exact","plugins":["wp-hotel-booking"]},{"name":"hb_price","match":"exact","plugins":["wp-hotel-booking"]}]

@@ -1,0 +1,1 @@
+{"slug":"google-tag-manager","title":"Google Tag Manager","version":"1.0.4","versions":["1.0.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:07:56+00:00","items":[{"type":"option","name":"google_tag_manager_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"google-tag-manager.php:47"}]}

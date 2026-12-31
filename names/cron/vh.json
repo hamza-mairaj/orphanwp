@@ -1,0 +1,1 @@
+[{"name":"vhp_process_purge_queue","match":"exact","plugins":["varnish-http-purge"]}]

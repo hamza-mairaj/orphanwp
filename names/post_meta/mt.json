@@ -1,0 +1,1 @@
+[{"name":"mt2mba_*","match":"vague","plugins":["markup-by-attribute-for-woocommerce"]},{"name":"mt2mba_base_*_*","match":"specific","plugins":["markup-by-attribute-for-woocommerce"]},{"name":"mt2mba_base_regular_price","match":"exact","plugins":["markup-by-attribute-for-woocommerce"]},{"name":"mtm_data","match":"exact","plugins":["meta-tag-manager"]}]

@@ -1,0 +1,1 @@
+[{"name":"vk","match":"exact","plugins":["powerkit"]},{"name":"vk-all-in-one-expansion-unit_dismissed_notice","match":"exact","plugins":["vk-all-in-one-expansion-unit"]},{"name":"vkblocks_dismissed_notice_pro","match":"exact","plugins":["vk-blocks"]},{"name":"vkontakte","match":"exact","plugins":["news-magazine-x-core"]}]

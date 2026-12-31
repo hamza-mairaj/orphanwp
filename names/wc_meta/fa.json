@@ -1,0 +1,1 @@
+[{"name":"failed_attemps","match":"exact","plugins":["yith-woocommerce-subscription"]},{"name":"false","match":"exact","plugins":["upsell-order-bump-offer-for-woocommerce"]}]

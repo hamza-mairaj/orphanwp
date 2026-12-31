@@ -1,0 +1,1 @@
+[{"name":"newspack_nl_ad_placement","match":"exact","plugins":["newspack-newsletters"]},{"name":"newspack_nl_advertiser","match":"exact","plugins":["newspack-newsletters"]}]

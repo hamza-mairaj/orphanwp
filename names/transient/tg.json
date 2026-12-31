@@ -1,0 +1,1 @@
+[{"name":"tg_sdk_pause_*","match":"specific","plugins":["blockart-blocks","everest-forms","magazine-blocks","themegrill-demo-importer","user-registration"]},{"name":"tgwcfb_registration_form_ids","match":"exact","plugins":["registration-form-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"ec_store_can_grant_access","match":"exact","plugins":["ecwid-shopping-cart"]},{"name":"ec_store_manage_control_panel","match":"exact","plugins":["ecwid-shopping-cart"]}]

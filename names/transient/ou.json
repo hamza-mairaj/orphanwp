@@ -1,0 +1,1 @@
+[{"name":"oum_location_report_*","match":"specific","plugins":["open-user-map"]},{"name":"outrank_activation_redirect","match":"exact","plugins":["outrank"]}]

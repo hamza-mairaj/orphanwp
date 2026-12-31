@@ -1,0 +1,1 @@
+[{"name":"dynamic-qr-code-mb_*","match":"specific","plugins":["dynamic-qr-code"]},{"name":"dynamic_value","match":"exact","plugins":["aco-woo-dynamic-pricing"]}]

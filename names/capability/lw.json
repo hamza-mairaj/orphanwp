@@ -1,0 +1,1 @@
+[{"name":"LWSCache | Config","match":"exact","plugins":["lwscache"]},{"name":"LWSCache | Purge cache","match":"exact","plugins":["lwscache"]}]

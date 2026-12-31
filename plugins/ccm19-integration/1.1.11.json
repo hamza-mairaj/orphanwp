@@ -1,0 +1,1 @@
+{"slug":"ccm19-integration","title":"CCM19 Integration","version":"1.1.11","versions":["1.1.11"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:14:28+00:00","items":[{"type":"option","name":"ccm19_code","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"class-ccm19-integration.php:91"}]}

@@ -1,0 +1,1 @@
+[{"name":"tv_show-transient-version","match":"exact","plugins":["masvideos"]},{"name":"tv_show_playlist-transient-version","match":"exact","plugins":["masvideos"]},{"name":"tv_show_playlist_query-transient-version","match":"exact","plugins":["masvideos"]},{"name":"tv_show_query-transient-version","match":"exact","plugins":["masvideos"]}]

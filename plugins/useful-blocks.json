@@ -1,0 +1,1 @@
+{"slug":"useful-blocks","title":"Useful Blocks","version":"1.9.1","versions":["1.9.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:44:25+00:00","items":[{"type":"option","name":"useful_blocks_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/ajax.php:15"}]}

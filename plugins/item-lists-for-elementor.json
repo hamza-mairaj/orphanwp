@@ -1,0 +1,1 @@
+{"slug":"item-lists-for-elementor","title":"Item Lists for Elementor","version":"2.1","versions":["2.1"],"requires":["elementor"],"live_tested":true,"scanned_at":"2026-12-30T23:14:26+00:00","items":[{"type":"option","name":"item_lists_reviews","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"item-lists-for-elementor.php:171"}]}

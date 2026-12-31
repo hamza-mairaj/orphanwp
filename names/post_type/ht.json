@@ -1,0 +1,1 @@
+[{"name":"ht_form","match":"exact","plugins":["ht-contactform"]},{"name":"htmega_theme_builder","match":"exact","plugins":["ht-mega-for-elementor"]},{"name":"html-form","match":"exact","plugins":["html-forms"]},{"name":"htslider_slider","match":"exact","plugins":["ht-slider-for-elementor"]}]

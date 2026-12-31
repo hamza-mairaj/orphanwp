@@ -1,0 +1,1 @@
+[{"name":"2fa_webauthn_credentials","match":"exact","plugins":["two-factor-provider-webauthn"]},{"name":"2fa_webauthn_users","match":"exact","plugins":["two-factor-provider-webauthn"]}]

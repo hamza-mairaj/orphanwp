@@ -1,0 +1,1 @@
+{"slug":"exclude-pages","title":"Exclude Pages","version":"1.92","versions":["1.92"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:16:07+00:00","items":[{"type":"option","name":"ep_exclude_pages","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"exclude_pages.php:207"}]}

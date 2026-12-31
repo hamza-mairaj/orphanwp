@@ -1,0 +1,1 @@
+{"slug":"adaptive-images","title":"Adaptive Images for WordPress","version":"0.6.73","versions":["0.6.73"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:38:49+00:00","items":[{"type":"option","name":"adaptive-images","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"adaptive-images-upgrade.php:105"}]}

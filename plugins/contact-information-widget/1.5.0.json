@@ -1,0 +1,1 @@
+{"slug":"contact-information-widget","title":"Contact Information Widget","version":"1.5.0","versions":["1.5.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:38:26+00:00","items":[{"type":"option","name":"widget_contactinformation_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"contact-information.php:42"}]}

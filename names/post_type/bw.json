@@ -1,0 +1,1 @@
+[{"name":"bwg_album","match":"exact","plugins":["photo-gallery"]},{"name":"bwg_gallery","match":"exact","plugins":["photo-gallery"]},{"name":"bwg_share","match":"exact","plugins":["photo-gallery"]},{"name":"bwg_tag","match":"exact","plugins":["photo-gallery"]},{"name":"bws-gallery","match":"exact","plugins":["gallery-plugin"]}]

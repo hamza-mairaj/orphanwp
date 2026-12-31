@@ -1,0 +1,1 @@
+{"slug":"element-camp","title":"ElementCamp","version":"2.3.8","versions":["2.3.8"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:59:25+00:00","items":[{"type":"post_meta","name":"_elementor_data","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"elementor/controls/helper.php:33"}]}

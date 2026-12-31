@@ -1,0 +1,1 @@
+[{"name":"handl_weekly_snapshot_send","match":"exact","plugins":["handl-utm-grabber"]},{"name":"hashform_daily_maintenance","match":"exact","plugins":["hash-form"]}]

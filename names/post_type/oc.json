@@ -1,0 +1,1 @@
+[{"name":"ocean_modal_window","match":"exact","plugins":["ocean-modal-window"]},{"name":"ocean_posts_slider","match":"exact","plugins":["ocean-posts-slider"]},{"name":"oceanwp_library","match":"exact","plugins":["ocean-extra"]},{"name":"ocw_carousel","match":"exact","plugins":["owl-carousel-wp"]}]

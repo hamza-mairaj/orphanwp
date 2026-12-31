@@ -1,0 +1,1 @@
+[{"name":"2fa-wa-schema-version","match":"exact","plugins":["two-factor-provider-webauthn"]},{"name":"2fa_webauthn_settings","match":"exact","plugins":["two-factor-provider-webauthn"]}]

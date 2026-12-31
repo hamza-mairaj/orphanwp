@@ -1,0 +1,1 @@
+{"slug":"formfacade","title":"FormFacade – Embed Google Forms in your website","version":"2.0","versions":["2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:29:23+00:00","items":[{"type":"option","name":"formfacade_plugin_activated","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"formfacade.php:154"}]}

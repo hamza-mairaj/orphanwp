@@ -1,0 +1,1 @@
+[{"name":"rvx_avg_rating","match":"exact","plugins":["reviewx"]},{"name":"rvx_star_count_1","match":"exact","plugins":["reviewx"]},{"name":"rvx_sync_edit_status","match":"exact","plugins":["reviewx"]},{"name":"rvx_sync_new_status","match":"exact","plugins":["reviewx"]},{"name":"rvx_total_reviews","match":"exact","plugins":["reviewx"]}]

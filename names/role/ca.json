@@ -1,0 +1,1 @@
+[{"name":"campaign_creator","match":"exact","plugins":["wp-crowdfunding"]},{"name":"campaign_manager","match":"exact","plugins":["charitable"]},{"name":"cargo_agent","match":"exact","plugins":["wpcargo"]},{"name":"cashier","match":"exact","plugins":["woocommerce-pos"]},{"name":"catalog_manager","match":"exact","plugins":["ecommerce-product-catalog","post-type-x"]}]

@@ -1,0 +1,1 @@
+[{"name":"puiw_billing_uin","match":"exact","plugins":["pepro-ultimate-invoice"]},{"name":"puiw_invoice_track_id","match":"exact","plugins":["pepro-ultimate-invoice"]},{"name":"puiw_shopmngr_provided_note","match":"exact","plugins":["pepro-ultimate-invoice"]}]

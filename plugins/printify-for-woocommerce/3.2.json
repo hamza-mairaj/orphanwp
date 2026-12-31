@@ -1,0 +1,1 @@
+{"slug":"printify-for-woocommerce","title":"Printify for WooCommerce","version":"3.2","versions":["3.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:50:44+00:00","items":[{"type":"transient","name":"printify_shipping_*","match":"specific","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/printify-shipping-method.php:177"}]}

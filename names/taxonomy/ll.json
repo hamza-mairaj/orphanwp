@@ -1,0 +1,1 @@
+[{"name":"llms_access_plan_visibility","match":"exact","plugins":["lifterlms"]},{"name":"llms_product_visibility","match":"exact","plugins":["lifterlms"]}]

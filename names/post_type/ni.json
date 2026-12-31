@@ -1,0 +1,1 @@
+[{"name":"ni-order-status","match":"exact","plugins":["ni-woocommerce-custom-order-status"]},{"name":"ninja-table","match":"exact","plugins":["ninja-tables"]}]

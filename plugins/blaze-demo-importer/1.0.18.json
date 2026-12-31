@@ -1,0 +1,1 @@
+{"slug":"blaze-demo-importer","title":"Blaze Demo Importer","version":"1.0.18","versions":["1.0.18"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:46:27+00:00","items":[{"type":"option","name":"elementor_active_kit","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"blaze-demo-importer.php:315"}]}

@@ -1,0 +1,1 @@
+[{"name":"bh_site_migrator_activated","match":"exact","plugins":["bluehost-site-migrator"]},{"name":"bh_site_migrator_checked","match":"exact","plugins":["bluehost-site-migrator"]},{"name":"bh_site_migrator_cleanup_retry","match":"exact","plugins":["bluehost-site-migrator"]},{"name":"bh_site_migrator_diag","match":"exact","plugins":["bluehost-site-migrator"]}]

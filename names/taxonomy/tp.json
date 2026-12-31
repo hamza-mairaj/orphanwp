@@ -1,0 +1,1 @@
+[{"name":"tp_event_category","match":"exact","plugins":["wp-events-manager"]},{"name":"tp_event_tag","match":"exact","plugins":["wp-events-manager"]},{"name":"tp_event_type","match":"exact","plugins":["wp-events-manager"]}]

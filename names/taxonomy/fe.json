@@ -1,0 +1,1 @@
+[{"name":"feature","match":"exact","plugins":["wpcasa"]},{"name":"featured-content-tag","match":"exact","plugins":["essential-content-types"]},{"name":"featured-content-type","match":"exact","plugins":["essential-content-types"]},{"name":"features","match":"exact","plugins":["ba-book-everything"]}]

@@ -1,0 +1,1 @@
+[{"name":"year-of-manufacture","match":"exact","plugins":["classified-listing"]},{"name":"yearly_num_of_years","match":"exact","plugins":["timed-content"]},{"name":"yelp_star_color","match":"exact","plugins":["business-reviews-wp"]}]

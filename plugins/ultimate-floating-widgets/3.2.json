@@ -1,0 +1,1 @@
+{"slug":"ultimate-floating-widgets","title":"Ultimate Floating Widgets – Make popup sidebars","version":"3.2","versions":["3.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:44:30+00:00","items":[{"type":"option","name":"ufw_data","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin/admin.php:354"}]}

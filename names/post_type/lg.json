@@ -1,0 +1,1 @@
+[{"name":"lgx_counter","match":"exact","plugins":["wp-counter-up"]},{"name":"lgx_lsp_shortcodes","match":"exact","plugins":["logo-slider-wp"]},{"name":"lgx_wcu_generator","match":"exact","plugins":["wp-counter-up"]}]

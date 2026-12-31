@@ -1,0 +1,1 @@
+{"slug":"wp-jamstack-deployments","title":"JAMstack Deployments","version":"1.1.1","versions":["1.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:56:42+00:00","items":[{"type":"option","name":"wp_jamstack_deployments","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"src/Settings.php:26"}]}

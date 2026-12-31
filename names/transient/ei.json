@@ -1,0 +1,1 @@
+[{"name":"eim_setup_prefill_*","match":"specific","plugins":["calliope-media-import-export"]},{"name":"eim_setup_redirect_*","match":"specific","plugins":["calliope-media-import-export"]},{"name":"eim_setup_state_*","match":"specific","plugins":["calliope-media-import-export"]}]

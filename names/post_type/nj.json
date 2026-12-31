@@ -1,0 +1,1 @@
+[{"name":"njt-gdpr-data-access","match":"exact","plugins":["ninja-gdpr-compliance"]},{"name":"njt-gdpr-forget-me","match":"exact","plugins":["ninja-gdpr-compliance"]},{"name":"njt-gdpr-rectific","match":"exact","plugins":["ninja-gdpr-compliance"]}]

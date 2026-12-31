@@ -1,0 +1,1 @@
+[{"name":"uip_delete_ui","match":"exact","plugins":["uipress-lite"]},{"name":"uip_manage_ui","match":"exact","plugins":["uipress-lite"]}]

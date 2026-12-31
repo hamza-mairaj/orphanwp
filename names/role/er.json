@@ -1,0 +1,1 @@
+[{"name":"ere_customer","match":"exact","plugins":["essential-real-estate"]},{"name":"erp_ac_manager","match":"exact","plugins":["erp"]},{"name":"erp_crm_agent","match":"exact","plugins":["erp"]},{"name":"erp_crm_manager","match":"exact","plugins":["erp"]},{"name":"erp_hr_manager","match":"exact","plugins":["erp"]}]

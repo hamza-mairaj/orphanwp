@@ -1,0 +1,1 @@
+[{"name":"public*","match":"vague","plugins":["motopress-appointment-lite"]},{"name":"publicfeatured_image","match":"exact","plugins":["motopress-appointment-lite"]},{"name":"publish_confirmation_msg","match":"exact","plugins":["directorist"]},{"name":"publish_date","match":"exact","plugins":["advanced-ads"]}]

@@ -1,0 +1,1 @@
+[{"name":"hp_default","match":"exact","plugins":["hivepress"]},{"name":"hp_expire_period","match":"exact","plugins":["hivepress"]},{"name":"hp_featured","match":"exact","plugins":["hivepress"]}]

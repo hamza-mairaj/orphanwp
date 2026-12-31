@@ -1,0 +1,1 @@
+[{"name":"affcoups_coupon_category","match":"exact","plugins":["affiliate-coupons"]},{"name":"affcoups_coupon_type","match":"exact","plugins":["affiliate-coupons"]},{"name":"affiliate-links-cat","match":"exact","plugins":["affiliate-links"]}]

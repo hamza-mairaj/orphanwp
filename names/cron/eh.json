@@ -1,0 +1,1 @@
+[{"name":"eh_stripe_refresh_oauth_token","match":"exact","plugins":["payment-gateway-stripe-and-woocommerce-integration"]},{"name":"ehssl_daily_cron_event","match":"exact","plugins":["https-redirection"]}]

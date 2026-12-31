@@ -1,0 +1,1 @@
+[{"name":"iw-is-watermarked","match":"exact","plugins":["image-watermark"]},{"name":"iworks-pwa-short-name","match":"exact","plugins":["iworks-pwa"]},{"name":"iworks_yt_thumbnails","match":"exact","plugins":["og"]}]

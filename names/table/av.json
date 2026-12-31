@@ -1,0 +1,1 @@
+[{"name":"avatar_privacy","match":"exact","plugins":["avatar-privacy"]},{"name":"avatar_privacy_hashes","match":"exact","plugins":["avatar-privacy"]}]

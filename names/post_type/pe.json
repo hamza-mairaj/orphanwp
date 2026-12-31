@@ -1,0 +1,1 @@
+[{"name":"pending-booking","match":"exact","plugins":["wp-travel"]},{"name":"people","match":"exact","plugins":["apollo13-framework-extensions"]},{"name":"person","match":"exact","plugins":["masvideos"]}]

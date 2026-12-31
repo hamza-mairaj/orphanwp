@@ -1,0 +1,1 @@
+{"slug":"wpautop-control","title":"wpautop control","version":"1.6","versions":["1.6"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:37:05+00:00","items":[{"type":"option","name":"wpautop_by_default","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wpautop-control.php:62"}]}

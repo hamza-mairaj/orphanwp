@@ -1,0 +1,1 @@
+[{"name":"gb_sf4wp_options","match":"exact","plugins":["wp-sendfox"]},{"name":"gb_use_v1_blocks","match":"exact","plugins":["generateblocks"]},{"name":"gbm_categories","match":"exact","plugins":["block-manager"]},{"name":"gbm_disabled_blocks","match":"exact","plugins":["block-manager"]},{"name":"gbm_disabled_patterns","match":"exact","plugins":["block-manager"]}]

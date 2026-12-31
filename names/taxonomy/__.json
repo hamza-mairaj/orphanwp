@@ -1,0 +1,1 @@
+[{"name":"*-category","match":"vague","plugins":["interactive-3d-flipbook-powered-physics-engine","unreal-flipbook-addon-for-visual-composer"]},{"name":"*_cat","match":"vague","plugins":["bluet-keywords-tooltip-generator"]},{"name":"*_faq_group","match":"vague","plugins":["iks-menu"]},{"name":"*_folder","match":"vague","plugins":["folders"]}]

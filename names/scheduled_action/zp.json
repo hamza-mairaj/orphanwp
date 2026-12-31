@@ -1,0 +1,1 @@
+[{"name":"zprint_cleanup_completed_jobs","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]},{"name":"zprint_cleanup_webhook_transients","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]},{"name":"zprint_process_job_queue","match":"exact","plugins":["print-google-cloud-print-gcp-woocommerce"]}]

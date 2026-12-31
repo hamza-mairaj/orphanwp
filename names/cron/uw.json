@@ -1,0 +1,1 @@
+[{"name":"uwp_delete_export_temp_file","match":"exact","plugins":["userswp"]},{"name":"uwp_flush_rewrite_rules","match":"exact","plugins":["userswp"]}]

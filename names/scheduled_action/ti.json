@@ -1,0 +1,1 @@
+[{"name":"tiered_pricing_table/quotes/expire","match":"exact","plugins":["tier-pricing-table"]},{"name":"tiered_pricing_table/quotes/owner_reminder","match":"exact","plugins":["tier-pricing-table"]},{"name":"tiered_pricing_table/quotes/remind","match":"exact","plugins":["tier-pricing-table"]}]

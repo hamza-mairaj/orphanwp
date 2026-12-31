@@ -1,0 +1,1 @@
+[{"name":"ifeprofeed_background_sync","match":"exact","plugins":["import-facebook-events"]},{"name":"ifeprofeed_refresh_cache","match":"exact","plugins":["import-facebook-events"]}]

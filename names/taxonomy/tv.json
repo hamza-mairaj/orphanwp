@@ -1,0 +1,1 @@
+[{"name":"tv_show_*","match":"vague","plugins":["masvideos"]},{"name":"tv_show_genre","match":"exact","plugins":["masvideos"]},{"name":"tv_show_tag","match":"exact","plugins":["masvideos"]},{"name":"tv_show_visibility","match":"exact","plugins":["masvideos"]}]

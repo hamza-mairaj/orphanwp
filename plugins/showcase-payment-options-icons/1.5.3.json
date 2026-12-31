@@ -1,0 +1,1 @@
+{"slug":"showcase-payment-options-icons","title":"Showcase Payment Options (icons)","version":"1.5.3","versions":["1.5.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:07:06+00:00","items":[{"type":"option","name":"spopm_plugin_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"payment-icons-plugin.php:43"}]}

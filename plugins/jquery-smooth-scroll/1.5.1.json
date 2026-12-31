@@ -1,0 +1,1 @@
+{"slug":"jquery-smooth-scroll","title":"jQuery Smooth Scroll","version":"1.5.1","versions":["1.5.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:42:45+00:00","items":[{"type":"option","name":"jamify_jquery_smooth_scroll_image","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"jquery-smooth-scroll.php:94"}]}

@@ -1,0 +1,1 @@
+{"slug":"add-to-calendar-button","title":"Add to Calendar Button","version":"3.3.0","versions":["3.3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:06:33+00:00","items":[{"type":"option","name":"atcb_global_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"atcb-options.php:117"}]}

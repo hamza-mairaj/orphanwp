@@ -1,0 +1,1 @@
+{"slug":"customization-for-wp-seo","title":"Customization for WP SEO","version":"1.0.1","versions":["1.0.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:29:43+00:00","items":[{"type":"option","name":"customization_for_wp_seo_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"main.php:211"}]}

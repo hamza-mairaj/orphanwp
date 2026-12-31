@@ -1,0 +1,1 @@
+[{"name":"ntfm_logs","match":"exact","plugins":["notification-master"]},{"name":"ntfm_notification_logs","match":"exact","plugins":["notification-master"]},{"name":"ntfm_subscriptions","match":"exact","plugins":["notification-master"]}]

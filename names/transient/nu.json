@@ -1,0 +1,1 @@
+[{"name":"nua_gf_valid_inv_code_","match":"exact","plugins":["new-user-approve"]},{"name":"nua_gf_valid_inv_code_*","match":"specific","plugins":["new-user-approve"]},{"name":"nua_plugin_status_cache","match":"exact","plugins":["new-user-approve"]}]

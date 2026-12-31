@@ -1,0 +1,1 @@
+{"slug":"simple-user-avatar","title":"Simple User Avatar","version":"5.7","versions":["5.7"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:35:32+00:00","items":[{"type":"user_meta","name":"mm_sua_attachment_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin/class-sua-admin.php:146"}]}

@@ -1,0 +1,1 @@
+{"slug":"korea-sns","title":"Korea SNS","version":"1.7.1","versions":["1.7.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:12:32+00:00","items":[{"type":"option","name":"kon_tergos","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"korea_sns.php:235"}]}

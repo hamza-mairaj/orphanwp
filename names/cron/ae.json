@@ -1,0 +1,1 @@
+[{"name":"aeii_async_request_cron","match":"exact","plugins":["archivarix-external-images-importer"]},{"name":"aelia_wc_eu_vat_assistant_exchange_rates_update_hook","match":"exact","plugins":["woocommerce-eu-vat-assistant"]},{"name":"aet_mp_send_event_cron","match":"exact","plugins":["woo-ecommerce-tracking-for-google-and-facebook"]}]

@@ -1,0 +1,1 @@
+[{"name":"wll_records","match":"exact","plugins":["when-last-login"]},{"name":"wlshowcase","match":"exact","plugins":["wp-logo-showcase"]},{"name":"wlshowcasesc","match":"exact","plugins":["wp-logo-showcase"]},{"name":"wlwl_email","match":"exact","plugins":["woo-lucky-wheel"]}]

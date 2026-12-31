@@ -1,0 +1,1 @@
+[{"name":"ewd_otp_orders_per_page","match":"exact","plugins":["order-tracking"]},{"name":"ewic_ignore_notice","match":"exact","plugins":["image-slider-widget"]},{"name":"ewpa_oauth_session_site_*","match":"specific","plugins":["enable-abilities-for-mcp"]}]

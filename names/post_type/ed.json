@@ -1,0 +1,1 @@
+[{"name":"editor-form-entry","match":"exact","plugins":["brizy"]},{"name":"editor-popup","match":"exact","plugins":["brizy"]},{"name":"editor-story","match":"exact","plugins":["brizy"]},{"name":"editor-template","match":"exact","plugins":["brizy"]}]

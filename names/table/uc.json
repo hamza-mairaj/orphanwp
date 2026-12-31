@@ -1,0 +1,1 @@
+[{"name":"uc_audit_log","match":"exact","plugins":["username-changer"]}]

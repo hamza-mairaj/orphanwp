@@ -1,0 +1,1 @@
+[{"name":"safe_svg_upload_svg","match":"exact","plugins":["safe-svg"]},{"name":"sar_fsmtp_options","match":"exact","plugins":["sar-friendly-smtp"]},{"name":"save_ticket_cap","match":"exact","plugins":["tickera-event-ticketing-system"]}]

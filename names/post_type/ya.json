@@ -1,0 +1,1 @@
+[{"name":"yada_wiki","match":"exact","plugins":["yada-wiki"]},{"name":"yay-currency-manage","match":"exact","plugins":["yaycurrency"]},{"name":"yaye_option_set","match":"exact","plugins":["yayextra"]},{"name":"yaymail_template","match":"exact","plugins":["yaymail"]}]

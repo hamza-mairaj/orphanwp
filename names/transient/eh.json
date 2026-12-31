@@ -1,0 +1,1 @@
+[{"name":"eh_access_token_*","match":"specific","plugins":["express-checkout-paypal-payment-gateway-for-woocommerce"]},{"name":"eh_pe_processing_*","match":"specific","plugins":["express-checkout-paypal-payment-gateway-for-woocommerce"]},{"name":"eh_stripe_processing_intent_*","match":"specific","plugins":["payment-gateway-stripe-and-woocommerce-integration"]}]

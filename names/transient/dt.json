@@ -1,0 +1,1 @@
+[{"name":"dtl_module_usage","match":"exact","plugins":["addons-for-divi"]},{"name":"dtq_svg_*","match":"vague","plugins":["addons-for-divi"]},{"name":"dtq_tw_bearer_*","match":"specific","plugins":["addons-for-divi"]},{"name":"dtq_tw_v2_*","match":"vague","plugins":["addons-for-divi"]}]

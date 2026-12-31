@@ -1,0 +1,1 @@
+[{"name":"CLIdefaultstate","match":"exact","plugins":["cookie-law-info"]},{"name":"CLIpriority","match":"exact","plugins":["cookie-law-info"]},{"name":"click_counter","match":"exact","plugins":["helpie-faq"]},{"name":"cloudinary_transformations_*","match":"specific","plugins":["cloudinary-image-management-and-manipulation-in-the-cloud-cdn"]}]

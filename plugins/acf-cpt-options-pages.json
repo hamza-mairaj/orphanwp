@@ -1,0 +1,1 @@
+{"slug":"acf-cpt-options-pages","title":"ACF CPT Options Pages","version":"2.1.0","versions":["2.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:25:26+00:00","items":[{"type":"option","name":"acf-cpt-archives","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"class.acf-cpt-options-pages.php:64"}]}

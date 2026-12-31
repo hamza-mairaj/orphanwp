@@ -1,0 +1,1 @@
+[{"name":"header_id","match":"exact","plugins":["shopkeeper-extender"]},{"name":"header_image_id","match":"exact","plugins":["tainacan"]},{"name":"helpie_faq_group_items","match":"exact","plugins":["helpie-faq"]}]

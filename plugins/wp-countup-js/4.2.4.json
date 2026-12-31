@@ -1,0 +1,1 @@
+{"slug":"wp-countup-js","title":"WP CountUP JS","version":"4.2.4","versions":["4.2.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:22:32+00:00","items":[{"type":"option","name":"countupjs-option-page","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"off","location":"includes/class-wp-cujs.php:211"}]}

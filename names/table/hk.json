@@ -1,0 +1,1 @@
+[{"name":"hkdev_mm_access_keys","match":"exact","plugins":["hkdev-maintenance-mode"]},{"name":"hkdev_mm_unrestricted_ips","match":"exact","plugins":["hkdev-maintenance-mode"]}]

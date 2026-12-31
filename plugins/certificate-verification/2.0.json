@@ -1,0 +1,1 @@
+{"slug":"certificate-verification","title":"Certificate Verification","version":"2.0","versions":["2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:33:05+00:00","items":[{"type":"table","name":"segwitz_course_certificates","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":null,"location":"install.php:11"}]}

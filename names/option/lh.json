@@ -1,0 +1,1 @@
+[{"name":"lh_archive_post_status_options","match":"exact","plugins":["lh-archived-post-status"]},{"name":"lhr_version","match":"exact","plugins":["log-http-requests"]}]

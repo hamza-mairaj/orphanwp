@@ -1,0 +1,1 @@
+[{"name":"uo-action","match":"exact","plugins":["uncanny-automator"]},{"name":"uo-recipe","match":"exact","plugins":["uncanny-automator"]},{"name":"uo-trigger","match":"exact","plugins":["uncanny-automator"]}]

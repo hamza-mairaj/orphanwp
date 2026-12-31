@@ -1,0 +1,1 @@
+[{"name":"cn_moved_notice_dismissed","match":"exact","plugins":["cookie-notice"]},{"name":"cn_switch_offer_dismissed","match":"exact","plugins":["cookie-notice"]},{"name":"cnp","match":"exact","plugins":["facturare-persoana-fizica-sau-juridica"]},{"name":"cntctfrmtdb_letters_per_page","match":"exact","plugins":["contact-form-to-db"]}]

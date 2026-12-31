@@ -1,0 +1,1 @@
+[{"name":"disable_vendor","match":"exact","plugins":["wc-frontend-manager","wc-multivendor-membership"]}]

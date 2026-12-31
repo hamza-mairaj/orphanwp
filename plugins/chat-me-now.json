@@ -1,0 +1,1 @@
+{"slug":"chat-me-now","title":"chat-me-now","version":"1.0.2","versions":["1.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:52:33+00:00","items":[{"type":"option","name":"chat_me_now__option_name","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/BH_PLGN_CMN-admin.php:45"}]}

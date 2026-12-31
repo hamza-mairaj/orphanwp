@@ -1,0 +1,1 @@
+[{"name":"RY_GENERAL_cleanup_logs","match":"exact","plugins":["ry-woocommerce-tools"]},{"name":"RY_GENERAL_ntp_time","match":"exact","plugins":["ry-woocommerce-tools"]},{"name":"RY_GENERAL_usage_tracking","match":"exact","plugins":["ry-woocommerce-tools"]}]

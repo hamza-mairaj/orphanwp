@@ -1,0 +1,1 @@
+[{"name":"pcc_php_vulns","match":"exact","plugins":["plugin-compatibility-checker"]},{"name":"pcc_php_vulns_retry","match":"exact","plugins":["plugin-compatibility-checker"]},{"name":"pcc_scan_results","match":"exact","plugins":["plugin-compatibility-checker"]},{"name":"pcf_recently_activated","match":"exact","plugins":["product-catalog-feed"]}]

@@ -1,0 +1,1 @@
+{"slug":"albacross","title":"Albacross – B2B Website Visitor Identification","version":"1.6.3","versions":["1.6.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:08:39+00:00","items":[{"type":"option","name":"albacross_client_id","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"admin.php:185"}]}

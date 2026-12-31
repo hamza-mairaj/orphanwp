@@ -1,0 +1,1 @@
+[{"name":"ahc_cleanup_event","match":"exact","plugins":["visitors-traffic-real-time-statistics"]},{"name":"ahcfree_geoip_first_download","match":"exact","plugins":["visitors-traffic-real-time-statistics"]},{"name":"ahcfree_geoip_update_db_cron","match":"exact","plugins":["visitors-traffic-real-time-statistics"]}]

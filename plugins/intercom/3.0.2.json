@@ -1,0 +1,1 @@
+{"slug":"intercom","title":"Intercom","version":"3.0.2","versions":["3.0.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:26:31+00:00","items":[{"type":"option","name":"intercom","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"bootstrap.php:579"}]}

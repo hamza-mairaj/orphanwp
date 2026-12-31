@@ -1,0 +1,1 @@
+[{"name":"draftsforfriends","match":"exact","plugins":["wp-draftsforfriends"]},{"name":"drflex_config_items","match":"exact","plugins":["dr-flex"]},{"name":"drflex_custom_resources","match":"exact","plugins":["dr-flex"]},{"name":"dropbox","match":"exact","plugins":["file-manager","file-manager-advanced","fileorganizer","filester"]}]

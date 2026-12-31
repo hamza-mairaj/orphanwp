@@ -1,0 +1,1 @@
+[{"name":"min_amount","match":"exact","plugins":["sunshine-photo-cart"]},{"name":"min_quantity","match":"exact","plugins":["sunshine-photo-cart"]}]

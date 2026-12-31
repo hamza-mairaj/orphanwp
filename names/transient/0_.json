@@ -1,0 +1,1 @@
+[{"name":"0_buckaroo_require_woocommerce","match":"exact","plugins":["wc-buckaroo-bpe-gateway"]},{"name":"0_settings_saved","match":"exact","plugins":["wc-shippo-shipping"]}]

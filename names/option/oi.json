@@ -1,0 +1,1 @@
+[{"name":"oir_cleanup_progress_page","match":"exact","plugins":["optimize-images-resizing"]},{"name":"oir_removed_log","match":"exact","plugins":["optimize-images-resizing"]}]

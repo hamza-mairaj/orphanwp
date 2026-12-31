@@ -1,0 +1,1 @@
+[{"name":"qsm_results_meta","match":"exact","plugins":["quiz-master-next"]},{"name":"qsm_results_questions","match":"exact","plugins":["quiz-master-next"]},{"name":"qss","match":"exact","plugins":["squirrly-seo"]},{"name":"qss_searches","match":"exact","plugins":["squirrly-seo"]},{"name":"qss_searches_visitors","match":"exact","plugins":["squirrly-seo"]}]

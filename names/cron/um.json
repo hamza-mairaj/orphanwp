@@ -1,0 +1,1 @@
+[{"name":"um_daily_scheduled_events","match":"exact","plugins":["ultimate-member"]},{"name":"um_hourly_scheduled_events","match":"exact","plugins":["ultimate-member"]},{"name":"um_twicedaily_scheduled_events","match":"exact","plugins":["ultimate-member"]},{"name":"um_weekly_scheduled_events","match":"exact","plugins":["ultimate-member"]}]

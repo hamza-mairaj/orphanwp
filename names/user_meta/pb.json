@@ -1,0 +1,1 @@
+[{"name":"pbs_language","match":"exact","plugins":["booking-system"]},{"name":"pbsw_kit_prefs","match":"exact","plugins":["page-builder-sandwich-by-zinn-digital"]},{"name":"pbsw_waiting_dismissed","match":"exact","plugins":["page-builder-sandwich-by-zinn-digital"]}]

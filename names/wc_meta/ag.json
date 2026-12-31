@@ -1,0 +1,1 @@
+[{"name":"agencyAddress","match":"exact","plugins":["bluex-for-woocommerce"]},{"name":"agencyId","match":"exact","plugins":["bluex-for-woocommerce"]},{"name":"agencyName","match":"exact","plugins":["bluex-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"dhgi_read_chat_*","match":"specific","plugins":["directorist"]},{"name":"dhgi_read_message_*","match":"specific","plugins":["directorist"]},{"name":"dhgi_read_submission_*","match":"specific","plugins":["directorist"]}]

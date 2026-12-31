@@ -1,0 +1,1 @@
+[{"name":"avatar","match":"exact","plugins":["publishpress-authors"]},{"name":"avatar_alt","match":"exact","plugins":["publishpress-authors"]},{"name":"avatar_decorative","match":"exact","plugins":["publishpress-authors"]}]

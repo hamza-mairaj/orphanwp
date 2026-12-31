@@ -1,0 +1,1 @@
+[{"name":"mlsimport_mls_value","match":"exact","plugins":["mlsimport"]},{"name":"mlsimport_term_html","match":"exact","plugins":["mlsimport"]},{"name":"mlsimport_term_image_id","match":"exact","plugins":["mlsimport"]}]

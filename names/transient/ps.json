@@ -1,0 +1,1 @@
+[{"name":"ps-skip-bfcm","match":"exact","plugins":["post-smtp"]},{"name":"ps_dismiss_update_notice","match":"exact","plugins":["post-smtp"]}]

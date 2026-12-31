@@ -1,0 +1,1 @@
+[{"name":"hsts_probe_event","match":"exact","plugins":["headers-security-advanced-hsts-wp"]}]

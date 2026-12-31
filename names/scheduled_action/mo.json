@@ -1,0 +1,1 @@
+[{"name":"mollie_woocommerce_cancel_unpaid_orders","match":"exact","plugins":["mollie-payments-for-woocommerce"]},{"name":"montonio_cart_capture_push","match":"exact","plugins":["montonio-for-woocommerce"]},{"name":"montonio_cart_landed_push","match":"exact","plugins":["montonio-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+{"slug":"email-notification-on-login","title":"Email Notification on Login","version":"1.7.0","versions":["1.7.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:23:15+00:00","items":[{"type":"option","name":"apa_enol_admin_email","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"email-notification-on-login.php:158"}]}

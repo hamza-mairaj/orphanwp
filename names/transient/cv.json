@@ -1,0 +1,1 @@
+[{"name":"cv_deleted_test_order_*","match":"specific","plugins":["checkview"]},{"name":"cv_deleted_test_order_0","match":"exact","plugins":["checkview"]},{"name":"cv_shortcode_tags_193","match":"exact","plugins":["content-views-query-and-display-post-page"]},{"name":"cvwp_about_page_activated","match":"exact","plugins":["videographywp"]}]

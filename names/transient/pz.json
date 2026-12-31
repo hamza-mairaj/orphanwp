@@ -1,0 +1,1 @@
+[{"name":"pz_lkc_activation_error","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_lkc_click_*","match":"specific","plugins":["pz-linkcard"]},{"name":"pz_lkc_dbdelta_error","match":"exact","plugins":["pz-linkcard"]},{"name":"pz_lkc_robots_v2_*","match":"specific","plugins":["pz-linkcard"]}]

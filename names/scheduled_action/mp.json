@@ -1,0 +1,1 @@
+[{"name":"mp_retry_pix_status","match":"exact","plugins":["woocommerce-mercadopago"]},{"name":"mpwem_event_cancellation_job","match":"exact","plugins":["mage-eventpress"]}]

@@ -1,0 +1,1 @@
+[{"name":"offer","match":"exact","plugins":["propertyhive"]},{"name":"office","match":"exact","plugins":["propertyhive"]},{"name":"officeviewer","match":"exact","plugins":["embed-office-viewer"]}]

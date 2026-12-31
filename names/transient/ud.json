@@ -1,0 +1,1 @@
+[{"name":"ud_rsenddck_*","match":"specific","plugins":["updraftplus"]},{"name":"udrpch_*","match":"vague","plugins":["all-in-one-wp-security-and-firewall","internal-links","stops-core-theme-and-plugin-updates","updraftcentral","updraftplus","wp-optimize","wpgetapi"]},{"name":"udvault_last_config","match":"exact","plugins":["updraftplus"]}]

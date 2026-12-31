@@ -1,0 +1,1 @@
+[{"name":"mgl_collections","match":"exact","plugins":["meow-gallery"]},{"name":"mgl_gallery_shortcodes","match":"exact","plugins":["meow-gallery"]},{"name":"mgmlp_block_access","match":"exact","plugins":["media-library-plus"]},{"name":"mgmlp_blocked_ips","match":"exact","plugins":["media-library-plus"]},{"name":"mgmlp_folders","match":"exact","plugins":["media-library-plus"]}]

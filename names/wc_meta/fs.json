@@ -1,0 +1,1 @@
+[{"name":"fs_ups_counter","match":"exact","plugins":["flexible-shipping-ups"]},{"name":"fsl_gift","match":"exact","plugins":["free-shipping-label"]}]

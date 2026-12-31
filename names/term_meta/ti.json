@@ -1,0 +1,1 @@
+[{"name":"timezone","match":"exact","plugins":["sugar-calendar-lite"]},{"name":"title","match":"exact","plugins":["events-manager","tainacan"]}]

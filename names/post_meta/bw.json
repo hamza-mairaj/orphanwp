@@ -1,0 +1,1 @@
+[{"name":"bw_parcel_point","match":"exact","plugins":["boxtal-connect"]},{"name":"bwfan_cart_id","match":"exact","plugins":["wp-marketing-automations"]},{"name":"bwfblock_default_font","match":"exact","plugins":["funnel-builder","slingblocks"]}]

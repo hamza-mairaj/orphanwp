@@ -1,0 +1,1 @@
+[{"name":"pixrating","match":"exact","plugins":["comments-ratings"]},{"name":"pixrating_title","match":"exact","plugins":["comments-ratings"]}]

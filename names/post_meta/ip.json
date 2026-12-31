@@ -1,0 +1,1 @@
+[{"name":"ipBlocking","match":"exact","plugins":["popup-builder-block"]},{"name":"ip_address","match":"exact","plugins":["simple-membership"]}]

@@ -1,0 +1,1 @@
+[{"name":"kp_wc_authorization","match":"exact","plugins":["klarna-payments-for-woocommerce"]},{"name":"kpcpc_the_log_purge","match":"exact","plugins":["the-cache-purger"]},{"name":"kpcpc_the_purge","match":"exact","plugins":["the-cache-purger"]},{"name":"kptcp_long_purge","match":"exact","plugins":["the-cache-purger"]}]

@@ -1,0 +1,1 @@
+{"slug":"typekit-fonts-for-wordpress","title":"Adobe Fonts (formerly Typekit) for WordPress","version":"1.10.1","versions":["1.10.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T17:46:42+00:00","items":[{"type":"option","name":"OM4_Typekit","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"typekit.php:193"}]}

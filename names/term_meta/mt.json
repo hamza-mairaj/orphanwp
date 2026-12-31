@@ -1,0 +1,1 @@
+[{"name":"mt2mba_*","match":"vague","plugins":["markup-by-attribute-for-woocommerce"]},{"name":"mt2mba_markup","match":"exact","plugins":["markup-by-attribute-for-woocommerce"]}]

@@ -1,0 +1,1 @@
+[{"name":"folder_info","match":"exact","plugins":["folders"]},{"name":"folder_position","match":"exact","plugins":["categorify"]},{"name":"footnotes","match":"exact","plugins":["wordpress"]},{"name":"formatted_address","match":"exact","plugins":["woocommerce-germanized"]},{"name":"formatted_eu_address","match":"exact","plugins":["woocommerce-germanized"]}]

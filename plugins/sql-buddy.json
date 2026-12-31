@@ -1,0 +1,1 @@
+{"slug":"sql-buddy","title":"SQL Buddy – Database Management Made Easy","version":"1.0.0","versions":["1.0.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:40:13+00:00","items":[{"type":"user_meta","name":"sqlbuddy_hidden_columns","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/User_Preferences.php:88"}]}

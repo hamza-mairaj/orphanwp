@@ -1,0 +1,1 @@
+[{"name":"*features","match":"vague","plugins":["ba-book-everything"]},{"name":"_folder","match":"exact","plugins":["folders"]}]

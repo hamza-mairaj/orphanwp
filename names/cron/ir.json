@@ -1,0 +1,1 @@
+[{"name":"irp_daily_scheduled_events","match":"exact","plugins":["intelly-related-posts"]},{"name":"irp_weekly_scheduled_events","match":"exact","plugins":["intelly-related-posts"]},{"name":"irrp_cron_delete_logs","match":"exact","plugins":["redirect-redirection"]}]

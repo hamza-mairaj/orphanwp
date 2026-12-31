@@ -1,0 +1,1 @@
+{"slug":"floating-contact","title":"Floating Contact Button","version":"2.9","versions":["2.9"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:27:53+00:00","items":[{"type":"option","name":"fcb_options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"floating-contact.php:76"}]}

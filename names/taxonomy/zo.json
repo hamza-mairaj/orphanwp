@@ -1,0 +1,1 @@
+[{"name":"zoninator_zones","match":"exact","plugins":["zoninator"]},{"name":"zoom-meeting","match":"exact","plugins":["video-conferencing-with-zoom-api"]}]

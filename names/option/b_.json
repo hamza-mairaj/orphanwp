@@ -1,0 +1,1 @@
+[{"name":"b-carousel-block-redirect","match":"exact","plugins":["b-carousel-block"]},{"name":"b-pricing-table-redirect","match":"exact","plugins":["b-pricing-table"]},{"name":"b-social-share-redirect","match":"exact","plugins":["b-social-share"]}]

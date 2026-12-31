@@ -1,0 +1,1 @@
+[{"name":"txn_date","match":"exact","plugins":["simple-membership"]},{"name":"txn_id","match":"exact","plugins":["knit-pay","simple-membership","wp-travel"]},{"name":"txn_type","match":"exact","plugins":["simple-membership"]}]

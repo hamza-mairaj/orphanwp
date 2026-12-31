@@ -1,0 +1,1 @@
+{"slug":"wp-head-cleaner","title":"wp_head() cleaner","version":"3.2.0","versions":["3.2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:59:45+00:00","items":[{"type":"option","name":"wp_head_cleaner_hooks","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"uninstall.php:6"}]}

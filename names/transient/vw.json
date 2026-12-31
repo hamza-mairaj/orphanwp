@@ -1,0 +1,1 @@
+[{"name":"vwg_dup_videos_skipped_*","match":"specific","plugins":["video-wc-gallery"]},{"name":"vwg_gallery_draft_*","match":"specific","plugins":["video-wc-gallery"]},{"name":"vwg_migration_lock","match":"exact","plugins":["video-wc-gallery"]},{"name":"vwg_pvc_count","match":"exact","plugins":["video-wc-gallery"]}]

@@ -1,0 +1,1 @@
+{"slug":"woo-satispay","title":"Satispay for WooCommerce","version":"2.2.10","versions":["2.2.10"],"requires":["woocommerce"],"live_tested":true,"scanned_at":"2026-12-30T18:40:44+00:00","items":[{"type":"cron","name":"wc_satispay_finalize_orders_event","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":null,"location":"woo-satispay.php:82"}]}

@@ -1,0 +1,1 @@
+{"slug":"cf7-popups","title":"Popups – Submission Messages For Contact Form 7","version":"1.2.2","versions":["1.2.2"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:33:40+00:00","items":[{"type":"option","name":"dismissed-*","match":"specific","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"cf7-popups-class.php:143"}]}

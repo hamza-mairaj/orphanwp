@@ -1,0 +1,1 @@
+[{"name":"mm_sua_attachment_id","match":"exact","plugins":["simple-user-avatar"]},{"name":"mm_suc_p_dismiss_rating","match":"exact","plugins":["wp-maintenance-mode-site-under-construction"]},{"name":"mmqw_count_per_page","match":"exact","plugins":["min-and-max-quantity-for-woocommerce"]}]

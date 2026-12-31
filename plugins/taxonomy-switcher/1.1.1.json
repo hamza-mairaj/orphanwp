@@ -1,0 +1,1 @@
+{"slug":"taxonomy-switcher","title":"Taxonomy Switcher","version":"1.1.1","versions":["1.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:04:50+00:00","items":[{"type":"option","name":"taxonomy-switcher-notices","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"taxonomy-switcher.php:80"}]}

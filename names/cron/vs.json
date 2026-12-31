@@ -1,0 +1,1 @@
+[{"name":"vsfw_ai_reconcile","match":"exact","plugins":["vidshop-for-woocommerce"]},{"name":"vstrsnln_check_users","match":"exact","plugins":["visitors-online"]},{"name":"vstrsnln_count_visits_day","match":"exact","plugins":["visitors-online"]}]

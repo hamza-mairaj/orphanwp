@@ -1,0 +1,1 @@
+[{"name":"fp_userid","match":"exact","plugins":["full-picture-analytics-cookie-notice"]},{"name":"fpsml_first_success_dismissed","match":"exact","plugins":["frontend-post-submission-manager-lite"]},{"name":"fpsml_hide_review_notice","match":"exact","plugins":["frontend-post-submission-manager-lite"]}]

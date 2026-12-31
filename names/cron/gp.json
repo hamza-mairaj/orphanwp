@@ -1,0 +1,1 @@
+[{"name":"gpi_prune_logs","match":"exact","plugins":["google-pagespeed-insights"]}]

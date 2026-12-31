@@ -1,0 +1,1 @@
+[{"name":"wwp_restricted_pmethods_wholesaler","match":"exact","plugins":["woo-wholesale-pricing"]},{"name":"wwp_restricted_smethods_wholesaler","match":"exact","plugins":["woo-wholesale-pricing"]}]

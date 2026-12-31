@@ -1,0 +1,1 @@
+[{"name":"ocean_admin_notifications_update","match":"exact","plugins":["ocean-extra"]},{"name":"ocssl_ratereviewhook","match":"exact","plugins":["one-click-ssl"]}]

@@ -1,0 +1,1 @@
+{"slug":"daddy-plus","title":"Daddy Plus","version":"1.0.35","versions":["1.0.35"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T18:33:04+00:00","items":[{"type":"option","name":"fresh_website_activate","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/daddy-plus-activator.php:48"}]}

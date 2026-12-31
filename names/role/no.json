@@ -1,0 +1,1 @@
+[{"name":"no_rights","match":"exact","plugins":["user-role-editor"]},{"name":"no_role","match":"exact","plugins":["import-users-from-csv-with-meta"]}]

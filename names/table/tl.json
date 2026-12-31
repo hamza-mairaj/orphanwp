@@ -1,0 +1,1 @@
+[{"name":"tlwp_activity_logs","match":"exact","plugins":["temporary-login-without-password"]},{"name":"tlwp_activity_logs_meta","match":"exact","plugins":["temporary-login-without-password"]},{"name":"tlwp_user_temp_import","match":"exact","plugins":["temporary-login-without-password"]}]

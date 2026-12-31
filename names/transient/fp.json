@@ -1,0 +1,1 @@
+[{"name":"fp_fc_media_items_r2_1.5.0","match":"exact","plugins":["fluent-player"]},{"name":"fp_unlock_*","match":"specific","plugins":["fluent-player"]},{"name":"fpf_ac_fields_*","match":"specific","plugins":["firebox"]},{"name":"fpw_widget_select_list","match":"exact","plugins":["feature-a-page-widget"]}]

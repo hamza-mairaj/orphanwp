@@ -1,0 +1,1 @@
+[{"name":"cm_popfly_history","match":"exact","plugins":["cm-pop-up-banners"]},{"name":"cmplz_cookiebanners","match":"exact","plugins":["complianz-gdpr"]},{"name":"cmplz_cookies","match":"exact","plugins":["complianz-gdpr"]},{"name":"cmplz_dnsmpd","match":"exact","plugins":["complianz-gdpr"]},{"name":"cmplz_services","match":"exact","plugins":["complianz-gdpr"]}]

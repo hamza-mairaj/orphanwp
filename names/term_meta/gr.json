@@ -1,0 +1,1 @@
+[{"name":"group_id","match":"exact","plugins":["ultimate-product-catalogue"]},{"name":"group_order","match":"exact","plugins":["echo-knowledge-base"]},{"name":"group_tax_*","match":"specific","plugins":["suredash"]},{"name":"group_tax_position","match":"exact","plugins":["suredash"]}]

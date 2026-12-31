@@ -1,0 +1,1 @@
+[{"name":"wmac_cachechecker","match":"exact","plugins":["clearfy"]},{"name":"wms_chronopost_checkout_cleanup","match":"exact","plugins":["wc-multishipping"]},{"name":"wms_relais_colis_track_shipment","match":"exact","plugins":["wc-multishipping"]}]

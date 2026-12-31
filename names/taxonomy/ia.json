@@ -1,0 +1,1 @@
+[{"name":"ia_invited_groups","match":"exact","plugins":["invite-anyone"]},{"name":"ia_invitees","match":"exact","plugins":["invite-anyone"]}]

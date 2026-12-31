@@ -1,0 +1,1 @@
+[{"name":"dietary","match":"exact","plugins":["restropress"]},{"name":"difficulty","match":"exact","plugins":["wp-travel-engine"]}]

@@ -1,0 +1,1 @@
+[{"name":"whatsapp-accounts","match":"exact","plugins":["wp-whatsapp"]},{"name":"whols_user_request","match":"exact","plugins":["whols"]}]

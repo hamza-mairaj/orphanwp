@@ -1,0 +1,1 @@
+{"slug":"latest-posts","title":"Latest Posts","version":"1.5.0","versions":["1.5.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:36:18+00:00","items":[{"type":"option","name":"widget_st_latest_posts_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/class-st-latest-posts-widget.php:22"}]}

@@ -1,0 +1,1 @@
+[{"name":"gdlr-core-page-option","match":"exact","plugins":["woo-thank-you-page-nextmove-lite"]},{"name":"gdpr_cf7_email_field","match":"exact","plugins":["gdpr-framework"]},{"name":"gdpr_cf7_enabled","match":"exact","plugins":["gdpr-framework"]}]

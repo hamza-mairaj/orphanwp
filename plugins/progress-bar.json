@@ -1,0 +1,1 @@
+{"slug":"progress-bar","title":"Progress Bar","version":"2.2.5","versions":["2.2.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T22:36:31+00:00","items":[{"type":"option","name":"widget_wppb-widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"wppb-widget.php:31"}]}

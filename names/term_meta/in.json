@@ -1,0 +1,1 @@
+[{"name":"infixs_additional_days","match":"exact","plugins":["infixs-correios-automatico"]},{"name":"initial_display","match":"exact","plugins":["tainacan"]},{"name":"instagram","match":"exact","plugins":["events-manager"]},{"name":"instawp_event_term_sync_reference_id","match":"exact","plugins":["instawp-connect"]}]

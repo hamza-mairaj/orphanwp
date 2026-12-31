@@ -1,0 +1,1 @@
+[{"name":"rzp_addr_sync_running","match":"exact","plugins":["woo-razorpay"]},{"name":"rzp_wc_ensure_1cc_secret_lock","match":"exact","plugins":["woo-razorpay"]}]

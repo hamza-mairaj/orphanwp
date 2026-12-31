@@ -1,0 +1,1 @@
+[{"name":"400","match":"exact","plugins":["wp-data-access"]},{"name":"404_to_301_has_active","match":"exact","plugins":["404-to-301"]},{"name":"404_to_301_lookup_cache_version","match":"exact","plugins":["404-to-301"]},{"name":"404page_data","match":"exact","plugins":["404page"]},{"name":"404page_settings","match":"exact","plugins":["404page"]}]

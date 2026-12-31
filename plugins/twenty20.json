@@ -1,0 +1,1 @@
+{"slug":"twenty20","title":"Twenty20 Image Before-After","version":"2.1.0","versions":["2.1.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T16:22:59+00:00","items":[{"type":"option","name":"widget_t20_slider_widget","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"inc/widget-twenty20.php:23"}]}

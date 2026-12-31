@@ -1,0 +1,1 @@
+[{"name":"ytc_*_*","match":"vague","plugins":["youtube-channel"]},{"name":"ytc_*_300","match":"vague","plugins":["youtube-channel"]},{"name":"ytc_*_fallback","match":"vague","plugins":["youtube-channel"]},{"name":"ytpp_*","match":"vague","plugins":["youtube-playlist-player"]}]

@@ -1,0 +1,1 @@
+[{"name":"mw-wp-form","match":"exact","plugins":["mw-wp-form"]},{"name":"mwai_form","match":"exact","plugins":["ai-engine"]},{"name":"mwf_*","match":"vague","plugins":["mw-wp-form"]}]

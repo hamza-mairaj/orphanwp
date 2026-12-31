@@ -1,0 +1,1 @@
+[{"name":"platform","match":"exact","plugins":["schema-and-structured-data-for-wp"]},{"name":"playlist-category","match":"exact","plugins":["mp3-music-player-by-sonaar"]},{"name":"playlist-tag","match":"exact","plugins":["mp3-music-player-by-sonaar"]}]

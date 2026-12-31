@@ -1,0 +1,1 @@
+{"slug":"custom-favicon","title":"Custom Favicon – Easily Add a Favicon in WordPress","version":"1.2.0","versions":["1.2.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:23:39+00:00","items":[{"type":"option","name":"custom_favicon_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"custom-favicon.php:107"}]}

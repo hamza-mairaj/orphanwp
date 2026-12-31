@@ -1,0 +1,1 @@
+{"slug":"corona-virus-data","title":"Corona Virus Data","version":"1.4.3","versions":["1.4.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:11:17+00:00","items":[{"type":"option","name":"cov__settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/class-corona-virus-data-admin.php:101"}]}

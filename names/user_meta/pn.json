@@ -1,0 +1,1 @@
+[{"name":"pn_bfcm_2026_dismissed_until","match":"exact","plugins":["push-notification"]},{"name":"pngx-dismiss-notice","match":"exact","plugins":["coupon-creator"]},{"name":"pnwoo_notification_token","match":"exact","plugins":["push-notification"]}]

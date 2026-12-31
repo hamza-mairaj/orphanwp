@@ -1,0 +1,1 @@
+[{"name":"kncc_daily_cookie_check","match":"exact","plugins":["kansleri-cookie-consent"]},{"name":"kng_activity_log_purge","match":"exact","plugins":["king-addons"]},{"name":"knit_pay_*_refresh_access_token","match":"vague","plugins":["knit-pay"]}]

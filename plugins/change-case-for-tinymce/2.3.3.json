@@ -1,0 +1,1 @@
+{"slug":"change-case-for-tinymce","title":"Change Text Case","version":"2.3.3","versions":["2.3.3"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:52:27+00:00","items":[{"type":"option","name":"CC_HR_OPTIONS","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"change-case.php:38"}]}

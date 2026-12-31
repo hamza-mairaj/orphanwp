@@ -1,0 +1,1 @@
+[{"name":"fbv_pt_tax_page","match":"exact","plugins":["filebird"]},{"name":"fbv_pt_tax_post","match":"exact","plugins":["filebird"]}]

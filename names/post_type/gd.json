@@ -1,0 +1,1 @@
+[{"name":"gd_event","match":"exact","plugins":["events-for-geodirectory"]},{"name":"gd_place","match":"exact","plugins":["geodirectory"]},{"name":"gdprpolicies","match":"exact","plugins":["gdpr-cookie-consent"]}]

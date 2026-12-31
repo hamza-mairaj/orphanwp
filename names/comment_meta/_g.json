@@ -1,0 +1,1 @@
+[{"name":"_give_*_id","match":"vague","plugins":["give"]},{"name":"_give_comment_moved","match":"exact","plugins":["give"]},{"name":"_give_donor_id","match":"exact","plugins":["give"]}]

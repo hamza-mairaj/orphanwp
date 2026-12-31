@@ -1,0 +1,1 @@
+[{"name":"used_good","match":"exact","plugins":["woocommerce-germanized"]},{"name":"user_id","match":"exact","plugins":["authorize-net-payments-for-woocommerce","visa-acceptance-solutions","woocommerce-gateway-paypal-powered-by-braintree"]},{"name":"username","match":"exact","plugins":["woocommerce-gateway-paypal-powered-by-braintree"]}]

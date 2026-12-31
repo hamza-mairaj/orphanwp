@@ -1,0 +1,1 @@
+{"slug":"filter-page-by-template","title":"Filter Page by Template","version":"3.1","versions":["3.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T21:03:56+00:00","items":[{"type":"option","name":"filter_page_by_template_data","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"includes/five_star_wp_rate_notice.php:53"}]}

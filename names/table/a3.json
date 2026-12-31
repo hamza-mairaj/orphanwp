@@ -1,0 +1,1 @@
+[{"name":"a3_exclude_email_subject","match":"exact","plugins":["wp-email-template"]}]

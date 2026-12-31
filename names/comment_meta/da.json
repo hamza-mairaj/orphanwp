@@ -1,0 +1,1 @@
+[{"name":"dashboard_quick_press_last_post_id","match":"exact","plugins":["wordpress"]},{"name":"{prefix}dashboard_quick_press_last_post_id","match":"exact","plugins":["wordpress"]}]

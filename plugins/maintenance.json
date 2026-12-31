@@ -1,0 +1,1 @@
+{"slug":"maintenance","title":"Maintenance","version":"4.33","versions":["4.33"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T14:43:46+00:00","items":[{"type":"option","name":"mtnc-options","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"on","location":"maintenance.php:1193"}]}

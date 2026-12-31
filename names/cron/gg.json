@@ -1,0 +1,1 @@
+[{"name":"gglstmp_schedule_news_sitemap","match":"exact","plugins":["google-sitemap-plugin"]},{"name":"gglstmp_sitemap_cron","match":"exact","plugins":["google-sitemap-plugin"]}]

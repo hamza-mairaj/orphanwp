@@ -1,0 +1,1 @@
+[{"name":"to_book","match":"exact","plugins":["ba-book-everything"]},{"name":"topic","match":"exact","plugins":["bbpress"]},{"name":"tour-extras","match":"exact","plugins":["wp-travel"]}]

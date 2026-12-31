@@ -1,0 +1,1 @@
+[{"name":"cynder_paymongo_reconciliation_cron","match":"exact","plugins":["wc-paymongo-payment-gateway"]}]

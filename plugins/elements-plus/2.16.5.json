@@ -1,0 +1,1 @@
+{"slug":"elements-plus","title":"Elements Plus!","version":"2.16.5","versions":["2.16.5"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:08:04+00:00","items":[{"type":"option","name":"elements_plus_settings","match":"exact","in_code":true,"seen_live":false,"left_behind":null,"autoload":null,"location":"inc/elements-plus-options.php:17"}]}

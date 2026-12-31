@@ -1,0 +1,1 @@
+{"slug":"simple-analytics","title":"Simple Analytics","version":"1.1.1","versions":["1.1.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T23:29:24+00:00","items":[{"type":"option","name":"themeblvd_analytics","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"simple-analytics.php:188"}]}

@@ -1,0 +1,1 @@
+{"slug":"google-drive-embedder","title":"Embed Files from Google Drive","version":"5.3.0","versions":["5.3.0"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:42:47+00:00","items":[{"type":"option","name":"gdm_basic","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"core/core_google_drive_embedder.php:500"}]}

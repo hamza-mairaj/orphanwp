@@ -1,0 +1,1 @@
+{"slug":"add-code-to-head","title":"Add Code To Head","version":"1.23","versions":["1.23"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:50:30+00:00","items":[{"type":"option","name":"acth_options","match":"exact","in_code":true,"seen_live":true,"left_behind":false,"autoload":"auto","location":"add-code-to-head.php:133"}]}

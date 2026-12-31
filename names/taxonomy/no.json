@@ -1,0 +1,1 @@
+[{"name":"no_name","match":"exact","plugins":["simple-cpt"]},{"name":"nova_menu","match":"exact","plugins":["jetpack","pixelgrade-assistant"]},{"name":"nova_menu_item_label","match":"exact","plugins":["jetpack","pixelgrade-assistant"]},{"name":"novelist-genre","match":"exact","plugins":["novelist"]},{"name":"novelist-series","match":"exact","plugins":["novelist"]}]

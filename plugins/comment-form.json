@@ -1,0 +1,1 @@
+{"slug":"comment-form","title":"Advanced Comment Form","version":"1.2.4","versions":["1.2.4"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T19:54:43+00:00","items":[{"type":"option","name":"commentform_settings","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"admin/comment_form_admin.php:61"}]}

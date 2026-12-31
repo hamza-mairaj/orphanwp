@@ -1,0 +1,1 @@
+{"slug":"send-images-rss","title":"Send Images to RSS","version":"3.4.1","versions":["3.4.1"],"requires":[],"live_tested":true,"scanned_at":"2026-12-30T20:47:36+00:00","items":[{"type":"option","name":"sendimagesrss","match":"exact","in_code":true,"seen_live":true,"left_behind":true,"autoload":"auto","location":"includes/class-sendimagesrss-settings.php:103"}]}
