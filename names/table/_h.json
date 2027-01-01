@@ -1,1 +1,1 @@
-[{"name":"_heatmap_daily","match":"exact","plugins":["opti-behavior"]},{"name":"_heatmap_pages","match":"exact","plugins":["opti-behavior"]}]
+[{"name":"*hash","match":"vague","plugins":["wp-all-import"]},{"name":"*history","match":"vague","plugins":["wp-all-import"]}]

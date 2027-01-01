@@ -1,1 +1,1 @@
-[{"name":"contributor","match":"exact","plugins":["wordpress"]},{"name":"cooked_recipe_editor","match":"exact","plugins":["cooked"]},{"name":"coupon_affiliate","match":"exact","plugins":["woo-coupon-usage"]}]
+[{"name":"colibri_content_editor","match":"exact","plugins":["colibri-page-builder"]},{"name":"contributor","match":"exact","plugins":["wordpress"]},{"name":"cooked_recipe_editor","match":"exact","plugins":["cooked"]},{"name":"coupon_affiliate","match":"exact","plugins":["woo-coupon-usage"]}]

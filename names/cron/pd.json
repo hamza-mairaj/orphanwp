@@ -1,1 +1,1 @@
-[{"name":"pdfp_stats_prune","match":"exact","plugins":["pdf-poster"]},{"name":"pdtr_auto_hook","match":"exact","plugins":["updater"]}]
+[{"name":"pdfink_lite_file_pruner","match":"exact","plugins":["waterwoo-pdf"]},{"name":"pdfp_stats_prune","match":"exact","plugins":["pdf-poster"]},{"name":"pdtr_auto_hook","match":"exact","plugins":["updater"]}]

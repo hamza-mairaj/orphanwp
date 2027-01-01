@@ -1,1 +1,1 @@
-[{"name":"m-chart","match":"exact","plugins":["m-chart"]}]
+[{"name":"m-chart","match":"exact","plugins":["m-chart"]},{"name":"m-chart-ai","match":"exact","plugins":["m-chart"]},{"name":"m-chart-ai-instructions","match":"exact","plugins":["m-chart"]},{"name":"m-chart-ai-queue","match":"exact","plugins":["m-chart"]}]

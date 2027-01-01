@@ -1,1 +1,1 @@
-[{"name":"outbound_clicks","match":"exact","plugins":["opti-behavior"]},{"name":"outrank_manage","match":"exact","plugins":["outrank"]}]
+[{"name":"outrank_manage","match":"exact","plugins":["outrank"]}]
