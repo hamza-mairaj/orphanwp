@@ -1,1 +1,1 @@
-[{"name":"msn","match":"exact","plugins":["wordpress"]},{"name":"mswp-swap-loc","match":"exact","plugins":["menu-swapper"]},{"name":"mswp-target-loc","match":"exact","plugins":["menu-swapper"]}]
+[{"name":"msn","match":"exact","plugins":["wordpress"]},{"name":"mssms-setting-tab","match":"exact","plugins":["pgall-for-woocommerce"]},{"name":"mswp-swap-loc","match":"exact","plugins":["menu-swapper"]},{"name":"mswp-target-loc","match":"exact","plugins":["menu-swapper"]}]
